@@ -3,5 +3,7 @@
   "url": "https://baron.by.dai.studio/",
   "description": "A cartoon flying game over a procedurally generated world of hills and coastline. Build a biplane, turboprop or jet in the hangar, then fly free, follow a cross-country route to another airfield, or write a message in the sky with smoke. Landings are graded and earn medals.",
   "how_to_play": "W/S or the arrow keys pitch, A/D roll and Q/E rudder. Number keys set the throttle, F/V the flaps, B brakes and C switches camera. Hold Space for smoke in Skywriting. Gamepads and touch controls work too.",
-  "category": "Simulator"
+  "category": "Simulator",
+  "thumbnail": "/games/baron/images/thumb.jpg",
+  "screenshot": "/games/baron/screenshots/baron-2026-11-30T03-48-53-956Z.jpg"
 }

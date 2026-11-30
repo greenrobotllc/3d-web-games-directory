@@ -3,5 +3,7 @@
   "url": "https://game.pixila.net/",
   "description": "A polished 3D take on the brick breaker. Smash through six levels and a boss fight while a central pile grows whenever you stop attacking, chaining combos and grabbing power-ups such as multiball, laser and magnet. Each level is rated with stars for speed and full clears.",
   "how_to_play": "Bounce the ball off your paddle to break the bricks. The game shows its controls on screen; a desktop computer is recommended.",
-  "category": "Action"
+  "category": "Action",
+  "thumbnail": "/games/luke-lost-relic-of-atlas/images/thumb.jpg",
+  "screenshot": "/games/luke-lost-relic-of-atlas/screenshots/luke-lost-relic-of-atlas-2026-11-30T03-49-27-943Z.jpg"
 }

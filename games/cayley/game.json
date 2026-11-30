@@ -3,5 +3,7 @@
   "url": "https://lauramionel.github.io/cayley-flight-simulator/",
   "description": "A serious flight simulator in a browser tab. Fly nine real light aircraft and a glider, with a physics model built from each plane's published geometry, over real terrain and satellite imagery anywhere on Earth, with live weather, a working cockpit and failures you can trigger.",
   "how_to_play": "Pick an aircraft, an airport and the weather, then press Fly. The arrow keys work the yoke, A/D the rudder and W/S the throttle; F/V set flaps and Space brakes. C changes the view and Z engages the autopilot. The full key list is on the menu.",
-  "category": "Simulator"
+  "category": "Simulator",
+  "thumbnail": "/games/cayley/images/thumb.jpg",
+  "screenshot": "/games/cayley/screenshots/cayley-2026-11-30T03-49-05-694Z.jpg"
 }

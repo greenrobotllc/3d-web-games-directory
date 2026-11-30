@@ -56,6 +56,20 @@ A beautiful third-person adventure game with a unique art style and stunning vis
 
 ---
 
+## Santa Game Online
+
+<img src="../games/santa-game-online/images/thumb.jpg" alt="Santa Game Online thumbnail" width="200">
+
+**Category:** Adventure
+
+A Christmas Eve delivery game in a snowy 3D village. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.
+
+**How to Play:** Choose New game, then Play as guest. WASD or the arrow keys walk or fly the sleigh, R and Q climb and descend, E boards the sleigh or picks up gifts, F opens doors and C sits or stands. Drag the mouse to look around and scroll to zoom.
+
+[▶ Play Game](https://santagameonline.com/)
+
+---
+
 ## The Aviator
 
 <img src="../games/the-aviator/images/thumb.jpg" alt="The Aviator thumbnail" width="200">

@@ -3,5 +3,7 @@
   "url": "https://apex-gp9.vercel.app/",
   "description": "Open-wheel formula racing with a 22-car grid, tyre wear, DRS overtaking and changing weather including rain. Run a quick race, a single race or a full championship that ends on a podium, or race friends online with a room code.",
   "how_to_play": "Pick a mode and race. On desktop the game uses the keyboard (a gamepad also works) and shows its controls on screen; on phones there are touch pedals and tilt steering. For online races, one player shares a room code with friends.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/apex-gp/images/thumb.jpg",
+  "screenshot": "/games/apex-gp/screenshots/apex-gp-2026-11-30T17-15-47-963Z.jpg"
 }

@@ -3,5 +3,7 @@
   "url": "https://catlife3d.com/",
   "description": "A cozy virtual pet game where you adopt a kitten with its own personality and look after it in a furnished home and an outdoor park. Feed, groom and play with your cat, decorate the house, and enjoy changing weather and day and night lighting.",
   "how_to_play": "Choose Continue Playing as Guest to start without an account. Click or tap to interact with your cat and its needs. In decorating mode, tap a piece of furniture to select it and drag on the floor to move it, with buttons to rotate, remove or add items.",
-  "category": "Simulator"
+  "category": "Simulator",
+  "thumbnail": "/games/catlife-3d/images/thumb.jpg",
+  "screenshot": "/games/catlife-3d/screenshots/catlife-3d-2026-11-30T17-16-07-838Z.jpg"
 }

@@ -42,6 +42,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## Apex GP
+
+<img src="../games/apex-gp/images/thumb.jpg" alt="Apex GP thumbnail" width="200">
+
+**Category:** Racing
+
+Open-wheel formula racing with a 22-car grid, tyre wear, DRS overtaking and changing weather including rain. Run a quick race, a single race or a full championship that ends on a podium, or race friends online with a room code.
+
+**How to Play:** Pick a mode and race. On desktop the game uses the keyboard (a gamepad also works) and shows its controls on screen; on phones there are touch pedals and tilt steering. For online races, one player shares a room code with friends.
+
+[▶ Play Game](https://apex-gp9.vercel.app/)
+
+---
+
 ## Baron
 
 <img src="../games/baron/images/thumb.jpg" alt="Baron thumbnail" width="200">
@@ -123,6 +137,20 @@ A 3D first-person shooter with arcade-style gameplay. Battle through various lev
 **How to Play:** Use WASD to move, mouse to aim, and left-click to shoot. Press Space to jump, Shift to sprint, and R to reload. Collect new weapons and power-ups throughout levels to increase your combat effectiveness. Eliminate all enemies in each area to progress through the game.
 
 [▶ Play Game](https://www.crazygames.com/game/bullet-fury-2)
+
+---
+
+## CatLife 3D
+
+<img src="../games/catlife-3d/images/thumb.jpg" alt="CatLife 3D thumbnail" width="200">
+
+**Category:** Simulator
+
+A cozy virtual pet game where you adopt a kitten with its own personality and look after it in a furnished home and an outdoor park. Feed, groom and play with your cat, decorate the house, and enjoy changing weather and day and night lighting.
+
+**How to Play:** Choose Continue Playing as Guest to start without an account. Click or tap to interact with your cat and its needs. In decorating mode, tap a piece of furniture to select it and drag on the floor to move it, with buttons to rotate, remove or add items.
+
+[▶ Play Game](https://catlife3d.com/)
 
 ---
 
@@ -756,6 +784,34 @@ A beautiful 3D flying game built with PlayCanvas where you pilot a biplane throu
 
 ---
 
+## Santa Game Online
+
+<img src="../games/santa-game-online/images/thumb.jpg" alt="Santa Game Online thumbnail" width="200">
+
+**Category:** Adventure
+
+A Christmas Eve delivery game in a snowy 3D village. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.
+
+**How to Play:** Choose New game, then Play as guest. WASD or the arrow keys walk or fly the sleigh, R and Q climb and descend, E boards the sleigh or picks up gifts, F opens doors and C sits or stands. Drag the mouse to look around and scroll to zoom.
+
+[▶ Play Game](https://santagameonline.com/)
+
+---
+
+## Shadewick
+
+<img src="../games/shadewick/images/thumb.jpg" alt="Shadewick thumbnail" width="200">
+
+**Category:** Horror
+
+First-person survival horror where each night drops you somewhere new: a foggy forest, a labyrinth, a hospital and stranger places, most with their own monster. Armed with a flashlight, a camcorder and a map, you hunt for the pieces you need and get out, unlocking heroes with special powers as you go.
+
+**How to Play:** WASD to move, Shift to run, F for the flashlight, E to pick things up and P to take a photo. Find all the pieces, then get back to your car and drive away. A gamepad or the phone's touch controls also work. No sign-up needed; a profile only saves progress.
+
+[▶ Play Game](https://play.shadewick.com/)
+
+---
+
 ## Shell Shockers
 
 <img src="../games/shell-shockers/images/thumb.jpg" alt="Shell Shockers thumbnail" width="200">
@@ -809,6 +865,20 @@ A chaotic multiplayer kart racing game with power-ups and battle elements. Race 
 **How to Play:** Use WASD or arrow keys to drive your kart: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Drive over power-up boxes to collect weapons, then click or press Space to use them. Earn points by taking out other players and surviving longer than your opponents. Last kart standing wins!
 
 [▶ Play Game](https://smashkarts.io)
+
+---
+
+## Snooker Rivals
+
+<img src="../games/snooker-rivals/images/thumb.jpg" alt="Snooker Rivals thumbnail" width="200">
+
+**Category:** Sports
+
+Full-size 3D snooker with a custom ball physics simulation, including spin, cushion bounces and pocket behaviour. Play online against other people, invite a friend to a private table, take on computer opponents of three skill levels or work through single-player challenges.
+
+**How to Play:** Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.
+
+[▶ Play Game](https://snookerrivals.com/)
 
 ---
 

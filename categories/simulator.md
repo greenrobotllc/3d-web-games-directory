@@ -14,6 +14,20 @@ A cartoon flying game over a procedurally generated world of hills and coastline
 
 ---
 
+## CatLife 3D
+
+<img src="../games/catlife-3d/images/thumb.jpg" alt="CatLife 3D thumbnail" width="200">
+
+**Category:** Simulator
+
+A cozy virtual pet game where you adopt a kitten with its own personality and look after it in a furnished home and an outdoor park. Feed, groom and play with your cat, decorate the house, and enjoy changing weather and day and night lighting.
+
+**How to Play:** Choose Continue Playing as Guest to start without an account. Click or tap to interact with your cat and its needs. In decorating mode, tap a piece of furniture to select it and drag on the floor to move it, with buttons to rotate, remove or add items.
+
+[▶ Play Game](https://catlife3d.com/)
+
+---
+
 ## Cayley
 
 <img src="../games/cayley/images/thumb.jpg" alt="Cayley thumbnail" width="200">

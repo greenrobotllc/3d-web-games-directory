@@ -1,5 +1,19 @@
 # Racing Games
 
+## Apex GP
+
+<img src="../games/apex-gp/images/thumb.jpg" alt="Apex GP thumbnail" width="200">
+
+**Category:** Racing
+
+Open-wheel formula racing with a 22-car grid, tyre wear, DRS overtaking and changing weather including rain. Run a quick race, a single race or a full championship that ends on a podium, or race friends online with a room code.
+
+**How to Play:** Pick a mode and race. On desktop the game uses the keyboard (a gamepad also works) and shows its controls on screen; on phones there are touch pedals and tilt steering. For online races, one player shares a room code with friends.
+
+[▶ Play Game](https://apex-gp9.vercel.app/)
+
+---
+
 ## Drift Hunters
 
 <img src="../games/drift-hunters/images/thumb.jpg" alt="Drift Hunters thumbnail" width="200">

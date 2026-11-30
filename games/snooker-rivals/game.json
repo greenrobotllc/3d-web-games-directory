@@ -3,5 +3,7 @@
   "url": "https://snookerrivals.com/",
   "description": "Full-size 3D snooker with a custom ball physics simulation, including spin, cushion bounces and pocket behaviour. Play online against other people, invite a friend to a private table, take on computer opponents of three skill levels or work through single-player challenges.",
   "how_to_play": "Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.",
-  "category": "Sports"
+  "category": "Sports",
+  "thumbnail": "/games/snooker-rivals/images/thumb.jpg",
+  "screenshot": "/games/snooker-rivals/screenshots/snooker-rivals-2026-11-30T17-16-37-883Z.jpg"
 }

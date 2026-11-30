@@ -3,5 +3,7 @@
   "url": "https://santagameonline.com/",
   "description": "A Christmas Eve delivery game in a snowy 3D village. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.",
   "how_to_play": "Choose New game, then Play as guest. WASD or the arrow keys walk or fly the sleigh, R and Q climb and descend, E boards the sleigh or picks up gifts, F opens doors and C sits or stands. Drag the mouse to look around and scroll to zoom.",
-  "category": "Adventure"
+  "category": "Adventure",
+  "thumbnail": "/games/santa-game-online/images/thumb.jpg",
+  "screenshot": "/games/santa-game-online/screenshots/santa-game-online-2026-11-30T17-16-17-314Z.jpg"
 }

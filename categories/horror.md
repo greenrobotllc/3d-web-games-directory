@@ -28,3 +28,17 @@ An anomaly-spotting loop game set in a cyberpunk subway. You walk the same corri
 
 ---
 
+## Shadewick
+
+<img src="../games/shadewick/images/thumb.jpg" alt="Shadewick thumbnail" width="200">
+
+**Category:** Horror
+
+First-person survival horror where each night drops you somewhere new: a foggy forest, a labyrinth, a hospital and stranger places, most with their own monster. Armed with a flashlight, a camcorder and a map, you hunt for the pieces you need and get out, unlocking heroes with special powers as you go.
+
+**How to Play:** WASD to move, Shift to run, F for the flashlight, E to pick things up and P to take a photo. Find all the pieces, then get back to your car and drive away. A gamepad or the phone's touch controls also work. No sign-up needed; a profile only saves progress.
+
+[▶ Play Game](https://play.shadewick.com/)
+
+---
+

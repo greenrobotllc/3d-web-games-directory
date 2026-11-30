@@ -55,10 +55,15 @@ jobs:
           # in quick succession a waiting run can be cancelled and its games skipped. Every push run
           # therefore also picks up any game that still has no cover.
           if [ "$EVENT" = "push" ]; then
+            # A game.json that can't be parsed is skipped with a warning: adding it would fail
+            # validation for the whole run and block covers for every other game.
+            unreadable="$RUNNER_TEMP/unreadable-games"
+            : > "$unreadable"
             missed=$(find games -mindepth 2 -maxdepth 2 -name game.json | sort | while read -r f; do
-              shot=$(jq -r '.screenshot // empty' "$f" 2>/dev/null || true)
+              if ! shot=$(jq -r '.screenshot // empty' "$f" 2>/dev/null); then echo "$f" >> "$unreadable"; continue; fi
               if [ -z "$shot" ] || [ ! -f ".${shot}" ]; then basename "$(dirname "$f")"; fi
             done | tr '\n' ' ')
+            while read -r f; do echo "::warning file=$f::Can't parse $f; skipped it when looking for games with no cover"; done < "$unreadable"
             if [ -n "${missed// /}" ]; then echo "Games with no cover yet: $missed"; fi
             games=$(for g in $games $missed; do echo "$g"; done | sort -u | tr '\n' ' ')
           fi

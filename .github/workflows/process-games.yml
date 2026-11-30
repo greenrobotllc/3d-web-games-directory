@@ -51,6 +51,32 @@ jobs:
           else
             games=$(git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'games/*/game.json' | xargs -r -n1 dirname | xargs -r -n1 basename | tr '\n' ' ')
           fi
+          # GitHub keeps only one run waiting per concurrency group, so when several games are merged
+          # in quick succession a waiting run can be cancelled and its games skipped. Every push run
+          # therefore also picks up any game that still has no cover.
+          # - Covers are looked up on the latest main, not on the pushed commit: an earlier run may
+          #   have committed them since, and re-processing those games would make the patch conflict.
+          # - Only games that pass the validator are added: an invalid file that didn't change in this
+          #   push gets a warning instead, so it can't fail the run and block every other game's cover.
+          if [ "$EVENT" = "push" ]; then
+            git fetch -q origin main
+            missed=""
+            for id in $(git ls-tree --name-only origin/main games/ | xargs -r -n1 basename | sort); do
+              f="games/$id/game.json"
+              case " $games " in *" $id "*) continue ;; esac
+              git cat-file -e "origin/main:$f" 2>/dev/null || continue
+              [ -f "$f" ] || continue
+              shot=$(git show "origin/main:$f" | jq -r '.screenshot // empty' 2>/dev/null || true)
+              if [ -n "$shot" ] && git cat-file -e "origin/main:${shot#/}" 2>/dev/null; then continue; fi
+              if problems=$(node scripts/validate-games.js "$id" 2>&1); then
+                missed="$missed $id"
+              else
+                echo "::warning file=$f::$f has no cover but doesn't pass validation, so it was skipped: $(echo "$problems" | grep -v '^$' | tail -n 3 | tr '\n' ' ')"
+              fi
+            done
+            if [ -n "$missed" ]; then echo "Games with no cover yet:$missed"; fi
+            games="$games $missed"
+          fi
           # Keep only safe folder names (same rule as validate-games.js) before the list is used anywhere else.
           games=$(for g in $games; do echo "$g"; done | grep -E '^[a-z0-9]([a-z0-9.-]{0,62}[a-z0-9])?$' | grep -v '\.\.' | tr '\n' ' ' || true)
           games=$(echo $games)

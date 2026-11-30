@@ -1,5 +1,19 @@
 # Adventure Games
 
+## Devayan: The Ten Drops of Amrita
+
+<img src="../games/devayan/images/thumb.jpg" alt="Devayan: The Ten Drops of Amrita thumbnail" width="200">
+
+**Category:** Adventure
+
+A free, open-source 3D action-exploration game drawn from Indian mythology. Free ten sanctums from an army of shadows on foot with your bow, then wake a flying sky-chariot and climb all the way to orbit to face the eclipse demon. Built in plain three.js, with every model and sound made in code.
+
+**How to Play:** WASD to move, the mouse to aim, click or F to fire your bow. E boards or leaves the Vimana; in flight Space climbs, C descends and 1-3 pick an astra. M opens the map for fast travel and Tab the quest log.
+
+[▶ Play Game](https://yashdatir.github.io/My-Games/javascript/devayan/index.html)
+
+---
+
 ## Heraclos
 
 <img src="../games/heraclos/images/thumb.jpg" alt="Heraclos thumbnail" width="200">
@@ -48,11 +62,11 @@ A beautiful third-person adventure game with a unique art style and stunning vis
 
 **Category:** Adventure
 
-A stylish 3D game where you fly a plane through a colorful world, collecting items. Originally created as a Three.js tutorial, this game features beautiful low-poly visuals, smooth animations, and simple yet engaging gameplay in a vibrant environment.
+The official full-game version of the classic three.js experiment, rebuilt in 2026 by its original creator, Karim Maaloul. Pilot a little low-poly plane over a stylized sea, gather energy to stay in the air and dodge whatever gets in your way, and see how far you can fly.
 
-**How to Play:** Use your mouse or touch input to control the plane's movement. Move the cursor left and right to steer the plane horizontally, up and down to control altitude. Collect the floating coins while avoiding obstacles. The game demonstrates core concepts of 3D web development with an appealing aesthetic.
+**How to Play:** Fly as far as you can: gather energy to stay in the air and avoid the obstacles in your path. The game shows its controls on screen and works on desktop and phones.
 
-[▶ Play Game](https://tympanus.net/Tutorials/TheAviator/)
+[▶ Play Game](https://aviator.yakudoo.games/)
 
 ---
 

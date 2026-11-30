@@ -14,3 +14,17 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## Warship Workshop
+
+<img src="../games/warship-workshop/images/thumb.jpg" alt="Warship Workshop thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D space auto battler. Design a warship part by part within weight and power limits, or let Auto Design build one, choose a tactic and watch it fight a rival on its own. Win to climb an online ladder of 1000 places and unlock bigger ship classes and new parts, with nothing to buy.
+
+**How to Play:** Press Edit Ship and click or drag parts onto the hull (R turns, M mirrors, Delete removes). Pick a Tactic and press Fight; 1, 2 and 4 set the speed and Esc pauses. Drag or use the wheel to move the camera.
+
+[▶ Play Game](https://antgames.ai/play/warship-workshop/)
+
+---
+

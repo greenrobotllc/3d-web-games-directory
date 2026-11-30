@@ -1,5 +1,33 @@
 # Simulator Games
 
+## Baron
+
+<img src="../games/baron/images/thumb.jpg" alt="Baron thumbnail" width="200">
+
+**Category:** Simulator
+
+A cartoon flying game over a procedurally generated world of hills and coastline. Build a biplane, turboprop or jet in the hangar, then fly free, follow a cross-country route to another airfield, or write a message in the sky with smoke. Landings are graded and earn medals.
+
+**How to Play:** W/S or the arrow keys pitch, A/D roll and Q/E rudder. Number keys set the throttle, F/V the flaps, B brakes and C switches camera. Hold Space for smoke in Skywriting. Gamepads and touch controls work too.
+
+[▶ Play Game](https://baron.by.dai.studio/)
+
+---
+
+## Cayley
+
+<img src="../games/cayley/images/thumb.jpg" alt="Cayley thumbnail" width="200">
+
+**Category:** Simulator
+
+A serious flight simulator in a browser tab. Fly nine real light aircraft and a glider, with a physics model built from each plane's published geometry, over real terrain and satellite imagery anywhere on Earth, with live weather, a working cockpit and failures you can trigger.
+
+**How to Play:** Pick an aircraft, an airport and the weather, then press Fly. The arrow keys work the yoke, A/D the rudder and W/S the throttle; F/V set flaps and Space brakes. C changes the view and Z engages the autopilot. The full key list is on the menu.
+
+[▶ Play Game](https://lauramionel.github.io/cayley-flight-simulator/)
+
+---
+
 ## Courier Shift
 
 <img src="../games/courier-shift/images/thumb.jpg" alt="Courier Shift thumbnail" width="200">

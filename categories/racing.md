@@ -28,6 +28,20 @@ A futuristic racing game inspired by F-Zero and Wipeout. Race through stunning n
 
 ---
 
+## LibreCorsa
+
+<img src="../games/librecorsa/images/thumb.jpg" alt="LibreCorsa thumbnail" width="200">
+
+**Category:** Racing
+
+An open-source racing simulator that runs in the browser, with detailed 500 Hz physics, tyre wear and drying rain. Choose from open-wheelers and a GT3 car on 16 circuits, then race AI drivers, chase ghosts, take the weekly challenge or join a scheduled online race.
+
+**How to Play:** Press any key, click or tap to enter the track. It supports keyboard, game controllers and steering wheels with force feedback; the game shows its controls on screen. Pick a circuit and car, then drive.
+
+[▶ Play Game](https://librecorsa.org/)
+
+---
+
 ## Madalin Stunt Cars 2
 
 <img src="../games/madalin-stunt-cars-2/images/thumb.jpg" alt="Madalin Stunt Cars 2 thumbnail" width="200">
@@ -39,6 +53,20 @@ An open-world stunt driving game with a selection of high-performance cars and l
 **How to Play:** Use WASD or arrow keys to drive: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Press Space for handbrake to drift. R to reset your car if you get stuck. On mobile, use the on-screen controls. Explore the maps freely and challenge yourself to perform impressive stunts.
 
 [▶ Play Game](https://www.crazygames.com/game/madalin-stunt-cars-2)
+
+---
+
+## Mars Rally Championship
+
+<img src="../games/mars-rally-championship/images/thumb.jpg" alt="Mars Rally Championship thumbnail" width="200">
+
+**Category:** Racing
+
+A free rally game set on Mars, built with three.js. Drive an electric rover through low-gravity dunes, basins and ridges against the clock, with a daily seeded stage, dust-storm variants that drain your battery, ghost replays and online rooms for up to 8 drivers.
+
+**How to Play:** Play with keyboard, gamepad or touch (phones in landscape). A short tutorial teaches steering, braking and the handbrake turn before your first timed run. Pass every gate and reach the finish as fast as you can.
+
+[▶ Play Game](https://marsrallychampionship.com/)
 
 ---
 

@@ -42,6 +42,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## Baron
+
+<img src="../games/baron/images/thumb.jpg" alt="Baron thumbnail" width="200">
+
+**Category:** Simulator
+
+A cartoon flying game over a procedurally generated world of hills and coastline. Build a biplane, turboprop or jet in the hangar, then fly free, follow a cross-country route to another airfield, or write a message in the sky with smoke. Landings are graded and earn medals.
+
+**How to Play:** W/S or the arrow keys pitch, A/D roll and Q/E rudder. Number keys set the throttle, F/V the flaps, B brakes and C switches camera. Hold Space for smoke in Skywriting. Gamepads and touch controls work too.
+
+[▶ Play Game](https://baron.by.dai.studio/)
+
+---
+
 ## Bichitos Rumble
 
 <img src="../games/bichitos-rumble/images/thumb.jpg" alt="Bichitos Rumble thumbnail" width="200">
@@ -112,6 +126,20 @@ A 3D first-person shooter with arcade-style gameplay. Battle through various lev
 
 ---
 
+## Cayley
+
+<img src="../games/cayley/images/thumb.jpg" alt="Cayley thumbnail" width="200">
+
+**Category:** Simulator
+
+A serious flight simulator in a browser tab. Fly nine real light aircraft and a glider, with a physics model built from each plane's published geometry, over real terrain and satellite imagery anywhere on Earth, with live weather, a working cockpit and failures you can trigger.
+
+**How to Play:** Pick an aircraft, an airport and the weather, then press Fly. The arrow keys work the yoke, A/D the rudder and W/S the throttle; F/V set flaps and Space brakes. C changes the view and Z engages the autopilot. The full key list is on the menu.
+
+[▶ Play Game](https://lauramionel.github.io/cayley-flight-simulator/)
+
+---
+
 ## Courier Shift
 
 <img src="../games/courier-shift/images/thumb.jpg" alt="Courier Shift thumbnail" width="200">
@@ -151,6 +179,20 @@ A free 3D battle royale on a shrinking island. Twelve contestants smash crates f
 **How to Play:** WASD to move, mouse or drag to look, click or J to attack, Space to jump, Shift or right-click to dodge-roll, Q to switch weapons, Tab for the scoreboard. Walk over loot to take it and over food to heal. Land three hits in a row for a heavy finisher, and keep to high ground at night because the sea drains your health. Touch: left thumb moves, drag on the right to look, the big button attacks.
 
 [▶ Play Game](https://daybreak.greenrobot.com/)
+
+---
+
+## Devayan: The Ten Drops of Amrita
+
+<img src="../games/devayan/images/thumb.jpg" alt="Devayan: The Ten Drops of Amrita thumbnail" width="200">
+
+**Category:** Adventure
+
+A free, open-source 3D action-exploration game drawn from Indian mythology. Free ten sanctums from an army of shadows on foot with your bow, then wake a flying sky-chariot and climb all the way to orbit to face the eclipse demon. Built in plain three.js, with every model and sound made in code.
+
+**How to Play:** WASD to move, the mouse to aim, click or F to fire your bow. E boards or leaves the Vimana; in flight Space climbs, C descends and 1-3 pick an astra. M opens the map for fast travel and Tab the quest log.
+
+[▶ Play Game](https://yashdatir.github.io/My-Games/javascript/devayan/index.html)
 
 ---
 
@@ -263,6 +305,20 @@ A horde survival game where you pick one of nine classes and try to last ten min
 **How to Play:** Best on a computer. The first three zones and one hero need no account; signing in with Discord unlocks the rest and co-op for up to four players. The game shows its controls on screen.
 
 [▶ Play Game](https://fullsendsurvive.com/)
+
+---
+
+## HelloRun
+
+<img src="../games/hellorun/images/thumb.jpg" alt="HelloRun thumbnail" width="200">
+
+**Category:** Other
+
+A three.js classic from 2013: a hypnotic runner where you race down a glowing corridor in time with an electronic track. The speed and visuals pulse to the beat of the music. It won a Webby for Best Game and was a Chrome Experiment.
+
+**How to Play:** Press Run game, then move up and down to slip past the barriers and survive as long as you can. Works with mouse, keyboard or touch screen.
+
+[▶ Play Game](https://helloenjoy.itch.io/hellorun)
 
 ---
 
@@ -406,6 +462,34 @@ A fast-paced first-person shooter with low-poly graphics and advanced movement m
 
 ---
 
+## LibreCorsa
+
+<img src="../games/librecorsa/images/thumb.jpg" alt="LibreCorsa thumbnail" width="200">
+
+**Category:** Racing
+
+An open-source racing simulator that runs in the browser, with detailed 500 Hz physics, tyre wear and drying rain. Choose from open-wheelers and a GT3 car on 16 circuits, then race AI drivers, chase ghosts, take the weekly challenge or join a scheduled online race.
+
+**How to Play:** Press any key, click or tap to enter the track. It supports keyboard, game controllers and steering wheels with force feedback; the game shows its controls on screen. Pick a circuit and car, then drive.
+
+[▶ Play Game](https://librecorsa.org/)
+
+---
+
+## Luke and the Lost Relic of Atlas
+
+<img src="../games/luke-lost-relic-of-atlas/images/thumb.jpg" alt="Luke and the Lost Relic of Atlas thumbnail" width="200">
+
+**Category:** Action
+
+A polished 3D take on the brick breaker. Smash through six levels and a boss fight while a central pile grows whenever you stop attacking, chaining combos and grabbing power-ups such as multiball, laser and magnet. Each level is rated with stars for speed and full clears.
+
+**How to Play:** Bounce the ball off your paddle to break the bricks. The game shows its controls on screen; a desktop computer is recommended.
+
+[▶ Play Game](https://game.pixila.net/)
+
+---
+
 ## Madalin Stunt Cars 2
 
 <img src="../games/madalin-stunt-cars-2/images/thumb.jpg" alt="Madalin Stunt Cars 2 thumbnail" width="200">
@@ -431,6 +515,20 @@ A free anime-styled 3D multiplayer RPG that drops you straight onto a tutorial b
 **How to Play:** WASD to run and move the mouse to look around. Follow the on-screen tutorial to learn the rest.
 
 [▶ Play Game](https://manablade.com/)
+
+---
+
+## Mars Rally Championship
+
+<img src="../games/mars-rally-championship/images/thumb.jpg" alt="Mars Rally Championship thumbnail" width="200">
+
+**Category:** Racing
+
+A free rally game set on Mars, built with three.js. Drive an electric rover through low-gravity dunes, basins and ridges against the clock, with a daily seeded stage, dust-storm variants that drain your battery, ghost replays and online rooms for up to 8 drivers.
+
+**How to Play:** Play with keyboard, gamepad or touch (phones in landscape). A short tutorial teaches steering, braking and the handbrake turn before your first timed run. Pass every gate and reach the finish as fast as you can.
+
+[▶ Play Game](https://marsrallychampionship.com/)
 
 ---
 
@@ -602,6 +700,20 @@ A 15-minute strategy card game played on a 3D seaside resort. Draft rooms and am
 
 ---
 
+## Robot Rooms
+
+<img src="../games/robot-rooms/images/thumb.jpg" alt="Robot Rooms thumbnail" width="200">
+
+**Category:** Sandbox
+
+Robot Rooms is a free multiplayer 3D sandbox made of rooms. You walk from room to room through their doors, build with blocks beside whoever is there, hang paintings, light up lamps, set up fans and cannons, and keep a robot pet that follows you around. There is nothing to download and no account to make: you come in as a guest.
+
+**How to Play:** Drag on the screen to walk and turn, or use WASD or the arrow keys. Click a door to go through it. Type a message and press Send to chat. To build, switch to Edit mode with the button at the top (or press M), click a block, then add a block beside it, remove it or repaint it. A short tutorial shows the rest when you first arrive.
+
+[▶ Play Game](https://app.thingspool.net/?ref=3dwebgames)
+
+---
+
 ## Rocket Bot Royale
 
 <img src="../games/rocket-bot-royale/images/thumb.jpg" alt="Rocket Bot Royale thumbnail" width="200">
@@ -762,11 +874,11 @@ The web version of the popular endless runner game where you escape from temple 
 
 **Category:** Adventure
 
-A stylish 3D game where you fly a plane through a colorful world, collecting items. Originally created as a Three.js tutorial, this game features beautiful low-poly visuals, smooth animations, and simple yet engaging gameplay in a vibrant environment.
+The official full-game version of the classic three.js experiment, rebuilt in 2026 by its original creator, Karim Maaloul. Pilot a little low-poly plane over a stylized sea, gather energy to stay in the air and dodge whatever gets in your way, and see how far you can fly.
 
-**How to Play:** Use your mouse or touch input to control the plane's movement. Move the cursor left and right to steer the plane horizontally, up and down to control altitude. Collect the floating coins while avoiding obstacles. The game demonstrates core concepts of 3D web development with an appealing aesthetic.
+**How to Play:** Fly as far as you can: gather energy to stay in the air and avoid the obstacles in your path. The game shows its controls on screen and works on desktop and phones.
 
-[▶ Play Game](https://tympanus.net/Tutorials/TheAviator/)
+[▶ Play Game](https://aviator.yakudoo.games/)
 
 ---
 
@@ -865,6 +977,20 @@ A voxel-style first-person shooter with various vehicles and game modes. Engage 
 **How to Play:** Use WASD to move, Space to jump, and Shift to sprint. Mouse to aim and left-click to shoot. Press E to enter vehicles, Q for special abilities. On mobile, use the virtual controls. Work with your team to complete objectives or be the last player standing in battle royale mode.
 
 [▶ Play Game](https://warbrokers.io)
+
+---
+
+## Warship Workshop
+
+<img src="../games/warship-workshop/images/thumb.jpg" alt="Warship Workshop thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D space auto battler. Design a warship part by part within weight and power limits, or let Auto Design build one, choose a tactic and watch it fight a rival on its own. Win to climb an online ladder of 1000 places and unlock bigger ship classes and new parts, with nothing to buy.
+
+**How to Play:** Press Edit Ship and click or drag parts onto the hull (R turns, M mirrors, Delete removes). Pick a Tactic and press Fight; 1, 2 and 4 set the speed and Esc pauses. Drag or use the wheel to move the camera.
+
+[▶ Play Game](https://antgames.ai/play/warship-workshop/)
 
 ---
 

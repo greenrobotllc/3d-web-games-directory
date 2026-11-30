@@ -14,6 +14,20 @@ An interactive 3D portfolio where you drive a car through a playful environment
 
 ---
 
+## HelloRun
+
+<img src="../games/hellorun/images/thumb.jpg" alt="HelloRun thumbnail" width="200">
+
+**Category:** Other
+
+A three.js classic from 2013: a hypnotic runner where you race down a glowing corridor in time with an electronic track. The speed and visuals pulse to the beat of the music. It won a Webby for Best Game and was a Chrome Experiment.
+
+**How to Play:** Press Run game, then move up and down to slip past the barriers and survive as long as you can. Works with mouse, keyboard or touch screen.
+
+[▶ Play Game](https://helloenjoy.itch.io/hellorun)
+
+---
+
 ## Interland
 
 <img src="../games/interland/images/thumb.jpg" alt="Interland thumbnail" width="200">

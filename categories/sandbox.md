@@ -14,6 +14,20 @@ Mojang's official browser release of the original 2009 creative build of Minecra
 
 ---
 
+## Robot Rooms
+
+<img src="../games/robot-rooms/images/thumb.jpg" alt="Robot Rooms thumbnail" width="200">
+
+**Category:** Sandbox
+
+Robot Rooms is a free multiplayer 3D sandbox made of rooms. You walk from room to room through their doors, build with blocks beside whoever is there, hang paintings, light up lamps, set up fans and cannons, and keep a robot pet that follows you around. There is nothing to download and no account to make: you come in as a guest.
+
+**How to Play:** Drag on the screen to walk and turn, or use WASD or the arrow keys. Click a door to go through it. Type a message and press Send to chat. To build, switch to Edit mode with the button at the top (or press M), click a block, then add a block beside it, remove it or repaint it. A short tutorial shows the rest when you first arrive.
+
+[▶ Play Game](https://app.thingspool.net/?ref=3dwebgames)
+
+---
+
 ## Townscaper
 
 <img src="../games/townscaper/images/thumb.jpg" alt="Townscaper thumbnail" width="200">

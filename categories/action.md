@@ -42,6 +42,20 @@ A first-person dungeon crawler by Little Workshop. Explore the dungeon room by r
 
 ---
 
+## Luke and the Lost Relic of Atlas
+
+<img src="../games/luke-lost-relic-of-atlas/images/thumb.jpg" alt="Luke and the Lost Relic of Atlas thumbnail" width="200">
+
+**Category:** Action
+
+A polished 3D take on the brick breaker. Smash through six levels and a boss fight while a central pile grows whenever you stop attacking, chaining combos and grabbing power-ups such as multiball, laser and magnet. Each level is rated with stars for speed and full clears.
+
+**How to Play:** Bounce the ball off your paddle to break the bricks. The game shows its controls on screen; a desktop computer is recommended.
+
+[▶ Play Game](https://game.pixila.net/)
+
+---
+
 ## Tunnel Rush
 
 <img src="../games/tunnel-rush/images/thumb.jpg" alt="Tunnel Rush thumbnail" width="200">

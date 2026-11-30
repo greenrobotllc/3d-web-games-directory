@@ -53,19 +53,24 @@ jobs:
           fi
           # GitHub keeps only one run waiting per concurrency group, so when several games are merged
           # in quick succession a waiting run can be cancelled and its games skipped. Every push run
-          # therefore also picks up any game that still has no cover.
+          # therefore also picks up any game that still has no cover. Only games that pass the
+          # validator are added: an invalid file that didn't change in this push gets a warning
+          # instead, so it can't fail the run and block covers for every other game.
           if [ "$EVENT" = "push" ]; then
-            # A game.json that can't be parsed is skipped with a warning: adding it would fail
-            # validation for the whole run and block covers for every other game.
-            unreadable="$RUNNER_TEMP/unreadable-games"
-            : > "$unreadable"
-            missed=$(find games -mindepth 2 -maxdepth 2 -name game.json | sort | while read -r f; do
-              if ! shot=$(jq -r '.screenshot // empty' "$f" 2>/dev/null); then echo "$f" >> "$unreadable"; continue; fi
-              if [ -z "$shot" ] || [ ! -f ".${shot}" ]; then basename "$(dirname "$f")"; fi
-            done | tr '\n' ' ')
-            while read -r f; do echo "::warning file=$f::Can't parse $f; skipped it when looking for games with no cover"; done < "$unreadable"
-            if [ -n "${missed// /}" ]; then echo "Games with no cover yet: $missed"; fi
-            games=$(for g in $games $missed; do echo "$g"; done | sort -u | tr '\n' ' ')
+            missed=""
+            for f in $(find games -mindepth 2 -maxdepth 2 -name game.json | sort); do
+              id=$(basename "$(dirname "$f")")
+              case " $games " in *" $id "*) continue ;; esac
+              shot=$(jq -r '.screenshot // empty' "$f" 2>/dev/null || true)
+              if [ -n "$shot" ] && [ -f ".${shot}" ]; then continue; fi
+              if problems=$(node scripts/validate-games.js "$id" 2>&1); then
+                missed="$missed $id"
+              else
+                echo "::warning file=$f::$f has no cover but doesn't pass validation, so it was skipped: $(echo "$problems" | grep -v '^$' | tail -n 3 | tr '\n' ' ')"
+              fi
+            done
+            if [ -n "$missed" ]; then echo "Games with no cover yet:$missed"; fi
+            games="$games $missed"
           fi
           # Keep only safe folder names (same rule as validate-games.js) before the list is used anywhere else.
           games=$(for g in $games; do echo "$g"; done | grep -E '^[a-z0-9]([a-z0-9.-]{0,62}[a-z0-9])?$' | grep -v '\.\.' | tr '\n' ' ' || true)

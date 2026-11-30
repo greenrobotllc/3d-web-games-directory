@@ -3,5 +3,7 @@
   "url": "https://marsrallychampionship.com/",
   "description": "A free rally game set on Mars, built with three.js. Drive an electric rover through low-gravity dunes, basins and ridges against the clock, with a daily seeded stage, dust-storm variants that drain your battery, ghost replays and online rooms for up to 8 drivers.",
   "how_to_play": "Play with keyboard, gamepad or touch (phones in landscape). A short tutorial teaches steering, braking and the handbrake turn before your first timed run. Pass every gate and reach the finish as fast as you can.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/mars-rally-championship/images/thumb.jpg",
+  "screenshot": "/games/mars-rally-championship/screenshots/mars-rally-championship-2026-11-30T03-50-54-705Z.jpg"
 }

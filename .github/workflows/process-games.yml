@@ -51,6 +51,17 @@ jobs:
           else
             games=$(git diff --name-only --diff-filter=AM "$BEFORE" "$AFTER" -- 'games/*/game.json' | xargs -r -n1 dirname | xargs -r -n1 basename | tr '\n' ' ')
           fi
+          # GitHub keeps only one run waiting per concurrency group, so when several games are merged
+          # in quick succession a waiting run can be cancelled and its games skipped. Every push run
+          # therefore also picks up any game that still has no cover.
+          if [ "$EVENT" = "push" ]; then
+            missed=$(find games -mindepth 2 -maxdepth 2 -name game.json | sort | while read -r f; do
+              shot=$(jq -r '.screenshot // empty' "$f" 2>/dev/null || true)
+              if [ -z "$shot" ] || [ ! -f ".${shot}" ]; then basename "$(dirname "$f")"; fi
+            done | tr '\n' ' ')
+            if [ -n "${missed// /}" ]; then echo "Games with no cover yet: $missed"; fi
+            games=$(for g in $games $missed; do echo "$g"; done | sort -u | tr '\n' ' ')
+          fi
           # Keep only safe folder names (same rule as validate-games.js) before the list is used anywhere else.
           games=$(for g in $games; do echo "$g"; done | grep -E '^[a-z0-9]([a-z0-9.-]{0,62}[a-z0-9])?$' | grep -v '\.\.' | tr '\n' ' ' || true)
           games=$(echo $games)

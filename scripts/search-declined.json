@@ -15,5 +15,9 @@
   "https://robostorm.io/": "Server refuses connections; removed from the directory (2026-11)",
   "https://rocketbotroyale.com/": "Now a third-party ad portal; the game is listed at its official address (2026-11)",
   "https://playgama.ai/play/f7fu5zpii62rmj": "Tinker Shelf is only linked on a third-party game portal (2026-11-30)",
-  "https://cundi.neocities.org/pixel-peaks": "Pixel Peaks is an interactive diorama, not a game (2026-11-30)"
+  "https://cundi.neocities.org/pixel-peaks": "Pixel Peaks is an interactive diorama, not a game (2026-11-30)",
+  "https://no-light-above.galvoralabs.com/": "2D canvas game, not 3D (2026-12-01)",
+  "https://try.treegazing.workers.dev/": "Ambient experience under a tree, not a game (2026-12-01)",
+  "https://stunts-online.com/": "Online remake that uses a 1990 commercial game's name (2026-12-01)",
+  "https://www.gamepix.com/play/pitchbound": "Pitchbound is only linked on a third-party game portal (2026-12-01)"
 }

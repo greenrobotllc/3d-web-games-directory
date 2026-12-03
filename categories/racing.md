@@ -154,3 +154,17 @@ A chaotic multiplayer kart racing game with power-ups and battle elements. Race 
 
 ---
 
+## SP13KTRA
+
+<img src="../games/sp13ktra/images/thumb.jpg" alt="SP13KTRA thumbnail" width="200">
+
+**Category:** Racing
+
+An anti-gravity racer by Frank Force, made in 13 kilobytes for js13kGames 2026. Eight 3D circuits, each with its own colour, sky and generated techno track, with tunnels, banked bowls and a figure eight against seven rival craft. Your best time and placing on each circuit are saved.
+
+**How to Play:** W, Up or the left mouse button to accelerate; steer with the mouse, arrow keys or A/D. Right mouse or Shift for turbo, Space or middle mouse to brake. Turbo and crashes drain your energy and rainbow strips refill it. Finish a race to unlock the next circuit.
+
+[▶ Play Game](https://play.js13kgames.com/sp13ktra/)
+
+---
+

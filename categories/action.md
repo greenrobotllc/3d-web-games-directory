@@ -56,6 +56,20 @@ A polished 3D take on the brick breaker. Smash through six levels and a boss fig
 
 ---
 
+## Orb Knight
+
+<img src="../games/orb-knight/images/thumb.jpg" alt="Orb Knight thumbnail" width="200">
+
+**Category:** Action
+
+A 3D action roguelite made with three.js for Gamedev.js Jam 2026. You are a small orb machine fighting room by room out of a giant castle machine, collecting gears and fitting new modules that change your weapon, armour and moves between battles.
+
+**How to Play:** Click Run game. WASD or the arrow keys to move, the mouse to aim, left-click to shoot, right-click or F for a sword attack, Space to jump, R to reload and E to open your loadout.
+
+[▶ Play Game](https://eugenedraitsev.itch.io/orb-knight)
+
+---
+
 ## Safed Sagar
 
 <img src="../games/safed-sagar/images/thumb.jpg" alt="Safed Sagar thumbnail" width="200">

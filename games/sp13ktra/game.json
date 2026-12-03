@@ -3,5 +3,7 @@
   "url": "https://play.js13kgames.com/sp13ktra/",
   "description": "An anti-gravity racer by Frank Force, made in 13 kilobytes for js13kGames 2026. Eight 3D circuits, each with its own colour, sky and generated techno track, with tunnels, banked bowls and a figure eight against seven rival craft. Your best time and placing on each circuit are saved.",
   "how_to_play": "W, Up or the left mouse button to accelerate; steer with the mouse, arrow keys or A/D. Right mouse or Shift for turbo, Space or middle mouse to brake. Turbo and crashes drain your energy and rainbow strips refill it. Finish a race to unlock the next circuit.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/sp13ktra/images/thumb.jpg",
+  "screenshot": "/games/sp13ktra/screenshots/sp13ktra-2026-12-03T18-28-43-617Z.jpg"
 }

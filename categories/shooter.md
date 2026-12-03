@@ -28,6 +28,20 @@ A first-person snowball fight: four against four with bots across eight winter m
 
 ---
 
+## Panzercorn
+
+<img src="../games/panzercorn/images/thumb.jpg" alt="Panzercorn thumbnail" width="200">
+
+**Category:** Shooter
+
+A first-person rail shooter that fits in 13 kilobytes and placed second overall in js13kGames 2026. Fly a magic carpet through 3D valleys and lock rainbow beams onto waves of unicorn-themed enemies and bosses. Built for WebXR headsets, and also playable on desktop and phones.
+
+**How to Play:** WASD flies the carpet. Hold the left mouse button, sweep over enemies to lock on (up to five), then release to fire. On a phone, drag to move and lock, and lift your finger to fire. In VR, steer with the left controller stick or hand and aim with the right.
+
+[▶ Play Game](https://play.js13kgames.com/panzercorn/)
+
+---
+
 ## Sky Critters
 
 <img src="../games/sky-critters/images/thumb.jpg" alt="Sky Critters thumbnail" width="200">

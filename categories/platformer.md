@@ -42,3 +42,17 @@ A fan-made 3D platformer created for the Neuro-sama game jam. Guide the characte
 
 ---
 
+## Unifrost
+
+<img src="../games/unifrost/images/thumb.jpg" alt="Unifrost thumbnail" width="200">
+
+**Category:** Platformer
+
+A cel-shaded 3D platformer made in 13 kilobytes for js13kGames 2026. Guide a galloping unicorn across floating cloud islands to recover the seven shards of a broken rainbow bridge, using its horn to stick to walls and fling itself upward. Desktop only.
+
+**How to Play:** WASD to move, Space to jump, and the mouse to turn the camera. Once unlocked, press Space again in mid-air to make a rainbow. Run at walls to plant your horn and flip up them. Checkpoints respawn you nearby after a fall.
+
+[▶ Play Game](https://play.js13kgames.com/unifrost/)
+
+---
+

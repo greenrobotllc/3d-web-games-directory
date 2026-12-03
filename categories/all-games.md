@@ -756,6 +756,20 @@ A free 3D golf game with three 18-hole courses full of terrain, water and forest
 
 ---
 
+## Orb Knight
+
+<img src="../games/orb-knight/images/thumb.jpg" alt="Orb Knight thumbnail" width="200">
+
+**Category:** Action
+
+A 3D action roguelite made with three.js for Gamedev.js Jam 2026. You are a small orb machine fighting room by room out of a giant castle machine, collecting gears and fitting new modules that change your weapon, armour and moves between battles.
+
+**How to Play:** Click Run game. WASD or the arrow keys to move, the mouse to aim, left-click to shoot, right-click or F for a sword attack, Space to jump, R to reload and E to open your loadout.
+
+[▶ Play Game](https://eugenedraitsev.itch.io/orb-knight)
+
+---
+
 ## Outlier: Unlimited Krillion Game
 
 <img src="../games/outlier-unlimited-krillion/images/thumb.jpg" alt="Outlier: Unlimited Krillion Game thumbnail" width="200">
@@ -767,6 +781,20 @@ A free unlimited Krillion-style rare-answer trivia game with no daily cap. Name 
 **How to Play:** You get a category (e.g. name a river, a cheese, an NBA team) and one answer. Type your answer: obvious picks score a little, rare correct picks score a lot. Your S/A/B grade decides how far the UFO flies. Play in any browser, desktop or mobile, no download.
 
 [▶ Play Game](https://playkrillion.net/)
+
+---
+
+## Panzercorn
+
+<img src="../games/panzercorn/images/thumb.jpg" alt="Panzercorn thumbnail" width="200">
+
+**Category:** Shooter
+
+A first-person rail shooter that fits in 13 kilobytes and placed second overall in js13kGames 2026. Fly a magic carpet through 3D valleys and lock rainbow beams onto waves of unicorn-themed enemies and bosses. Built for WebXR headsets, and also playable on desktop and phones.
+
+**How to Play:** WASD flies the carpet. Hold the left mouse button, sweep over enemies to lock on (up to five), then release to fire. On a phone, drag to move and lock, and lift your finger to fire. In VR, steer with the left controller stick or hand and aim with the right.
+
+[▶ Play Game](https://play.js13kgames.com/panzercorn/)
 
 ---
 
@@ -893,6 +921,20 @@ The iconic MMORPG with a browser-accessible version. Explore the vast fantasy wo
 **How to Play:** Use mouse clicks to move, interact with objects, and attack enemies. Access skills, inventory, and other menus through the interface. Choose between the modern RS3 version or Old School RuneScape for a classic experience. Create a character and develop various skills like combat, crafting, and magic while completing quests and interacting with other players.
 
 [▶ Play Game](https://www.runescape.com/)
+
+---
+
+## SP13KTRA
+
+<img src="../games/sp13ktra/images/thumb.jpg" alt="SP13KTRA thumbnail" width="200">
+
+**Category:** Racing
+
+An anti-gravity racer by Frank Force, made in 13 kilobytes for js13kGames 2026. Eight 3D circuits, each with its own colour, sky and generated techno track, with tunnels, banked bowls and a figure eight against seven rival craft. Your best time and placing on each circuit are saved.
+
+**How to Play:** W, Up or the left mouse button to accelerate; steer with the mouse, arrow keys or A/D. Right mouse or Shift for turbo, Space or middle mouse to brake. Turbo and crashes drain your energy and rainbow strips refill it. Finish a race to unlock the next circuit.
+
+[▶ Play Game](https://play.js13kgames.com/sp13ktra/)
 
 ---
 
@@ -1145,6 +1187,20 @@ A fast-paced 3D tunnel avoidance game built with Babylon.js. Speed through color
 **How to Play:** Use left and right arrow keys or A/D to rotate the tunnel and avoid hitting obstacles. The game automatically propels you forward at increasing speeds. In two-player mode, each player controls half of the screen. React quickly to navigate through gaps in the obstacles and survive as long as possible.
 
 [▶ Play Game](https://poki.com/en/g/tunnel-rush)
+
+---
+
+## Unifrost
+
+<img src="../games/unifrost/images/thumb.jpg" alt="Unifrost thumbnail" width="200">
+
+**Category:** Platformer
+
+A cel-shaded 3D platformer made in 13 kilobytes for js13kGames 2026. Guide a galloping unicorn across floating cloud islands to recover the seven shards of a broken rainbow bridge, using its horn to stick to walls and fling itself upward. Desktop only.
+
+**How to Play:** WASD to move, Space to jump, and the mouse to turn the camera. Once unlocked, press Space again in mid-air to make a rainbow. Run at walls to plant your horn and flip up them. Checkpoints respawn you nearby after a fall.
+
+[▶ Play Game](https://play.js13kgames.com/unifrost/)
 
 ---
 

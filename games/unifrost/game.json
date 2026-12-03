@@ -3,5 +3,7 @@
   "url": "https://play.js13kgames.com/unifrost/",
   "description": "A cel-shaded 3D platformer made in 13 kilobytes for js13kGames 2026. Guide a galloping unicorn across floating cloud islands to recover the seven shards of a broken rainbow bridge, using its horn to stick to walls and fling itself upward. Desktop only.",
   "how_to_play": "WASD to move, Space to jump, and the mouse to turn the camera. Once unlocked, press Space again in mid-air to make a rainbow. Run at walls to plant your horn and flip up them. Checkpoints respawn you nearby after a fall.",
-  "category": "Platformer"
+  "category": "Platformer",
+  "thumbnail": "/games/unifrost/images/thumb.jpg",
+  "screenshot": "/games/unifrost/screenshots/unifrost-2026-12-03T18-28-56-787Z.jpg"
 }

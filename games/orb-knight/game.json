@@ -1,0 +1,7 @@
+{
+  "title": "Orb Knight",
+  "url": "https://eugenedraitsev.itch.io/orb-knight",
+  "description": "A 3D action roguelite made with three.js for Gamedev.js Jam 2026. You are a small orb machine fighting room by room out of a giant castle machine, collecting gears and fitting new modules that change your weapon, armour and moves between battles.",
+  "how_to_play": "Click Run game. WASD or the arrow keys to move, the mouse to aim, left-click to shoot, right-click or F for a sword attack, Space to jump, R to reload and E to open your loadout.",
+  "category": "Action"
+}

@@ -3,5 +3,7 @@
   "url": "https://approach-world-atc.app/",
   "description": "A 3D air traffic control simulator at a fictional international airport. Guide arriving and departing planes through ground, tower and approach, watch from the tower or the cockpit, and speed up time when traffic is quiet. Runs on desktop and phones.",
   "how_to_play": "Use the radar, flight strips and radio command panels to give instructions to aircraft. A built-in tutorial and help screen explain the commands; camera buttons switch between tower, orbit, follow and chase views.",
-  "category": "Simulator"
+  "category": "Simulator",
+  "thumbnail": "/games/approach-world-atc/images/thumb.jpg",
+  "screenshot": "/games/approach-world-atc/screenshots/approach-world-atc-2026-12-03T02-48-46-525Z.jpg"
 }

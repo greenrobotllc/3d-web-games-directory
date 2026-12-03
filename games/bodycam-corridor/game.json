@@ -3,5 +3,7 @@
   "url": "https://bodycam-crawler.vercel.app/",
   "description": "A short first-person horror game seen through a distorted bodycam. Walk a dark corridor with a flashlight while unexplained monsters hunt you; each one reacts to light, sound or where you step, and every run draws a different mix. All textures and sounds are generated in code.",
   "how_to_play": "Mouse to look, WASD to move, Shift to run and C to walk silently. F toggles the flashlight and Esc pauses. On phones, use the left stick and swipe on the right half. Survive and work out what killed you from the hint on the death screen.",
-  "category": "Horror"
+  "category": "Horror",
+  "thumbnail": "/games/bodycam-corridor/images/thumb.jpg",
+  "screenshot": "/games/bodycam-corridor/screenshots/bodycam-corridor-2026-12-03T02-48-59-889Z.jpg"
 }

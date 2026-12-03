@@ -28,6 +28,20 @@ A realistic 3D drifting game with a focus on authentic drift mechanics and car c
 
 ---
 
+## GrowBlocks Rally
+
+<img src="../games/growblocks-rally/images/thumb.jpg" alt="GrowBlocks Rally thumbnail" width="200">
+
+**Category:** Racing
+
+A rally game you drive from the cockpit, with a co-driver calling pace notes. Stages run through city streets, mountain passes, gravel, snow and desert, with optional damage, a daily stage and ghosts of the fastest runs to chase. Play as a guest; signing in is optional.
+
+**How to Play:** Drive with the keyboard, a gamepad or touch controls. Switch between the cockpit and a chase camera, pick arcade or pro handling, and set the fastest time on each stage.
+
+[▶ Play Game](https://growblocks.xyz/rally)
+
+---
+
 ## HexGL
 
 <img src="../games/hexgl/images/thumb.jpg" alt="HexGL thumbnail" width="200">

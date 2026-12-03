@@ -56,6 +56,20 @@ A polished 3D take on the brick breaker. Smash through six levels and a boss fig
 
 ---
 
+## Safed Sagar
+
+<img src="../games/safed-sagar/images/thumb.jpg" alt="Safed Sagar thumbnail" width="200">
+
+**Category:** Action
+
+An arcade air-combat game where you fly a MiG-21 over real Himalayan terrain built from elevation data. Six sorties and a free flight mode, with volumetric clouds, storms, day and night, and a full cockpit view. Free and open source.
+
+**How to Play:** WASD or the arrow keys to fly, Shift for throttle and afterburner, F or left-click for the gun, Space or right-click for missiles and X for flares. Tab picks the next target and C changes the camera. Gamepad and touch also work.
+
+[▶ Play Game](https://oss-web-3d.vercel.app/)
+
+---
+
 ## Tunnel Rush
 
 <img src="../games/tunnel-rush/images/thumb.jpg" alt="Tunnel Rush thumbnail" width="200">

@@ -1,5 +1,19 @@
 # Platformer Games
 
+## Fjäll
+
+<img src="../games/fjall/images/thumb.jpg" alt="Fjäll thumbnail" width="200">
+
+**Category:** Platformer
+
+A cosy climbing game made for a winter game jam. A storm has buried the mountain, and you play a fox carrying a letter up through the snow to a cabin near the summit. Other players can climb alongside you.
+
+**How to Play:** WASD or arrow keys to move, Space to jump, Shift to sprint and F to interact. Hold the left mouse button to throw a snowball and B to build a snowman; number keys play emotes. Gamepads work too.
+
+[▶ Play Game](https://thatotherfish.itch.io/fjall)
+
+---
+
 ## FLOAT
 
 <img src="../games/float/images/thumb.jpg" alt="FLOAT thumbnail" width="200">

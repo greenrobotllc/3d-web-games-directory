@@ -14,6 +14,20 @@ A first-person stealth horror game that fits in 13 kilobytes, and the overall wi
 
 ---
 
+## Bodycam: Corridor A
+
+<img src="../games/bodycam-corridor/images/thumb.jpg" alt="Bodycam: Corridor A thumbnail" width="200">
+
+**Category:** Horror
+
+A short first-person horror game seen through a distorted bodycam. Walk a dark corridor with a flashlight while unexplained monsters hunt you; each one reacts to light, sound or where you step, and every run draws a different mix. All textures and sounds are generated in code.
+
+**How to Play:** Mouse to look, WASD to move, Shift to run and C to walk silently. F toggles the flashlight and Esc pauses. On phones, use the left stick and swipe on the right half. Survive and work out what killed you from the hint on the death screen.
+
+[▶ Play Game](https://bodycam-crawler.vercel.app/)
+
+---
+
 ## Nine Loops: Subway
 
 <img src="../games/nine-loops-subway/images/thumb.jpg" alt="Nine Loops: Subway thumbnail" width="200">

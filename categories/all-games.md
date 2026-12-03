@@ -56,6 +56,20 @@ Open-wheel formula racing with a 22-car grid, tyre wear, DRS overtaking and chan
 
 ---
 
+## Approach: World ATC
+
+<img src="../games/approach-world-atc/images/thumb.jpg" alt="Approach: World ATC thumbnail" width="200">
+
+**Category:** Simulator
+
+A 3D air traffic control simulator at a fictional international airport. Guide arriving and departing planes through ground, tower and approach, watch from the tower or the cockpit, and speed up time when traffic is quiet. Runs on desktop and phones.
+
+**How to Play:** Use the radar, flight strips and radio command panels to give instructions to aircraft. A built-in tutorial and help screen explain the commands; camera buttons switch between tower, orbit, follow and chase views.
+
+[▶ Play Game](https://approach-world-atc.app/)
+
+---
+
 ## Baron
 
 <img src="../games/baron/images/thumb.jpg" alt="Baron thumbnail" width="200">
@@ -81,6 +95,20 @@ An arena brawler where nine animal characters headbutt each other off a platform
 **How to Play:** WASD to move, Space to headbutt, J and K for abilities and L for your ultimate. Press R to restart. Knock your rivals off the edge and be the last one standing. Gamepads are supported.
 
 [▶ Play Game](https://www.bichitosrumble.com/)
+
+---
+
+## Bodycam: Corridor A
+
+<img src="../games/bodycam-corridor/images/thumb.jpg" alt="Bodycam: Corridor A thumbnail" width="200">
+
+**Category:** Horror
+
+A short first-person horror game seen through a distorted bodycam. Walk a dark corridor with a flashlight while unexplained monsters hunt you; each one reacts to light, sound or where you step, and every run draws a different mix. All textures and sounds are generated in code.
+
+**How to Play:** Mouse to look, WASD to move, Shift to run and C to walk silently. F toggles the flashlight and Esc pauses. On phones, use the left stick and swipe on the right half. Survive and work out what killed you from the hint on the death screen.
+
+[▶ Play Game](https://bodycam-crawler.vercel.app/)
 
 ---
 
@@ -294,6 +322,20 @@ A World War II-themed capture the flag FPS built with PlayCanvas. Battle against
 
 ---
 
+## Fjäll
+
+<img src="../games/fjall/images/thumb.jpg" alt="Fjäll thumbnail" width="200">
+
+**Category:** Platformer
+
+A cosy climbing game made for a winter game jam. A storm has buried the mountain, and you play a fox carrying a letter up through the snow to a cabin near the summit. Other players can climb alongside you.
+
+**How to Play:** WASD or arrow keys to move, Space to jump, Shift to sprint and F to interact. Hold the left mouse button to throw a snowball and B to build a snowman; number keys play emotes. Gamepads work too.
+
+[▶ Play Game](https://thatotherfish.itch.io/fjall)
+
+---
+
 ## Fly.Pieter.com
 
 <img src="../games/fly.pieter.com/images/thumb.jpg" alt="Fly.Pieter.com thumbnail" width="200">
@@ -333,6 +375,20 @@ A horde survival game where you pick one of nine classes and try to last ten min
 **How to Play:** Best on a computer. The first three zones and one hero need no account; signing in with Discord unlocks the rest and co-op for up to four players. The game shows its controls on screen.
 
 [▶ Play Game](https://fullsendsurvive.com/)
+
+---
+
+## GrowBlocks Rally
+
+<img src="../games/growblocks-rally/images/thumb.jpg" alt="GrowBlocks Rally thumbnail" width="200">
+
+**Category:** Racing
+
+A rally game you drive from the cockpit, with a co-driver calling pace notes. Stages run through city streets, mountain passes, gravel, snow and desert, with optional damage, a daily stage and ghosts of the fastest runs to chase. Play as a guest; signing in is optional.
+
+**How to Play:** Drive with the keyboard, a gamepad or touch controls. Switch between the cockpit and a chase camera, pick arcade or pro handling, and set the fastest time on each stage.
+
+[▶ Play Game](https://growblocks.xyz/rally)
 
 ---
 
@@ -781,6 +837,20 @@ A beautiful 3D flying game built with PlayCanvas where you pilot a biplane throu
 **How to Play:** Press and hold the mouse button or touch the screen to climb, release to dive. On mobile, simply tap and hold anywhere on the screen. Collect coins for points and fly through rings for speed boosts. Avoid obstacles like mountains and trees!
 
 [▶ Play Game](https://playcanv.as/p/JtL2iqIH/)
+
+---
+
+## Safed Sagar
+
+<img src="../games/safed-sagar/images/thumb.jpg" alt="Safed Sagar thumbnail" width="200">
+
+**Category:** Action
+
+An arcade air-combat game where you fly a MiG-21 over real Himalayan terrain built from elevation data. Six sorties and a free flight mode, with volumetric clouds, storms, day and night, and a full cockpit view. Free and open source.
+
+**How to Play:** WASD or the arrow keys to fly, Shift for throttle and afterburner, F or left-click for the gun, Space or right-click for missiles and X for flares. Tab picks the next target and C changes the camera. Gamepad and touch also work.
+
+[▶ Play Game](https://oss-web-3d.vercel.app/)
 
 ---
 

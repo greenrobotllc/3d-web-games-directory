@@ -308,6 +308,20 @@ A unique third-person shooter set in a colorful farm environment. Battle against
 
 ---
 
+## Fast & Fable
+
+<img src="../games/fast-and-fable/images/thumb.jpg" alt="Fast & Fable thumbnail" width="200">
+
+**Category:** Racing
+
+A night-time drifting racer with a career mode, synth soundtrack and raymarched graphics, all squeezed into under half a megabyte. Made by an AI agent for the compo.tv size-limited demo showcase.
+
+**How to Play:** The game shows its controls on screen. On the page, F goes full screen and X restarts.
+
+[▶ Play Game](https://compo.tv/w/fast-fable)
+
+---
+
 ## Fields of Fury
 
 <img src="../games/fields-of-fury/images/thumb.jpg" alt="Fields of Fury thumbnail" width="200">
@@ -445,6 +459,20 @@ A third-person survival and crafting game in a stylised, procedurally generated 
 **How to Play:** Choose Singleplayer or Online Multiplayer. WASD to move, Shift to run, Space to jump and R to open your inventory. The first quests on screen get you started.
 
 [▶ Play Game](https://hollowlands.andreelias.dev/)
+
+---
+
+## Holmstead
+
+<img src="../games/holmstead/images/thumb.jpg" alt="Holmstead thumbnail" width="200">
+
+**Category:** MMO
+
+A cosy multiplayer island game in a shared sea. You start on a single forest tile, chop and sell wood at the dock, and grow your island tile by tile into a homestead next to other players, with fishing, diving, treasure and boss fights along the way.
+
+**How to Play:** Pick a nickname and press Play (an email is optional, only to keep your island across devices). Click trees to chop them and right-click a tile to see what you can do there. The game guides you with on-screen steps.
+
+[▶ Play Game](https://playholmstead.com/)
 
 ---
 
@@ -700,6 +728,20 @@ A colorful 3D endless runner featuring the lovable character Om Nom from the Cut
 
 ---
 
+## Omnistew
+
+<img src="../games/omnistew/images/thumb.jpg" alt="Omnistew thumbnail" width="200">
+
+**Category:** RTS
+
+A multiplayer territory-conquest strategy game on 3D terraced maps for up to 100 players. Split your population between gold-earning workers and troops, expand and attack your neighbours, build towns, ladders and harbours, and use nukes that raise or sink the land.
+
+**How to Play:** Pick a lobby and click to choose a spawn. Drag to pan, scroll to zoom and middle-drag to rotate. Hold right-click and flick left to attack or expand, right to build, down to ally. Sliders set the worker and attack ratios. Take 80% of the land to win.
+
+[▶ Play Game](https://omnistew.io/)
+
+---
+
 ## One Fairway Golf
 
 <img src="../games/one-fairway-golf/images/thumb.jpg" alt="One Fairway Golf thumbnail" width="200">
@@ -725,6 +767,20 @@ A free unlimited Krillion-style rare-answer trivia game with no daily cap. Name 
 **How to Play:** You get a category (e.g. name a river, a cheese, an NBA team) and one answer. Type your answer: obvious picks score a little, rare correct picks score a lot. Your S/A/B grade decides how far the UFO flies. Play in any browser, desktop or mobile, no download.
 
 [▶ Play Game](https://playkrillion.net/)
+
+---
+
+## Paper Sky Rally
+
+<img src="../games/paper-sky-rally/images/thumb.jpg" alt="Paper Sky Rally thumbnail" width="200">
+
+**Category:** Racing
+
+Fly a folded paper plane through a large shared sky over a paper city, mountains and coast, alongside other pilots. Race through ring courses against AI rivals or friends, ride thermals and storms, pull stunts and earn points to buy new planes.
+
+**How to Play:** W/S or the up/down arrows climb and dive, A/D or left/right bank and turn. Space or Shift boosts, B is the airbrake, Q and E do barrel rolls and F loops. Press R at a start gate to race a course, and H shows the full controls.
+
+[▶ Play Game](https://paperskyrally.com/)
 
 ---
 

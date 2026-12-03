@@ -28,6 +28,20 @@ A realistic 3D drifting game with a focus on authentic drift mechanics and car c
 
 ---
 
+## Fast & Fable
+
+<img src="../games/fast-and-fable/images/thumb.jpg" alt="Fast & Fable thumbnail" width="200">
+
+**Category:** Racing
+
+A night-time drifting racer with a career mode, synth soundtrack and raymarched graphics, all squeezed into under half a megabyte. Made by an AI agent for the compo.tv size-limited demo showcase.
+
+**How to Play:** The game shows its controls on screen. On the page, F goes full screen and X restarts.
+
+[▶ Play Game](https://compo.tv/w/fast-fable)
+
+---
+
 ## GrowBlocks Rally
 
 <img src="../games/growblocks-rally/images/thumb.jpg" alt="GrowBlocks Rally thumbnail" width="200">
@@ -95,6 +109,20 @@ A free rally game set on Mars, built with three.js. Drive an electric rover thro
 **How to Play:** Play with keyboard, gamepad or touch (phones in landscape). A short tutorial teaches steering, braking and the handbrake turn before your first timed run. Pass every gate and reach the finish as fast as you can.
 
 [▶ Play Game](https://marsrallychampionship.com/)
+
+---
+
+## Paper Sky Rally
+
+<img src="../games/paper-sky-rally/images/thumb.jpg" alt="Paper Sky Rally thumbnail" width="200">
+
+**Category:** Racing
+
+Fly a folded paper plane through a large shared sky over a paper city, mountains and coast, alongside other pilots. Race through ring courses against AI rivals or friends, ride thermals and storms, pull stunts and earn points to buy new planes.
+
+**How to Play:** W/S or the up/down arrows climb and dive, A/D or left/right bank and turn. Space or Shift boosts, B is the airbrake, Q and E do barrel rolls and F loops. Press R at a start gate to race a course, and H shows the full controls.
+
+[▶ Play Game](https://paperskyrally.com/)
 
 ---
 

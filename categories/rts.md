@@ -14,6 +14,20 @@ A real-time territory strategy game on a neon circuit board. Build robots that c
 
 ---
 
+## Omnistew
+
+<img src="../games/omnistew/images/thumb.jpg" alt="Omnistew thumbnail" width="200">
+
+**Category:** RTS
+
+A multiplayer territory-conquest strategy game on 3D terraced maps for up to 100 players. Split your population between gold-earning workers and troops, expand and attack your neighbours, build towns, ladders and harbours, and use nukes that raise or sink the land.
+
+**How to Play:** Pick a lobby and click to choose a spawn. Drag to pan, scroll to zoom and middle-drag to rotate. Hold right-click and flick left to attack or expand, right to build, down to ally. Sliders set the worker and attack ratios. Take 80% of the land to win.
+
+[▶ Play Game](https://omnistew.io/)
+
+---
+
 ## Warzone 2100
 
 <img src="../games/warzone-2100/images/thumb.jpg" alt="Warzone 2100 thumbnail" width="200">

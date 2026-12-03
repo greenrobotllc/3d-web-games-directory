@@ -86,8 +86,9 @@
         },
         {
             "name": "MMO",
-            "game_count": 1,
+            "game_count": 2,
             "games": [
+                "holmstead",
                 "mana-blade"
             ]
         },
@@ -134,23 +135,26 @@
         },
         {
             "name": "RTS",
-            "game_count": 2,
+            "game_count": 3,
             "games": [
                 "botgrid",
+                "omnistew",
                 "warzone-2100"
             ]
         },
         {
             "name": "Racing",
-            "game_count": 9,
+            "game_count": 11,
             "games": [
                 "apex-gp",
                 "drift-hunters",
+                "fast-and-fable",
                 "growblocks-rally",
                 "hexgl",
                 "librecorsa",
                 "madalin-stunt-cars-2",
                 "mars-rally-championship",
+                "paper-sky-rally",
                 "polytrack",
                 "smash-karts"
             ]
@@ -424,6 +428,16 @@
             "thumbnail": "\/games\/farm-clash-3d\/images\/thumb.jpg"
         },
         {
+            "id": "fast-and-fable",
+            "title": "Fast & Fable",
+            "description": "A night-time drifting racer with a career mode, synth soundtrack and raymarched graphics, all squeezed into under half a megabyte. Made by an AI agent for the compo.tv size-limited demo showcase.",
+            "url": "https:\/\/compo.tv\/w\/fast-fable",
+            "category": "Racing",
+            "how_to_play": "The game shows its controls on screen. On the page, F goes full screen and X restarts.",
+            "screenshot": "\/games\/fast-and-fable\/screenshots\/fast-and-fable-2026-12-03T02-56-57-756Z.jpg",
+            "thumbnail": "\/games\/fast-and-fable\/images\/thumb.jpg"
+        },
+        {
             "id": "fields-of-fury",
             "title": "Fields of Fury",
             "description": "A World War II-themed capture the flag FPS built with PlayCanvas. Battle against other players in team-based matches across historically inspired maps. Features multiple soldier classes, authentic weapons, and vehicles from the era in a fast-paced multiplayer environment.",
@@ -532,6 +546,16 @@
             "how_to_play": "Choose Singleplayer or Online Multiplayer. WASD to move, Shift to run, Space to jump and R to open your inventory. The first quests on screen get you started.",
             "screenshot": "\/games\/hollowlands\/screenshots\/hollowlands-2026-11-11T04-59-10-807Z.jpg",
             "thumbnail": "\/games\/hollowlands\/images\/thumb.jpg"
+        },
+        {
+            "id": "holmstead",
+            "title": "Holmstead",
+            "description": "A cosy multiplayer island game in a shared sea. You start on a single forest tile, chop and sell wood at the dock, and grow your island tile by tile into a homestead next to other players, with fishing, diving, treasure and boss fights along the way.",
+            "url": "https:\/\/playholmstead.com\/",
+            "category": "MMO",
+            "how_to_play": "Pick a nickname and press Play (an email is optional, only to keep your island across devices). Click trees to chop them and right-click a tile to see what you can do there. The game guides you with on-screen steps.",
+            "screenshot": "\/games\/holmstead\/screenshots\/holmstead-2026-12-03T02-57-18-206Z.jpg",
+            "thumbnail": "\/games\/holmstead\/images\/thumb.jpg"
         },
         {
             "id": "huss-valley-game",
@@ -714,6 +738,16 @@
             "thumbnail": "\/games\/om-nom-run\/images\/thumb.jpg"
         },
         {
+            "id": "omnistew",
+            "title": "Omnistew",
+            "description": "A multiplayer territory-conquest strategy game on 3D terraced maps for up to 100 players. Split your population between gold-earning workers and troops, expand and attack your neighbours, build towns, ladders and harbours, and use nukes that raise or sink the land.",
+            "url": "https:\/\/omnistew.io\/",
+            "category": "RTS",
+            "how_to_play": "Pick a lobby and click to choose a spawn. Drag to pan, scroll to zoom and middle-drag to rotate. Hold right-click and flick left to attack or expand, right to build, down to ally. Sliders set the worker and attack ratios. Take 80% of the land to win.",
+            "screenshot": "\/games\/omnistew\/screenshots\/omnistew-2026-12-03T02-57-29-182Z.jpg",
+            "thumbnail": "\/games\/omnistew\/images\/thumb.jpg"
+        },
+        {
             "id": "one-fairway-golf",
             "title": "One Fairway Golf",
             "description": "A free 3D golf game with three 18-hole courses full of terrain, water and forest, a daily hole that everyone plays once, and real-time multiplayer in stroke play, match play and 2v2 alternate shot. Currently in open beta.",
@@ -732,6 +766,16 @@
             "how_to_play": "You get a category (e.g. name a river, a cheese, an NBA team) and one answer. Type your answer: obvious picks score a little, rare correct picks score a lot. Your S\/A\/B grade decides how far the UFO flies. Play in any browser, desktop or mobile, no download.",
             "screenshot": "\/games\/outlier-unlimited-krillion\/screenshots\/outlier-unlimited-krillion-2026-11-11T00-24-24-548Z.jpg",
             "thumbnail": "\/games\/outlier-unlimited-krillion\/images\/thumb.jpg"
+        },
+        {
+            "id": "paper-sky-rally",
+            "title": "Paper Sky Rally",
+            "description": "Fly a folded paper plane through a large shared sky over a paper city, mountains and coast, alongside other pilots. Race through ring courses against AI rivals or friends, ride thermals and storms, pull stunts and earn points to buy new planes.",
+            "url": "https:\/\/paperskyrally.com\/",
+            "category": "Racing",
+            "how_to_play": "W\/S or the up\/down arrows climb and dive, A\/D or left\/right bank and turn. Space or Shift boosts, B is the airbrake, Q and E do barrel rolls and F loops. Press R at a start gate to race a course, and H shows the full controls.",
+            "screenshot": "\/games\/paper-sky-rally\/screenshots\/paper-sky-rally-2026-12-03T02-57-50-427Z.jpg",
+            "thumbnail": "\/games\/paper-sky-rally\/images\/thumb.jpg"
         },
         {
             "id": "pixel-warfare",

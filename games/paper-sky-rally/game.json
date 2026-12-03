@@ -3,5 +3,7 @@
   "url": "https://paperskyrally.com/",
   "description": "Fly a folded paper plane through a large shared sky over a paper city, mountains and coast, alongside other pilots. Race through ring courses against AI rivals or friends, ride thermals and storms, pull stunts and earn points to buy new planes.",
   "how_to_play": "W/S or the up/down arrows climb and dive, A/D or left/right bank and turn. Space or Shift boosts, B is the airbrake, Q and E do barrel rolls and F loops. Press R at a start gate to race a course, and H shows the full controls.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/paper-sky-rally/images/thumb.jpg",
+  "screenshot": "/games/paper-sky-rally/screenshots/paper-sky-rally-2026-12-03T02-57-50-427Z.jpg"
 }

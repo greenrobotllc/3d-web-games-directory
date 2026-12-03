@@ -3,5 +3,7 @@
   "url": "https://compo.tv/w/fast-fable",
   "description": "A night-time drifting racer with a career mode, synth soundtrack and raymarched graphics, all squeezed into under half a megabyte. Made by an AI agent for the compo.tv size-limited demo showcase.",
   "how_to_play": "The game shows its controls on screen. On the page, F goes full screen and X restarts.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/fast-and-fable/images/thumb.jpg",
+  "screenshot": "/games/fast-and-fable/screenshots/fast-and-fable-2026-12-03T02-56-57-756Z.jpg"
 }

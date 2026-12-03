@@ -3,5 +3,7 @@
   "url": "https://playholmstead.com/",
   "description": "A cosy multiplayer island game in a shared sea. You start on a single forest tile, chop and sell wood at the dock, and grow your island tile by tile into a homestead next to other players, with fishing, diving, treasure and boss fights along the way.",
   "how_to_play": "Pick a nickname and press Play (an email is optional, only to keep your island across devices). Click trees to chop them and right-click a tile to see what you can do there. The game guides you with on-screen steps.",
-  "category": "MMO"
+  "category": "MMO",
+  "thumbnail": "/games/holmstead/images/thumb.jpg",
+  "screenshot": "/games/holmstead/screenshots/holmstead-2026-12-03T02-57-18-206Z.jpg"
 }

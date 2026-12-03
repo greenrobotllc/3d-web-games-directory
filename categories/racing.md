@@ -168,3 +168,17 @@ An anti-gravity racer by Frank Force, made in 13 kilobytes for js13kGames 2026. 
 
 ---
 
+## Suncrest GT
+
+<img src="../games/suncrest-gt/images/thumb.jpg" alt="Suncrest GT thumbnail" width="200">
+
+**Category:** Racing
+
+Arcade circuit racing against rival cars on a sunset track with viaducts, guardrails and lanterns. Drift through corners, save nitro for the straights and chase a better lap time. Made with the AI game maker HolyMolly; every car and track prop is a 3D model generated with Tripo.
+
+**How to Play:** W/S or the arrow keys to accelerate and brake, A/D or left/right to steer, Space to drift, Shift for nitro, R to get back on the track, Esc to pause. On phones there are on-screen touch controls.
+
+[▶ Play Game](https://game.holymolly.ai/artifact/r/run_ffb703a6036f495b98678a82d15edef100000000/index.html)
+
+---
+

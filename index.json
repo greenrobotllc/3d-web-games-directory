@@ -146,7 +146,7 @@
         },
         {
             "name": "Racing",
-            "game_count": 12,
+            "game_count": 13,
             "games": [
                 "apex-gp",
                 "drift-hunters",
@@ -159,7 +159,8 @@
                 "paper-sky-rally",
                 "polytrack",
                 "smash-karts",
-                "sp13ktra"
+                "sp13ktra",
+                "suncrest-gt"
             ]
         },
         {
@@ -991,6 +992,16 @@
             "how_to_play": "Use WASD or arrow keys to move around. Click and drag to look around. On mobile, use the virtual joystick and touch to look around. Join other players in this shared space!",
             "screenshot": "\/games\/summer-afternoon\/screenshots\/summer-afternoon-2025-05-18T03-46-18-965Z.jpg",
             "thumbnail": "\/games\/summer-afternoon\/images\/thumb.jpg"
+        },
+        {
+            "id": "suncrest-gt",
+            "title": "Suncrest GT",
+            "description": "Arcade circuit racing against rival cars on a sunset track with viaducts, guardrails and lanterns. Drift through corners, save nitro for the straights and chase a better lap time. Made with the AI game maker HolyMolly; every car and track prop is a 3D model generated with Tripo.",
+            "url": "https:\/\/game.holymolly.ai\/artifact\/r\/run_ffb703a6036f495b98678a82d15edef100000000\/index.html",
+            "category": "Racing",
+            "how_to_play": "W\/S or the arrow keys to accelerate and brake, A\/D or left\/right to steer, Space to drift, Shift for nitro, R to get back on the track, Esc to pause. On phones there are on-screen touch controls.",
+            "screenshot": "\/games\/suncrest-gt\/screenshots\/suncrest-gt-2026-12-03T18-40-24-112Z.jpg",
+            "thumbnail": "\/games\/suncrest-gt\/images\/thumb.jpg"
         },
         {
             "id": "swooop",

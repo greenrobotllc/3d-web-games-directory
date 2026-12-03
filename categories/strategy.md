@@ -14,6 +14,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## RoadRival
+
+<img src="../games/roadrival/images/thumb.jpg" alt="RoadRival thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D tower-defense game where you lay out the road the enemy waves must take, then line it with towers to protect your castle. Play a long solo campaign or take on another player online.
+
+**How to Play:** Lay out the road the enemies must follow, then place and upgrade towers along it. Start with the tutorial battle; the game shows its controls on screen.
+
+[▶ Play Game](https://roadrival.io/)
+
+---
+
 ## Warship Workshop
 
 <img src="../games/warship-workshop/images/thumb.jpg" alt="Warship Workshop thumbnail" width="200">

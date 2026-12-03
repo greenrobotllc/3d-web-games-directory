@@ -3,5 +3,7 @@
   "url": "https://roadrival.io/",
   "description": "A 3D tower-defense game where you lay out the road the enemy waves must take, then line it with towers to protect your castle. Play a long solo campaign or take on another player online.",
   "how_to_play": "Lay out the road the enemies must follow, then place and upgrade towers along it. Start with the tutorial battle; the game shows its controls on screen.",
-  "category": "Strategy"
+  "category": "Strategy",
+  "thumbnail": "/games/roadrival/images/thumb.jpg",
+  "screenshot": "/games/roadrival/screenshots/roadrival-2026-12-03T03-45-48-045Z.jpg"
 }

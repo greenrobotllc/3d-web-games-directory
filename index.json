@@ -201,9 +201,10 @@
         },
         {
             "name": "Strategy",
-            "game_count": 2,
+            "game_count": 3,
             "games": [
                 "afk-city",
+                "roadrival",
                 "warship-workshop"
             ]
         },
@@ -816,6 +817,16 @@
             "how_to_play": "Played with the mouse. Start with Learn to play for a guided game, then choose Play now for a match against two bots, or share a room code with a friend. The rulebook is linked from the menu.",
             "screenshot": "\/games\/riviera-rivals\/screenshots\/riviera-rivals-2026-11-11T05-00-49-819Z.jpg",
             "thumbnail": "\/games\/riviera-rivals\/images\/thumb.jpg"
+        },
+        {
+            "id": "roadrival",
+            "title": "RoadRival",
+            "description": "A 3D tower-defense game where you lay out the road the enemy waves must take, then line it with towers to protect your castle. Play a long solo campaign or take on another player online.",
+            "url": "https:\/\/roadrival.io\/",
+            "category": "Strategy",
+            "how_to_play": "Lay out the road the enemies must follow, then place and upgrade towers along it. Start with the tutorial battle; the game shows its controls on screen.",
+            "screenshot": "\/games\/roadrival\/screenshots\/roadrival-2026-12-03T03-45-48-045Z.jpg",
+            "thumbnail": "\/games\/roadrival\/images\/thumb.jpg"
         },
         {
             "id": "robot-rooms",

@@ -840,6 +840,20 @@ A 15-minute strategy card game played on a 3D seaside resort. Draft rooms and am
 
 ---
 
+## RoadRival
+
+<img src="../games/roadrival/images/thumb.jpg" alt="RoadRival thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D tower-defense game where you lay out the road the enemy waves must take, then line it with towers to protect your castle. Play a long solo campaign or take on another player online.
+
+**How to Play:** Lay out the road the enemies must follow, then place and upgrade towers along it. Start with the tutorial battle; the game shows its controls on screen.
+
+[▶ Play Game](https://roadrival.io/)
+
+---
+
 ## Robot Rooms
 
 <img src="../games/robot-rooms/images/thumb.jpg" alt="Robot Rooms thumbnail" width="200">

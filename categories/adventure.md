@@ -42,6 +42,20 @@ An open-world 3D pirate adventure. Sail an open sea, trade between harbors, figh
 
 ---
 
+## Odd & Out
+
+<img src="../games/odd-and-out/images/thumb.jpg" alt="Odd & Out thumbnail" width="200">
+
+**Category:** Adventure
+
+Two stranded aliens explore floating islands that change every game, ride elevators, dodge strange creatures and hunt for the missing parts of their crashed ship. Play solo, online with a friend or in split screen. By Anderson Mancini.
+
+**How to Play:** The game shows its controls on screen. Explore the islands and collect every missing ship part to repair the ship.
+
+[▶ Play Game](https://odd-and-out-game.vercel.app/)
+
+---
+
 ## Plume
 
 <img src="../games/plume/images/thumb.jpg" alt="Plume thumbnail" width="200">

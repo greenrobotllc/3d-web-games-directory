@@ -112,3 +112,31 @@ A cooking simulation set in a detailed 3D kitchen. Make popcorn, eggs, pancakes,
 
 ---
 
+## Techy Repair House
+
+<img src="../games/techy-repair-house/images/thumb.jpg" alt="Techy Repair House thumbnail" width="200">
+
+**Category:** Simulator
+
+A cozy phone repair shop simulator. Customers bring in dead phones and cracked tablets along with their stories; you take each device to the bench, undo the screws, lift the back, unplug connectors, measure with a USB tester and multimeter, swap the faulty part and put it all back together. The free browser demo covers the first two workdays; the full game is a paid desktop download. In English and Spanish.
+
+**How to Play:** Press Play (Jugar) on the page. The game is played with the mouse (or touch): talk to customers at the counter, then pick tools and click parts of the device on the bench. It explains each step on screen, and you can ask for a hint or open the teardown manual. Esc pauses.
+
+[▶ Play Game](https://games.viseni.com/game/techy-repair-house)
+
+---
+
+## Tidewater
+
+<img src="../games/tidewater/images/thumb.jpg" alt="Tidewater thumbnail" width="200">
+
+**Category:** Simulator
+
+An island fishing game by Daniel Greenheck. Take your boat out to the shallows, the reef and the deep water, land fish before dark, sell them at the pier and spend the money on better gear. Which fish bite depends on where you cast and the time of day.
+
+**How to Play:** Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.
+
+[▶ Play Game](https://dgreenheck.github.io/tidewater/)
+
+---
+

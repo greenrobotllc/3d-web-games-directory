@@ -42,6 +42,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## ALONE
+
+<img src="../games/alone/images/thumb.jpg" alt="ALONE thumbnail" width="200">
+
+**Category:** Survival
+
+A quiet story-driven survival game in low-poly isometric 3D. Years after the world went silent, Danny lives by himself in a mountain cabin: feeding hens, watering the garden, chopping wood, fishing and cycling out to scavenge. Each night he turns on the radio, and one night someone answers. Keep the shelter supplied through 12-day seasons, defend it on the nights when strangers come, and pass the time with radio chess, Morse code and lockpicking. In English and Spanish.
+
+**How to Play:** Press Play (Jugar) on the page. WASD or arrow keys to walk, Shift to run, E to use things. Q and R (or right-drag) turn the camera and the mouse wheel zooms. J opens the notebook, I the backpack, M the map, Esc pauses. Gamepads and touch screens also work, and progress saves automatically.
+
+[▶ Play Game](https://games.viseni.com/game/alone)
+
+---
+
 ## Apex GP
 
 <img src="../games/apex-gp/images/thumb.jpg" alt="Apex GP thumbnail" width="200">
@@ -193,6 +207,20 @@ A serious flight simulator in a browser tab. Fly nine real light aircraft and a 
 **How to Play:** Pick an aircraft, an airport and the weather, then press Fly. The arrow keys work the yoke, A/D the rudder and W/S the throttle; F/V set flaps and Space brakes. C changes the view and Z engages the autopilot. The full key list is on the menu.
 
 [▶ Play Game](https://lauramionel.github.io/cayley-flight-simulator/)
+
+---
+
+## CosmoKick.io
+
+<img src="../games/cosmokick-io/images/thumb.jpg" alt="CosmoKick.io thumbnail" width="200">
+
+**Category:** Sports
+
+A physics-based football game played with jetpacks in space. Pick one of three characters, each with its own power such as a freeze laser, a wall blast or a ball magnet, then fly, kick and score against bots or other players. Modes include quick solo matches, a knockout cup, ranked multiplayer, daily tournaments, co-op and a zombie survival mode. Made by a solo developer, with no ads.
+
+**How to Play:** WASD to move, Space to jump and fire the jetpack, Shift to sprint or boost. Mouse to look and aim. E or right-click to kick, F or left-click to shoot or use your power. Gamepads and touch screens also work.
+
+[▶ Play Game](https://www.cosmokick.io/)
 
 ---
 
@@ -403,6 +431,20 @@ A rally game you drive from the cockpit, with a co-driver calling pace notes. St
 **How to Play:** Drive with the keyboard, a gamepad or touch controls. Switch between the cockpit and a chase camera, pick arcade or pro handling, and set the fastest time on each stage.
 
 [▶ Play Game](https://growblocks.xyz/rally)
+
+---
+
+## Hard Road
+
+<img src="../games/hard-road/images/thumb.jpg" alt="Hard Road thumbnail" width="200">
+
+**Category:** Racing
+
+A calm driving simulator across an abandoned island in post-apocalyptic Alaska, with 226 km of tarmac, gravel and dirt roads in rain, snow, day and night. There is no traffic and no objective: just you, the car and the road.
+
+**How to Play:** WASD or the arrow keys to drive and steer, Space for the handbrake, L for lights, C to switch cameras (chase, bumper, cockpit, top-down or free), F to flip the car upright and R to respawn. Drag the mouse to look around.
+
+[▶ Play Game](https://hardroad.xyz/)
 
 ---
 
@@ -711,6 +753,20 @@ An anomaly-spotting loop game set in a cyberpunk subway. You walk the same corri
 **How to Play:** Walk down the corridor. If you notice anything unusual, turn back; if everything looks normal, keep going. Nine correct choices in a row gets you out, and a wrong one resets the count. Keyboard on desktop and touch on phones; the Controls menu lists the keys.
 
 [▶ Play Game](https://design9.jp/ninecity/loops/)
+
+---
+
+## Odd & Out
+
+<img src="../games/odd-and-out/images/thumb.jpg" alt="Odd & Out thumbnail" width="200">
+
+**Category:** Adventure
+
+Two stranded aliens explore floating islands that change every game, ride elevators, dodge strange creatures and hunt for the missing parts of their crashed ship. Play solo, online with a friend or in split screen. By Anderson Mancini.
+
+**How to Play:** The game shows its controls on screen. Explore the islands and collect every missing ship part to repair the ship.
+
+[▶ Play Game](https://odd-and-out-game.vercel.app/)
 
 ---
 
@@ -1106,6 +1162,20 @@ Arcade circuit racing against rival cars on a sunset track with viaducts, guardr
 
 ---
 
+## T5C: The 5th Continent
+
+<img src="../games/t5c/images/thumb.jpg" alt="T5C: The 5th Continent thumbnail" width="200">
+
+**Category:** RPG
+
+A small open-source multiplayer RPG. You arrive on an island whose beacon has gone dark and must relight it to leave. There are no character levels: you improve the skills you use, from melee, archery and magic to mining, woodcutting, smithing and cooking, and make your own gear along the way. Everyone online shares one world, which gets harder the further you walk from the village.
+
+**How to Play:** Press Play now, then Play as guest (or create an account to keep your character). Click to move and to target enemies, and use the ability bar to attack. The game shows its other controls on screen.
+
+[▶ Play Game](https://t5c-v2.onrender.com/)
+
+---
+
 ## TANX
 
 <img src="../games/tanx/images/thumb.jpg" alt="TANX thumbnail" width="200">
@@ -1120,6 +1190,20 @@ A fast team-based tank battle from the makers of the PlayCanvas engine. You are 
 
 ---
 
+## Techy Repair House
+
+<img src="../games/techy-repair-house/images/thumb.jpg" alt="Techy Repair House thumbnail" width="200">
+
+**Category:** Simulator
+
+A cozy phone repair shop simulator. Customers bring in dead phones and cracked tablets along with their stories; you take each device to the bench, undo the screws, lift the back, unplug connectors, measure with a USB tester and multimeter, swap the faulty part and put it all back together. The free browser demo covers the first two workdays; the full game is a paid desktop download. In English and Spanish.
+
+**How to Play:** Press Play (Jugar) on the page. The game is played with the mouse (or touch): talk to customers at the counter, then pick tools and click parts of the device on the bench. It explains each step on screen, and you can ask for a hint or open the teardown manual. Esc pauses.
+
+[▶ Play Game](https://games.viseni.com/game/techy-repair-house)
+
+---
+
 ## Temple Run 2
 
 <img src="../games/temple-run-2/images/thumb.jpg" alt="Temple Run 2 thumbnail" width="200">
@@ -1131,6 +1215,20 @@ The web version of the popular endless runner game where you escape from temple 
 **How to Play:** Swipe left or right to turn, swipe up to jump, and swipe down to slide. On desktop, use arrow keys: left/right to turn, up to jump, down to slide. Tilt your device (or use A/D keys) to move side to side for collecting coins. Avoid obstacles and run as far as possible!
 
 [▶ Play Game](https://poki.com/en/g/temple-run-2)
+
+---
+
+## Tennis Town Open
+
+<img src="../games/tennis-town-open/images/thumb.jpg" alt="Tennis Town Open thumbnail" width="200">
+
+**Category:** Sports
+
+A free demo of a street-style arcade tennis game. Beat the computer in a short first match to unlock lobs and drop shots, then take on four opponents in first-to-seven matches. A marker at your feet shows where the ball will land, and holding a shot button charges a harder hit. The menus open in Japanese, with a language switch on the title screen.
+
+**How to Play:** Press Space or Enter to start. WASD or arrow keys to move and aim. K for a flat shot, J for a slice, Space or L for topspin; hold the button to charge. Tap J twice (or U) for a drop shot and Space twice (or I) for a lob. G toggles the hit-zone guide, Esc or Tab pauses. Gamepads and touch screens also work.
+
+[▶ Play Game](https://tennis-town-open.pages.dev/)
 
 ---
 
@@ -1173,6 +1271,34 @@ An endless runner where you control a rabbit on a spherical world. Built with Th
 **How to Play:** Use left and right arrow keys or A/D to move the rabbit around the planet. Jump with Space or the up arrow key to avoid obstacles. The game increases in difficulty as you progress, requiring quick reflexes and good timing. See how far you can run before hitting an obstacle!
 
 [▶ Play Game](https://codepen.io/Yakudoo/full/YGxYej)
+
+---
+
+## Threejs-Punk Drive
+
+<img src="../games/threejs-punk-drive/images/thumb.jpg" alt="Threejs-Punk Drive thumbnail" width="200">
+
+**Category:** Racing
+
+A cyberpunk driving game set in a rain-soaked neon city at night, with drifting for points, nitro, traffic, missions and a synthwave radio. You can drive alone or with up to three friends. Built with WebGPU and three.js by Anderson Mancini and Sunag.
+
+**How to Play:** The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.
+
+[▶ Play Game](https://www.threejspunk.com/)
+
+---
+
+## Tidewater
+
+<img src="../games/tidewater/images/thumb.jpg" alt="Tidewater thumbnail" width="200">
+
+**Category:** Simulator
+
+An island fishing game by Daniel Greenheck. Take your boat out to the shallows, the reef and the deep water, land fish before dark, sell them at the pier and spend the money on better gear. Which fish bite depends on where you cast and the time of day.
+
+**How to Play:** Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.
+
+[▶ Play Game](https://dgreenheck.github.io/tidewater/)
 
 ---
 

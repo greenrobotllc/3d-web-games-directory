@@ -3,5 +3,7 @@
   "url": "https://www.cosmokick.io/",
   "description": "A physics-based football game played with jetpacks in space. Pick one of three characters, each with its own power such as a freeze laser, a wall blast or a ball magnet, then fly, kick and score against bots or other players. Modes include quick solo matches, a knockout cup, ranked multiplayer, daily tournaments, co-op and a zombie survival mode. Made by a solo developer, with no ads.",
   "how_to_play": "WASD to move, Space to jump and fire the jetpack, Shift to sprint or boost. Mouse to look and aim. E or right-click to kick, F or left-click to shoot or use your power. Gamepads and touch screens also work.",
-  "category": "Sports"
+  "category": "Sports",
+  "thumbnail": "/games/cosmokick-io/images/thumb.jpg",
+  "screenshot": "/games/cosmokick-io/screenshots/cosmokick-io-2026-12-05T16-31-24-061Z.jpg"
 }

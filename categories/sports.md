@@ -1,5 +1,19 @@
 # Sports Games
 
+## CosmoKick.io
+
+<img src="../games/cosmokick-io/images/thumb.jpg" alt="CosmoKick.io thumbnail" width="200">
+
+**Category:** Sports
+
+A physics-based football game played with jetpacks in space. Pick one of three characters, each with its own power such as a freeze laser, a wall blast or a ball magnet, then fly, kick and score against bots or other players. Modes include quick solo matches, a knockout cup, ranked multiplayer, daily tournaments, co-op and a zombie survival mode. Made by a solo developer, with no ads.
+
+**How to Play:** WASD to move, Space to jump and fire the jetpack, Shift to sprint or boost. Mouse to look and aim. E or right-click to kick, F or left-click to shoot or use your power. Gamepads and touch screens also work.
+
+[▶ Play Game](https://www.cosmokick.io/)
+
+---
+
 ## One Fairway Golf
 
 <img src="../games/one-fairway-golf/images/thumb.jpg" alt="One Fairway Golf thumbnail" width="200">
@@ -25,6 +39,20 @@ Full-size 3D snooker with a custom ball physics simulation, including spin, cush
 **How to Play:** Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.
 
 [▶ Play Game](https://snookerrivals.com/)
+
+---
+
+## Tennis Town Open
+
+<img src="../games/tennis-town-open/images/thumb.jpg" alt="Tennis Town Open thumbnail" width="200">
+
+**Category:** Sports
+
+A free demo of a street-style arcade tennis game. Beat the computer in a short first match to unlock lobs and drop shots, then take on four opponents in first-to-seven matches. A marker at your feet shows where the ball will land, and holding a shot button charges a harder hit. The menus open in Japanese, with a language switch on the title screen.
+
+**How to Play:** Press Space or Enter to start. WASD or arrow keys to move and aim. K for a flat shot, J for a slice, Space or L for topspin; hold the button to charge. Tap J twice (or U) for a drop shot and Space twice (or I) for a lob. G toggles the hit-zone guide, Esc or Tab pauses. Gamepads and touch screens also work.
+
+[▶ Play Game](https://tennis-town-open.pages.dev/)
 
 ---
 

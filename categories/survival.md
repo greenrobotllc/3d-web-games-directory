@@ -1,5 +1,19 @@
 # Survival Games
 
+## ALONE
+
+<img src="../games/alone/images/thumb.jpg" alt="ALONE thumbnail" width="200">
+
+**Category:** Survival
+
+A quiet story-driven survival game in low-poly isometric 3D. Years after the world went silent, Danny lives by himself in a mountain cabin: feeding hens, watering the garden, chopping wood, fishing and cycling out to scavenge. Each night he turns on the radio, and one night someone answers. Keep the shelter supplied through 12-day seasons, defend it on the nights when strangers come, and pass the time with radio chess, Morse code and lockpicking. In English and Spanish.
+
+**How to Play:** Press Play (Jugar) on the page. WASD or arrow keys to walk, Shift to run, E to use things. Q and R (or right-drag) turn the camera and the mouse wheel zooms. J opens the notebook, I the backpack, M the map, Esc pauses. Gamepads and touch screens also work, and progress saves automatically.
+
+[▶ Play Game](https://games.viseni.com/game/alone)
+
+---
+
 ## Full Send Survive
 
 <img src="../games/full-send-survive/images/thumb.jpg" alt="Full Send Survive thumbnail" width="200">

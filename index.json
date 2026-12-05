@@ -16,11 +16,12 @@
         },
         {
             "name": "Adventure",
-            "game_count": 7,
+            "game_count": 8,
             "games": [
                 "devayan",
                 "heraclos",
                 "jolly-roger",
+                "odd-and-out",
                 "plume",
                 "santa-game-online",
                 "the-aviator",
@@ -130,9 +131,10 @@
         },
         {
             "name": "RPG",
-            "game_count": 1,
+            "game_count": 2,
             "games": [
-                "runescape"
+                "runescape",
+                "t5c"
             ]
         },
         {
@@ -146,12 +148,13 @@
         },
         {
             "name": "Racing",
-            "game_count": 13,
+            "game_count": 15,
             "games": [
                 "apex-gp",
                 "drift-hunters",
                 "fast-and-fable",
                 "growblocks-rally",
+                "hard-road",
                 "hexgl",
                 "librecorsa",
                 "madalin-stunt-cars-2",
@@ -160,7 +163,8 @@
                 "polytrack",
                 "smash-karts",
                 "sp13ktra",
-                "suncrest-gt"
+                "suncrest-gt",
+                "threejs-punk-drive"
             ]
         },
         {
@@ -184,7 +188,7 @@
         },
         {
             "name": "Simulator",
-            "game_count": 8,
+            "game_count": 10,
             "games": [
                 "approach-world-atc",
                 "baron",
@@ -193,15 +197,19 @@
                 "courier-shift",
                 "fly.pieter.com",
                 "slow-roads",
-                "stovetop"
+                "stovetop",
+                "techy-repair-house",
+                "tidewater"
             ]
         },
         {
             "name": "Sports",
-            "game_count": 2,
+            "game_count": 4,
             "games": [
+                "cosmokick-io",
                 "one-fairway-golf",
-                "snooker-rivals"
+                "snooker-rivals",
+                "tennis-town-open"
             ]
         },
         {
@@ -215,8 +223,9 @@
         },
         {
             "name": "Survival",
-            "game_count": 2,
+            "game_count": 3,
             "games": [
+                "alone",
                 "full-send-survive",
                 "hollowlands"
             ]
@@ -252,6 +261,16 @@
             "how_to_play": "Choose a mode and press Play. Auto grows the city while you watch, Classic lets you zone and design it with the mouse, and Survive is the third mode to try once you know the basics.",
             "screenshot": "\/games\/afk-city\/screenshots\/afk-city-2026-11-11T04-58-09-372Z.jpg",
             "thumbnail": "\/games\/afk-city\/images\/thumb.jpg"
+        },
+        {
+            "id": "alone",
+            "title": "ALONE",
+            "description": "A quiet story-driven survival game in low-poly isometric 3D. Years after the world went silent, Danny lives by himself in a mountain cabin: feeding hens, watering the garden, chopping wood, fishing and cycling out to scavenge. Each night he turns on the radio, and one night someone answers. Keep the shelter supplied through 12-day seasons, defend it on the nights when strangers come, and pass the time with radio chess, Morse code and lockpicking. In English and Spanish.",
+            "url": "https:\/\/games.viseni.com\/game\/alone",
+            "category": "Survival",
+            "how_to_play": "Press Play (Jugar) on the page. WASD or arrow keys to walk, Shift to run, E to use things. Q and R (or right-drag) turn the camera and the mouse wheel zooms. J opens the notebook, I the backpack, M the map, Esc pauses. Gamepads and touch screens also work, and progress saves automatically.",
+            "screenshot": "\/games\/alone\/screenshots\/alone-2026-12-05T16-31-14-803Z.jpg",
+            "thumbnail": "\/games\/alone\/images\/thumb.jpg"
         },
         {
             "id": "apex-gp",
@@ -362,6 +381,16 @@
             "how_to_play": "Pick an aircraft, an airport and the weather, then press Fly. The arrow keys work the yoke, A\/D the rudder and W\/S the throttle; F\/V set flaps and Space brakes. C changes the view and Z engages the autopilot. The full key list is on the menu.",
             "screenshot": "\/games\/cayley\/screenshots\/cayley-2026-11-30T03-49-05-694Z.jpg",
             "thumbnail": "\/games\/cayley\/images\/thumb.jpg"
+        },
+        {
+            "id": "cosmokick-io",
+            "title": "CosmoKick.io",
+            "description": "A physics-based football game played with jetpacks in space. Pick one of three characters, each with its own power such as a freeze laser, a wall blast or a ball magnet, then fly, kick and score against bots or other players. Modes include quick solo matches, a knockout cup, ranked multiplayer, daily tournaments, co-op and a zombie survival mode. Made by a solo developer, with no ads.",
+            "url": "https:\/\/www.cosmokick.io\/",
+            "category": "Sports",
+            "how_to_play": "WASD to move, Space to jump and fire the jetpack, Shift to sprint or boost. Mouse to look and aim. E or right-click to kick, F or left-click to shoot or use your power. Gamepads and touch screens also work.",
+            "screenshot": "\/games\/cosmokick-io\/screenshots\/cosmokick-io-2026-12-05T16-31-24-061Z.jpg",
+            "thumbnail": "\/games\/cosmokick-io\/images\/thumb.jpg"
         },
         {
             "id": "courier-shift",
@@ -512,6 +541,16 @@
             "how_to_play": "Drive with the keyboard, a gamepad or touch controls. Switch between the cockpit and a chase camera, pick arcade or pro handling, and set the fastest time on each stage.",
             "screenshot": "\/games\/growblocks-rally\/screenshots\/growblocks-rally-2026-12-03T02-49-40-862Z.jpg",
             "thumbnail": "\/games\/growblocks-rally\/images\/thumb.jpg"
+        },
+        {
+            "id": "hard-road",
+            "title": "Hard Road",
+            "description": "A calm driving simulator across an abandoned island in post-apocalyptic Alaska, with 226 km of tarmac, gravel and dirt roads in rain, snow, day and night. There is no traffic and no objective: just you, the car and the road.",
+            "url": "https:\/\/hardroad.xyz\/",
+            "category": "Racing",
+            "how_to_play": "WASD or the arrow keys to drive and steer, Space for the handbrake, L for lights, C to switch cameras (chase, bumper, cockpit, top-down or free), F to flip the car upright and R to respawn. Drag the mouse to look around.",
+            "screenshot": null,
+            "thumbnail": "\/games\/hard-road\/images\/thumb.jpg"
         },
         {
             "id": "hellorun",
@@ -732,6 +771,16 @@
             "how_to_play": "Walk down the corridor. If you notice anything unusual, turn back; if everything looks normal, keep going. Nine correct choices in a row gets you out, and a wrong one resets the count. Keyboard on desktop and touch on phones; the Controls menu lists the keys.",
             "screenshot": "\/games\/nine-loops-subway\/screenshots\/nine-loops-subway-2026-11-11T05-00-26-846Z.jpg",
             "thumbnail": "\/games\/nine-loops-subway\/images\/thumb.jpg"
+        },
+        {
+            "id": "odd-and-out",
+            "title": "Odd & Out",
+            "description": "Two stranded aliens explore floating islands that change every game, ride elevators, dodge strange creatures and hunt for the missing parts of their crashed ship. Play solo, online with a friend or in split screen. By Anderson Mancini.",
+            "url": "https:\/\/odd-and-out-game.vercel.app\/",
+            "category": "Adventure",
+            "how_to_play": "The game shows its controls on screen. Explore the islands and collect every missing ship part to repair the ship.",
+            "screenshot": null,
+            "thumbnail": "\/games\/odd-and-out\/images\/thumb.jpg"
         },
         {
             "id": "om-nom-run",
@@ -1014,6 +1063,16 @@
             "thumbnail": "\/games\/swooop\/images\/thumb.jpg"
         },
         {
+            "id": "t5c",
+            "title": "T5C: The 5th Continent",
+            "description": "A small open-source multiplayer RPG. You arrive on an island whose beacon has gone dark and must relight it to leave. There are no character levels: you improve the skills you use, from melee, archery and magic to mining, woodcutting, smithing and cooking, and make your own gear along the way. Everyone online shares one world, which gets harder the further you walk from the village.",
+            "url": "https:\/\/t5c-v2.onrender.com\/",
+            "category": "RPG",
+            "how_to_play": "Press Play now, then Play as guest (or create an account to keep your character). Click to move and to target enemies, and use the ability bar to attack. The game shows its other controls on screen.",
+            "screenshot": "\/games\/t5c\/screenshots\/t5c-2026-12-05T16-31-33-829Z.jpg",
+            "thumbnail": "\/games\/t5c\/images\/thumb.jpg"
+        },
+        {
             "id": "tanx",
             "title": "TANX",
             "description": "A fast team-based tank battle from the makers of the PlayCanvas engine. You are dropped straight into a live match with a random name; shoot the other teams' tanks to push your team's score up.",
@@ -1024,6 +1083,16 @@
             "thumbnail": "\/games\/tanx\/images\/thumb.jpg"
         },
         {
+            "id": "techy-repair-house",
+            "title": "Techy Repair House",
+            "description": "A cozy phone repair shop simulator. Customers bring in dead phones and cracked tablets along with their stories; you take each device to the bench, undo the screws, lift the back, unplug connectors, measure with a USB tester and multimeter, swap the faulty part and put it all back together. The free browser demo covers the first two workdays; the full game is a paid desktop download. In English and Spanish.",
+            "url": "https:\/\/games.viseni.com\/game\/techy-repair-house",
+            "category": "Simulator",
+            "how_to_play": "Press Play (Jugar) on the page. The game is played with the mouse (or touch): talk to customers at the counter, then pick tools and click parts of the device on the bench. It explains each step on screen, and you can ask for a hint or open the teardown manual. Esc pauses.",
+            "screenshot": "\/games\/techy-repair-house\/screenshots\/techy-repair-house-2026-12-05T16-31-44-373Z.jpg",
+            "thumbnail": "\/games\/techy-repair-house\/images\/thumb.jpg"
+        },
+        {
             "id": "temple-run-2",
             "title": "Temple Run 2",
             "description": "The web version of the popular endless runner game where you escape from temple guardians through ancient ruins. Run, jump, slide and turn through challenging terrain while collecting coins and power-ups. Features beautiful 3D environments and increasingly difficult obstacles.",
@@ -1032,6 +1101,16 @@
             "how_to_play": "Swipe left or right to turn, swipe up to jump, and swipe down to slide. On desktop, use arrow keys: left\/right to turn, up to jump, down to slide. Tilt your device (or use A\/D keys) to move side to side for collecting coins. Avoid obstacles and run as far as possible!",
             "screenshot": "\/games\/temple-run-2\/screenshots\/temple-run-2-2025-05-18T03-44-45-024Z.jpg",
             "thumbnail": "\/games\/temple-run-2\/images\/thumb.jpg"
+        },
+        {
+            "id": "tennis-town-open",
+            "title": "Tennis Town Open",
+            "description": "A free demo of a street-style arcade tennis game. Beat the computer in a short first match to unlock lobs and drop shots, then take on four opponents in first-to-seven matches. A marker at your feet shows where the ball will land, and holding a shot button charges a harder hit. The menus open in Japanese, with a language switch on the title screen.",
+            "url": "https:\/\/tennis-town-open.pages.dev\/",
+            "category": "Sports",
+            "how_to_play": "Press Space or Enter to start. WASD or arrow keys to move and aim. K for a flat shot, J for a slice, Space or L for topspin; hold the button to charge. Tap J twice (or U) for a drop shot and Space twice (or I) for a lob. G toggles the hit-zone guide, Esc or Tab pauses. Gamepads and touch screens also work.",
+            "screenshot": "\/games\/tennis-town-open\/screenshots\/tennis-town-open-2026-12-05T16-32-01-369Z.jpg",
+            "thumbnail": "\/games\/tennis-town-open\/images\/thumb.jpg"
         },
         {
             "id": "the-aviator",
@@ -1062,6 +1141,26 @@
             "how_to_play": "Use left and right arrow keys or A\/D to move the rabbit around the planet. Jump with Space or the up arrow key to avoid obstacles. The game increases in difficulty as you progress, requiring quick reflexes and good timing. See how far you can run before hitting an obstacle!",
             "screenshot": "\/games\/valorous-rabbit\/screenshots\/valorous-rabbit-2025-05-18T03-44-00-163Z.jpg",
             "thumbnail": "\/games\/valorous-rabbit\/images\/thumb.jpg"
+        },
+        {
+            "id": "threejs-punk-drive",
+            "title": "Threejs-Punk Drive",
+            "description": "A cyberpunk driving game set in a rain-soaked neon city at night, with drifting for points, nitro, traffic, missions and a synthwave radio. You can drive alone or with up to three friends. Built with WebGPU and three.js by Anderson Mancini and Sunag.",
+            "url": "https:\/\/www.threejspunk.com\/",
+            "category": "Racing",
+            "how_to_play": "The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.",
+            "screenshot": null,
+            "thumbnail": "\/games\/threejs-punk-drive\/images\/thumb.jpg"
+        },
+        {
+            "id": "tidewater",
+            "title": "Tidewater",
+            "description": "An island fishing game by Daniel Greenheck. Take your boat out to the shallows, the reef and the deep water, land fish before dark, sell them at the pier and spend the money on better gear. Which fish bite depends on where you cast and the time of day.",
+            "url": "https:\/\/dgreenheck.github.io\/tidewater\/",
+            "category": "Simulator",
+            "how_to_play": "Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.",
+            "screenshot": null,
+            "thumbnail": "\/games\/tidewater\/images\/thumb.jpg"
         },
         {
             "id": "townscaper",

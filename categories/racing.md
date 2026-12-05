@@ -56,6 +56,20 @@ A rally game you drive from the cockpit, with a co-driver calling pace notes. St
 
 ---
 
+## Hard Road
+
+<img src="../games/hard-road/images/thumb.jpg" alt="Hard Road thumbnail" width="200">
+
+**Category:** Racing
+
+A calm driving simulator across an abandoned island in post-apocalyptic Alaska, with 226 km of tarmac, gravel and dirt roads in rain, snow, day and night. There is no traffic and no objective: just you, the car and the road.
+
+**How to Play:** WASD or the arrow keys to drive and steer, Space for the handbrake, L for lights, C to switch cameras (chase, bumper, cockpit, top-down or free), F to flip the car upright and R to respawn. Drag the mouse to look around.
+
+[▶ Play Game](https://hardroad.xyz/)
+
+---
+
 ## HexGL
 
 <img src="../games/hexgl/images/thumb.jpg" alt="HexGL thumbnail" width="200">
@@ -179,6 +193,20 @@ Arcade circuit racing against rival cars on a sunset track with viaducts, guardr
 **How to Play:** W/S or the arrow keys to accelerate and brake, A/D or left/right to steer, Space to drift, Shift for nitro, R to get back on the track, Esc to pause. On phones there are on-screen touch controls.
 
 [▶ Play Game](https://game.holymolly.ai/artifact/r/run_ffb703a6036f495b98678a82d15edef100000000/index.html)
+
+---
+
+## Threejs-Punk Drive
+
+<img src="../games/threejs-punk-drive/images/thumb.jpg" alt="Threejs-Punk Drive thumbnail" width="200">
+
+**Category:** Racing
+
+A cyberpunk driving game set in a rain-soaked neon city at night, with drifting for points, nitro, traffic, missions and a synthwave radio. You can drive alone or with up to three friends. Built with WebGPU and three.js by Anderson Mancini and Sunag.
+
+**How to Play:** The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.
+
+[▶ Play Game](https://www.threejspunk.com/)
 
 ---
 

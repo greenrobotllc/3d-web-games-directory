@@ -3,5 +3,7 @@
   "url": "https://dgreenheck.github.io/tidewater/",
   "description": "An island fishing game by Daniel Greenheck. Take your boat out to the shallows, the reef and the deep water, land fish before dark, sell them at the pier and spend the money on better gear. Which fish bite depends on where you cast and the time of day.",
   "how_to_play": "Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.",
-  "category": "Simulator"
+  "category": "Simulator",
+  "thumbnail": "/games/tidewater/images/thumb.jpg",
+  "screenshot": "/games/tidewater/screenshots/tidewater-2026-12-05T16-33-54-376Z.jpg"
 }

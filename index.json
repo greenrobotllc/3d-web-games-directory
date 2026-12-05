@@ -549,7 +549,7 @@
             "url": "https:\/\/hardroad.xyz\/",
             "category": "Racing",
             "how_to_play": "WASD or the arrow keys to drive and steer, Space for the handbrake, L for lights, C to switch cameras (chase, bumper, cockpit, top-down or free), F to flip the car upright and R to respawn. Drag the mouse to look around.",
-            "screenshot": null,
+            "screenshot": "\/games\/hard-road\/screenshots\/hard-road-2026-12-05T16-32-37-303Z.jpg",
             "thumbnail": "\/games\/hard-road\/images\/thumb.jpg"
         },
         {
@@ -779,7 +779,7 @@
             "url": "https:\/\/odd-and-out-game.vercel.app\/",
             "category": "Adventure",
             "how_to_play": "The game shows its controls on screen. Explore the islands and collect every missing ship part to repair the ship.",
-            "screenshot": null,
+            "screenshot": "\/games\/odd-and-out\/screenshots\/odd-and-out-2026-12-05T16-33-24-443Z.jpg",
             "thumbnail": "\/games\/odd-and-out\/images\/thumb.jpg"
         },
         {
@@ -1149,7 +1149,7 @@
             "url": "https:\/\/www.threejspunk.com\/",
             "category": "Racing",
             "how_to_play": "The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.",
-            "screenshot": null,
+            "screenshot": "\/games\/threejs-punk-drive\/screenshots\/threejs-punk-drive-2026-12-05T16-33-45-356Z.jpg",
             "thumbnail": "\/games\/threejs-punk-drive\/images\/thumb.jpg"
         },
         {
@@ -1159,7 +1159,7 @@
             "url": "https:\/\/dgreenheck.github.io\/tidewater\/",
             "category": "Simulator",
             "how_to_play": "Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.",
-            "screenshot": null,
+            "screenshot": "\/games\/tidewater\/screenshots\/tidewater-2026-12-05T16-33-54-376Z.jpg",
             "thumbnail": "\/games\/tidewater\/images\/thumb.jpg"
         },
         {

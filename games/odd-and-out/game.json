@@ -3,5 +3,7 @@
   "url": "https://odd-and-out-game.vercel.app/",
   "description": "Two stranded aliens explore floating islands that change every game, ride elevators, dodge strange creatures and hunt for the missing parts of their crashed ship. Play solo, online with a friend or in split screen. By Anderson Mancini.",
   "how_to_play": "The game shows its controls on screen. Explore the islands and collect every missing ship part to repair the ship.",
-  "category": "Adventure"
+  "category": "Adventure",
+  "thumbnail": "/games/odd-and-out/images/thumb.jpg",
+  "screenshot": "/games/odd-and-out/screenshots/odd-and-out-2026-12-05T16-33-24-443Z.jpg"
 }

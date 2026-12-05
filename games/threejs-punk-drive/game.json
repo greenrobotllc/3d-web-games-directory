@@ -3,5 +3,7 @@
   "url": "https://www.threejspunk.com/",
   "description": "A cyberpunk driving game set in a rain-soaked neon city at night, with drifting for points, nitro, traffic, missions and a synthwave radio. You can drive alone or with up to three friends. Built with WebGPU and three.js by Anderson Mancini and Sunag.",
   "how_to_play": "The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/threejs-punk-drive/images/thumb.jpg",
+  "screenshot": "/games/threejs-punk-drive/screenshots/threejs-punk-drive-2026-12-05T16-33-45-356Z.jpg"
 }

@@ -29,5 +29,15 @@
   "https://shellbear.me/aoe2/": "Decompiled copy of a commercial game (2026-12-02)",
   "https://modernstunts.com/": "Remake that uses a commercial game's name (2026-12-02)",
   "https://theseventhapp.com/minigames.html?minigame=coin-toss": "Coin toss is a small physics toy, not a full game (2026-12-04)",
-  "https://www.zombiesperminute.com/": "Zombies Per Minute: new runs moved to a Steam playtest, and it does not run on mobile (2026-12-05)"
+  "https://www.zombiesperminute.com/": "Zombies Per Minute: new runs moved to a Steam playtest, and it does not run on mobile (2026-12-05)",
+  "https://ducklings.io/": "Ducklings is ad-supported: its script includes banner and full-screen ads (2026-12-06)",
+  "https://starblast.io/": "Ad scripts from several ad networks on the landing page (2026-12-06)",
+  "https://ev.io/": "Ad scripts from several ad networks on the landing page (2026-12-06)",
+  "https://krew.io/": "Now redirects to a third-party AI game platform that asks for sign-up (2026-12-06)",
+  "https://ships3d.io/": "Domain is parked and redirects elsewhere (2026-12-06)",
+  "https://warbot.io/": "Ad-supported; gameplay not checked (2026-12-06)",
+  "https://nend.io/": "Ad-supported; gameplay not checked (2026-12-06)",
+  "https://craftnite.io/": "Ad-supported; gameplay not checked (2026-12-06)",
+  "https://kour.io/": "Ad-supported; gameplay not checked (2026-12-06)",
+  "https://missile-game.bwhmather.com/": "Missile Game is drawn with SVG, not WebGL (2026-12-06)"
 }

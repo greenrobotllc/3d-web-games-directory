@@ -1,0 +1,7 @@
+{
+  "title": "Parallax Shift",
+  "url": "https://x-t-e-r.itch.io/parallax-shift",
+  "description": "A 3D perspective puzzle game in eight chapters, made with three.js for GitHub Game Off 2026. Turn a brass diorama and flatten the camera from perspective to orthographic so that broken bridges line up, then walk a clockwork lantern courier across to the beacon. Later chapters add colour phases, light beams, rotating causeways and a mirrored twin.",
+  "how_to_play": "Click a tile or use WASD or the arrow keys to move the courier. Q and E turn the diorama 90 degrees. Shift or Space switches between perspective and flat view. From chapter 4, F switches between the amber and cyan phases. Z undoes a step and R restarts the chapter.",
+  "category": "Puzzle"
+}

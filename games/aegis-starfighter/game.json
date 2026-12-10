@@ -1,0 +1,7 @@
+{
+  "title": "Aegis Starfighter",
+  "url": "https://aegis.cikinodapz.dev/",
+  "description": "A 3D space shooter built with three.js. Fly one of six starfighters through ten sectors of enemy waves and bosses, or try the endless survival mode. Weapon pickups evolve your guns from a basic pulse blaster through missiles, railguns, chain lightning and combat drones, and credits buy permanent ship upgrades in the hangar.",
+  "how_to_play": "Move with WASD or the arrow keys and fire with Space or the left mouse button. E or Shift triggers your ship's ultimate once it has charged, and Esc pauses. Settings offer a top-down or chase camera, auto-fire and mouse steering. Touch controls work on phones.",
+  "category": "Shooter"
+}

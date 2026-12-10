@@ -1,0 +1,7 @@
+{
+  "title": "Protocol '91",
+  "url": "https://protocol91.davjzk.com/",
+  "description": "An open-source first-person survival and puzzle game by David Jendreizak, built with three.js. You wake in an underground shelter and work down into the facility: read notes, hack retro computer terminals, solve crate, pressure-plate and laser puzzles with a gravity gun, and deal with security drones. Chapter 1 is playable start to finish as an early alpha, in English or German. Desktop only.",
+  "how_to_play": "WASD to move, Space to jump, and C or Ctrl to crouch. Press E to use objects and terminals and F to open the inventory. While holding an object with the gravity gun, the mouse wheel changes its distance, R or the right mouse button rotates it and the left button throws it. Needs a mouse and keyboard.",
+  "category": "Adventure"
+}

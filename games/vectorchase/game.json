@@ -1,0 +1,7 @@
+{
+  "title": "VectorChase",
+  "url": "https://vector-chase.netlify.app/",
+  "description": "A 3D racing game made with three.js for GitHub Game Off 2026 in which you can retune your car's physics in the middle of a race. There are no driving assists, walls and other cars are solid, and opening the tuner slows time while you adjust the setup.",
+  "how_to_play": "W and S accelerate and brake (hold S when stopped to reverse), A and D steer, and Space is the handbrake for starting a drift. C cycles the camera between first-person, chase and rear views. E opens the car tuner during a race, and Esc pauses. Hold the left mouse button and move to look around the car.",
+  "category": "Racing"
+}

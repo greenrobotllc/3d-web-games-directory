@@ -1,0 +1,7 @@
+{
+  "title": "Flat Earth Defense",
+  "url": "https://www.flatearthdefense.com/",
+  "description": "A sci-fi arcade space shooter built with Babylon.js and WebXR. Pilot a starship through asteroid fields while watching your fuel, ammo and hull, then make it back to base. It was designed for Meta Quest headsets and also plays on desktop. The first mission is open to everyone; later missions ask you to sign in.",
+  "how_to_play": "Press Play Level on Rookie Training to start. Shoot the asteroids, keep an eye on fuel, ammo and hull integrity, and return to base. The Customize Controls button at the top shows and changes the inputs, and Play on Quest explains how to play in a headset.",
+  "category": "Shooter"
+}

@@ -42,6 +42,20 @@ An open-world 3D pirate adventure. Sail an open sea, trade between harbors, figh
 
 ---
 
+## Lesson Worlds · First Expedition
+
+<img src="../games/lesson-worlds-first-expedition/images/thumb.jpg" alt="Lesson Worlds · First Expedition thumbnail" width="200">
+
+**Category:** Adventure
+
+Three flashes in the sky send you searching for a missing pilot. Glide through a canyon, balance a cargo deck and repair a water pump in a 3D science adventure. Play Home and Lee as a guest. A free account opens more worlds through Ocean, with a one-time US$9.99 unlock for later worlds.
+
+**How to Play:** On desktop, press Enter to begin. Move with WASD, hold the right mouse button and drag to look around, press Space to jump and E to interact. Talk to Pip at the lookout, follow the flashes and glide down to your ship. Tab opens the journal.
+
+[▶ Play Game](https://www.lessonworlds.com/play/lesson-worlds)
+
+---
+
 ## Odd & Out
 
 <img src="../games/odd-and-out/images/thumb.jpg" alt="Odd & Out thumbnail" width="200">

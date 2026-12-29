@@ -308,6 +308,20 @@ A single-player space shooter across twenty-six connected sectors, with two enem
 
 ---
 
+## Earth Recall
+
+<img src="../games/earth-recall/images/thumb.jpg" alt="Earth Recall thumbnail" width="200">
+
+**Category:** Puzzle
+
+How many of 195 countries can you name from memory? Watch each answer light up on a 3D globe. For a shorter round, locate five countries or identify five flags. Miss a flag and you can pin it to the globe for a second guess.
+
+**How to Play:** Type a country in any order and press Enter. Drag to spin the globe and scroll to zoom. In Find Countries, click the country matching the name or flag. In Guess the Flag, type the country's name. After a miss, choose Show on Globe for a location hint, then try once more.
+
+[▶ Play Game](https://allcountriesquiz.com/)
+
+---
+
 ## FLOAT
 
 <img src="../games/float/images/thumb.jpg" alt="FLOAT thumbnail" width="200">
@@ -389,6 +403,20 @@ A fun free-to-play MMO flight sim, made with AI. Fly and dogfight with your frie
 **How to Play:** Fly your plane with the controls on your keyboard or using the virtual joystick on mobile
 
 [▶ Play Game](https://fly.pieter.com)
+
+---
+
+## Fort Breaker
+
+<img src="../games/fort-breaker/images/thumb.jpg" alt="Fort Breaker thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D castle siege with real physics. Aim a catapult at castles built stone by stone, knock out stones until the walls collapse or the gate breaks, then spend a war chest on troops who storm the breach. Chapter 1 is free with no sign-up; nine more sieges come with a one-time pass.
+
+**How to Play:** Mouse and keyboard, desktop only. Aim and fire the siege engine at weak points in the walls, then choose and send troops through the breach to beat the defenders.
+
+[▶ Play Game](https://www.nabendu.org/games/fort-breaker)
 
 ---
 
@@ -532,6 +560,20 @@ Free multiplayer Halloween chase game in the browser: pumpkin-headed trick-or-tr
 
 ---
 
+## Ikar
+
+<img src="../games/ikar/images/thumb.jpg" alt="Ikar thumbnail" width="200">
+
+**Category:** Simulator
+
+A free flight simulator over the whole Earth, with real satellite imagery, terrain and 3D buildings. Choose from 103 aircraft and helicopters, take over a plane that is really in the air right now, fly in the real weather, put out wildfires, rescue climbers or meet friends in an online room. No download, no account, no ads.
+
+**How to Play:** Steer with WASD or the arrow keys, throttle with E and Q, change the view with C. A mouse, a gamepad, touch and tilting the phone work too. Start on a runway or in the air anywhere on Earth.
+
+[▶ Play Game](https://ikar.xtrslab.com/)
+
+---
+
 ## Interland
 
 <img src="../games/interland/images/thumb.jpg" alt="Interland thumbnail" width="200">
@@ -613,6 +655,20 @@ A fast-paced first-person shooter with low-poly graphics and advanced movement m
 **How to Play:** Use WASD to move, Space to jump, and Shift to crouch. Mouse to aim and click to shoot. Advanced players use slide-hopping (jump + crouch while moving) for faster movement. On mobile, use the virtual controls to move and shoot.
 
 [▶ Play Game](https://krunker.io)
+
+---
+
+## Lesson Worlds · First Expedition
+
+<img src="../games/lesson-worlds-first-expedition/images/thumb.jpg" alt="Lesson Worlds · First Expedition thumbnail" width="200">
+
+**Category:** Adventure
+
+Three flashes in the sky send you searching for a missing pilot. Glide through a canyon, balance a cargo deck and repair a water pump in a 3D science adventure. Play Home and Lee as a guest. A free account opens more worlds through Ocean, with a one-time US$9.99 unlock for later worlds.
+
+**How to Play:** On desktop, press Enter to begin. Move with WASD, hold the right mouse button and drag to look around, press Space to jump and E to interact. Talk to Pip at the lookout, follow the flashes and glide down to your ship. Tab opens the journal.
+
+[▶ Play Game](https://www.lessonworlds.com/play/lesson-worlds)
 
 ---
 
@@ -944,7 +1000,7 @@ A 3D tower-defense game where you lay out the road the enemy waves must take, th
 
 **Category:** Sandbox
 
-Robot Rooms is a free multiplayer 3D sandbox made of rooms. You walk from room to room through their doors, build with blocks beside whoever is there, hang paintings, light up lamps, set up fans and cannons, and keep a robot pet that follows you around. There is nothing to download and no account to make: you come in as a guest.
+Robot Rooms is a free 3D multiplayer sandbox game in your browser, where you can build with blocks, raise robot pets, and chat with other players online. It is a building game and a virtual pet game in one: turn an empty room into a house, a gallery or a maze beside whoever is there, and sign in for free to raise a robot pet that follows you, talks with you and remembers what you tell it. No download is needed, and you can start playing at once as a guest.
 
 **How to Play:** Drag on the screen to walk and turn, or use WASD or the arrow keys. Click a door to go through it. Type a message and press Send to chat. To build, switch to Edit mode with the button at the top (or press M), click a block, then add a block beside it, remove it or repaint it. A short tutorial shows the rest when you first arrive.
 
@@ -963,6 +1019,20 @@ A side-scrolling tank battle game with a focus on physics and destruction. Contr
 **How to Play:** Use A/D or Left/Right arrows to move your tank. Adjust your firing angle with W/S or Up/Down. Press Space to fire your weapon. Collect power-ups and coins to upgrade your tank and weapons. The rising water level forces players to move upward as the match progresses. Be the last tank surviving to win!
 
 [▶ Play Game](https://jellycade.com/en/games/rocket-bot-royale)
+
+---
+
+## Rocket Squadron
+
+<img src="../games/rocket-squadron/images/thumb.jpg" alt="Rocket Squadron thumbnail" width="200">
+
+**Category:** Shooter
+
+Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons and waterfalls, collect gold rings, break up trooper formations with guns and homing missiles, and fight four two-phase bosses. Free in the browser with no sign-up.
+
+**How to Play:** Keyboard, desktop only. Fly through the rings, dodge solid rock, shoot enemy formations, roll through volleys, and pick upgrades for your squadron as you go.
+
+[▶ Play Game](https://www.nabendu.org/games/rocket-squadron)
 
 ---
 
@@ -1103,6 +1173,20 @@ A chaotic multiplayer kart racing game with power-ups and battle elements. Race 
 **How to Play:** Use WASD or arrow keys to drive your kart: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Drive over power-up boxes to collect weapons, then click or press Space to use them. Earn points by taking out other players and surviving longer than your opponents. Last kart standing wins!
 
 [▶ Play Game](https://smashkarts.io)
+
+---
+
+## Smuk
+
+<img src="../games/smuk/images/thumb.jpg" alt="Smuk thumbnail" width="200">
+
+**Category:** Sports
+
+A free ski game with 37 real ski areas in Slovenia and Austria, among them Kranjska Gora, Vogel, Nassfeld and Gerlitzen. The mountains come from laser scans, the pistes and lifts are the real ones, and the weather is live. Ski alone or with friends, by day or at night. No download, no account, no ads.
+
+**How to Play:** Turn with the left and right arrow keys, brake with down, tuck with up, jump with Space. In the air, left and right spin and up and down flip. On a phone, use the touch controls.
+
+[▶ Play Game](https://smuk.xtrslab.com/?lang=en)
 
 ---
 
@@ -1302,6 +1386,20 @@ An island fishing game by Daniel Greenheck. Take your boat out to the shallows, 
 
 ---
 
+## Tornado Simulator
+
+<img src="../games/tornado-simulator/images/thumb.jpg" alt="Tornado Simulator thumbnail" width="200">
+
+**Category:** Simulator
+
+A free 3D tornado game: you are the storm. Steer a funnel through 11 places, from a farm to an airport and downtown, rip roofs off, strike with lightning, chain explosions at gas stations and grow from an EF0 rope into an EF5 wedge. Then switch sides in Storm Chaser mode: drive a truck, film the tornado and drop probes in its path.
+
+**How to Play:** The tornado follows your mouse, or steer with WASD / arrow keys. On phones, drag anywhere for a joystick. Finish the three goals before the storm fades to earn stars.
+
+[▶ Play Game](https://zoomygames.com/games/tornado-simulator)
+
+---
+
 ## Townscaper
 
 <img src="../games/townscaper/images/thumb.jpg" alt="Townscaper thumbnail" width="200">
@@ -1439,6 +1537,20 @@ Real-time multiplayer wizard battles in blocky voxel arenas. Cast Fire, Ice, Win
 **How to Play:** Join a match from the menu and cast spells at the other wizards. Works on computers, phones and tablets. The game shows its controls on screen.
 
 [▶ Play Game](https://wizardos.io/)
+
+---
+
+## Worldfill
+
+<img src="../games/worldfill/images/thumb.jpg" alt="Worldfill thumbnail" width="200">
+
+**Category:** Sandbox
+
+A free browser sandbox: explore and shape eight living 3D miniature worlds with spatial combos, four seasons, dynamic lighting, and a calm desk focus timer. Plant trees, build cozy towns, catch shooting stars, and save photo postcards. No sign-in, no ads.
+
+**How to Play:** Drag to spin the planet, scroll or pinch to zoom, and tap the planet to open the Care Wheel and plant trees, flowers or farms, or build cottages, windmills and lighthouses. Place nature and buildings side by side to spark combos and earn Starlight. Escape closes dialogs.
+
+[▶ Play Game](https://www.jang.work/games/worldfill)
 
 ---
 

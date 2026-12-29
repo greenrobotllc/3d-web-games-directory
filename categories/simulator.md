@@ -84,6 +84,20 @@ A fun free-to-play MMO flight sim, made with AI. Fly and dogfight with your frie
 
 ---
 
+## Ikar
+
+<img src="../games/ikar/images/thumb.jpg" alt="Ikar thumbnail" width="200">
+
+**Category:** Simulator
+
+A free flight simulator over the whole Earth, with real satellite imagery, terrain and 3D buildings. Choose from 103 aircraft and helicopters, take over a plane that is really in the air right now, fly in the real weather, put out wildfires, rescue climbers or meet friends in an online room. No download, no account, no ads.
+
+**How to Play:** Steer with WASD or the arrow keys, throttle with E and Q, change the view with C. A mouse, a gamepad, touch and tilting the phone work too. Start on a runway or in the air anywhere on Earth.
+
+[▶ Play Game](https://ikar.xtrslab.com/)
+
+---
+
 ## Slow Roads
 
 <img src="../games/slow-roads/images/thumb.jpg" alt="Slow Roads thumbnail" width="200">
@@ -137,6 +151,20 @@ An island fishing game by Daniel Greenheck. Take your boat out to the shallows, 
 **How to Play:** Press R to take out the rod. Hold the left mouse button to wind up a cast and release to throw. When the bobber is pulled under, click to set the hook, then hold to reel while keeping the line tension in the green. The first load compiles shaders and can take a minute or two.
 
 [▶ Play Game](https://dgreenheck.github.io/tidewater/)
+
+---
+
+## Tornado Simulator
+
+<img src="../games/tornado-simulator/images/thumb.jpg" alt="Tornado Simulator thumbnail" width="200">
+
+**Category:** Simulator
+
+A free 3D tornado game: you are the storm. Steer a funnel through 11 places, from a farm to an airport and downtown, rip roofs off, strike with lightning, chain explosions at gas stations and grow from an EF0 rope into an EF5 wedge. Then switch sides in Storm Chaser mode: drive a truck, film the tornado and drop probes in its path.
+
+**How to Play:** The tornado follows your mouse, or steer with WASD / arrow keys. On phones, drag anywhere for a joystick. Finish the three goals before the storm fades to earn stars.
+
+[▶ Play Game](https://zoomygames.com/games/tornado-simulator)
 
 ---
 

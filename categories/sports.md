@@ -28,6 +28,20 @@ A free 3D golf game with three 18-hole courses full of terrain, water and forest
 
 ---
 
+## Smuk
+
+<img src="../games/smuk/images/thumb.jpg" alt="Smuk thumbnail" width="200">
+
+**Category:** Sports
+
+A free ski game with 37 real ski areas in Slovenia and Austria, among them Kranjska Gora, Vogel, Nassfeld and Gerlitzen. The mountains come from laser scans, the pistes and lifts are the real ones, and the weather is live. Ski alone or with friends, by day or at night. No download, no account, no ads.
+
+**How to Play:** Turn with the left and right arrow keys, brake with down, tuck with up, jump with Space. In the air, left and right spin and up and down flip. On a phone, use the touch controls.
+
+[▶ Play Game](https://smuk.xtrslab.com/?lang=en)
+
+---
+
 ## Snooker Rivals
 
 <img src="../games/snooker-rivals/images/thumb.jpg" alt="Snooker Rivals thumbnail" width="200">

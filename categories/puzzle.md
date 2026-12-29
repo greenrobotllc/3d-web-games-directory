@@ -1,5 +1,19 @@
 # Puzzle Games
 
+## Earth Recall
+
+<img src="../games/earth-recall/images/thumb.jpg" alt="Earth Recall thumbnail" width="200">
+
+**Category:** Puzzle
+
+How many of 195 countries can you name from memory? Watch each answer light up on a 3D globe. For a shorter round, locate five countries or identify five flags. Miss a flag and you can pin it to the globe for a second guess.
+
+**How to Play:** Type a country in any order and press Enter. Drag to spin the globe and scroll to zoom. In Find Countries, click the country matching the name or flag. In Guess the Flag, type the country's name. After a miss, choose Show on Globe for a location hint, then try once more.
+
+[▶ Play Game](https://allcountriesquiz.com/)
+
+---
+
 ## Kacho Refine
 
 <img src="../games/kacho-refine/images/thumb.jpg" alt="Kacho Refine thumbnail" width="200">

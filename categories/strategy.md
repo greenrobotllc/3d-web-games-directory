@@ -14,6 +14,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## Fort Breaker
+
+<img src="../games/fort-breaker/images/thumb.jpg" alt="Fort Breaker thumbnail" width="200">
+
+**Category:** Strategy
+
+A 3D castle siege with real physics. Aim a catapult at castles built stone by stone, knock out stones until the walls collapse or the gate breaks, then spend a war chest on troops who storm the breach. Chapter 1 is free with no sign-up; nine more sieges come with a one-time pass.
+
+**How to Play:** Mouse and keyboard, desktop only. Aim and fire the siege engine at weak points in the walls, then choose and send troops through the breach to beat the defenders.
+
+[▶ Play Game](https://www.nabendu.org/games/fort-breaker)
+
+---
+
 ## RoadRival
 
 <img src="../games/roadrival/images/thumb.jpg" alt="RoadRival thumbnail" width="200">

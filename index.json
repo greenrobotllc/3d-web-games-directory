@@ -16,11 +16,12 @@
         },
         {
             "name": "Adventure",
-            "game_count": 8,
+            "game_count": 9,
             "games": [
                 "devayan",
                 "heraclos",
                 "jolly-roger",
+                "lesson-worlds-first-expedition",
                 "odd-and-out",
                 "plume",
                 "santa-game-online",
@@ -121,8 +122,9 @@
         },
         {
             "name": "Puzzle",
-            "game_count": 4,
+            "game_count": 5,
             "games": [
+                "earth-recall",
                 "kacho-refine",
                 "outlier-unlimited-krillion",
                 "the-cube",
@@ -169,26 +171,28 @@
         },
         {
             "name": "Sandbox",
-            "game_count": 3,
+            "game_count": 4,
             "games": [
                 "minecraft-classic",
                 "robot-rooms",
-                "townscaper"
+                "townscaper",
+                "worldfill"
             ]
         },
         {
             "name": "Shooter",
-            "game_count": 4,
+            "game_count": 5,
             "games": [
                 "driftborn",
                 "freeze-out",
                 "panzercorn",
+                "rocket-squadron",
                 "sky-critters"
             ]
         },
         {
             "name": "Simulator",
-            "game_count": 10,
+            "game_count": 12,
             "games": [
                 "approach-world-atc",
                 "baron",
@@ -196,27 +200,31 @@
                 "cayley",
                 "courier-shift",
                 "fly.pieter.com",
+                "ikar",
                 "slow-roads",
                 "stovetop",
                 "techy-repair-house",
-                "tidewater"
+                "tidewater",
+                "tornado-simulator"
             ]
         },
         {
             "name": "Sports",
-            "game_count": 4,
+            "game_count": 5,
             "games": [
                 "cosmokick-io",
                 "one-fairway-golf",
+                "smuk",
                 "snooker-rivals",
                 "tennis-town-open"
             ]
         },
         {
             "name": "Strategy",
-            "game_count": 3,
+            "game_count": 4,
             "games": [
                 "afk-city",
+                "fort-breaker",
                 "roadrival",
                 "warship-workshop"
             ]
@@ -453,6 +461,16 @@
             "thumbnail": "\/games\/driftborn\/images\/thumb.jpg"
         },
         {
+            "id": "earth-recall",
+            "title": "Earth Recall",
+            "description": "How many of 195 countries can you name from memory? Watch each answer light up on a 3D globe. For a shorter round, locate five countries or identify five flags. Miss a flag and you can pin it to the globe for a second guess.",
+            "url": "https:\/\/allcountriesquiz.com\/",
+            "category": "Puzzle",
+            "how_to_play": "Type a country in any order and press Enter. Drag to spin the globe and scroll to zoom. In Find Countries, click the country matching the name or flag. In Guess the Flag, type the country's name. After a miss, choose Show on Globe for a location hint, then try once more.",
+            "screenshot": null,
+            "thumbnail": "\/games\/earth-recall\/images\/thumb.jpg"
+        },
+        {
             "id": "farm-clash-3d",
             "title": "Farm Clash 3D",
             "description": "A unique third-person shooter set in a colorful farm environment. Battle against other players using farm-themed weapons and characters in various game modes. Features team-based gameplay, multiple maps, and a lighthearted, humorous approach to the shooter genre.",
@@ -511,6 +529,16 @@
             "how_to_play": "Fly your plane with the controls on your keyboard or using the virtual joystick on mobile",
             "screenshot": "\/games\/fly.pieter.com\/screenshots\/fly.pieter.com-2025-05-18T03-41-05-781Z.jpg",
             "thumbnail": "\/games\/fly.pieter.com\/images\/thumb.jpg"
+        },
+        {
+            "id": "fort-breaker",
+            "title": "Fort Breaker",
+            "description": "A 3D castle siege with real physics. Aim a catapult at castles built stone by stone, knock out stones until the walls collapse or the gate breaks, then spend a war chest on troops who storm the breach. Chapter 1 is free with no sign-up; nine more sieges come with a one-time pass.",
+            "url": "https:\/\/www.nabendu.org\/games\/fort-breaker",
+            "category": "Strategy",
+            "how_to_play": "Mouse and keyboard, desktop only. Aim and fire the siege engine at weak points in the walls, then choose and send troops through the breach to beat the defenders.",
+            "screenshot": null,
+            "thumbnail": "\/games\/fort-breaker\/images\/thumb.jpg"
         },
         {
             "id": "freeze-out",
@@ -613,6 +641,16 @@
             "thumbnail": "\/games\/huss-valley-game\/images\/thumb.jpg"
         },
         {
+            "id": "ikar",
+            "title": "Ikar",
+            "description": "A free flight simulator over the whole Earth, with real satellite imagery, terrain and 3D buildings. Choose from 103 aircraft and helicopters, take over a plane that is really in the air right now, fly in the real weather, put out wildfires, rescue climbers or meet friends in an online room. No download, no account, no ads.",
+            "url": "https:\/\/ikar.xtrslab.com\/",
+            "category": "Simulator",
+            "how_to_play": "Steer with WASD or the arrow keys, throttle with E and Q, change the view with C. A mouse, a gamepad, touch and tilting the phone work too. Start on a runway or in the air anywhere on Earth.",
+            "screenshot": null,
+            "thumbnail": "\/games\/ikar\/images\/thumb.jpg"
+        },
+        {
             "id": "interland",
             "title": "Interland",
             "description": "An educational 3D game by Google that teaches kids about online safety through interactive adventures. Explore four different lands while learning about digital citizenship, security, and kindness.",
@@ -671,6 +709,16 @@
             "how_to_play": "Use WASD to move, Space to jump, and Shift to crouch. Mouse to aim and click to shoot. Advanced players use slide-hopping (jump + crouch while moving) for faster movement. On mobile, use the virtual controls to move and shoot.",
             "screenshot": "\/games\/krunker-io\/screenshots\/krunker-io-2025-05-18T03-41-53-200Z.jpg",
             "thumbnail": "\/games\/krunker-io\/images\/thumb.jpg"
+        },
+        {
+            "id": "lesson-worlds-first-expedition",
+            "title": "Lesson Worlds \u00b7 First Expedition",
+            "description": "Three flashes in the sky send you searching for a missing pilot. Glide through a canyon, balance a cargo deck and repair a water pump in a 3D science adventure. Play Home and Lee as a guest. A free account opens more worlds through Ocean, with a one-time US$9.99 unlock for later worlds.",
+            "url": "https:\/\/www.lessonworlds.com\/play\/lesson-worlds",
+            "category": "Adventure",
+            "how_to_play": "On desktop, press Enter to begin. Move with WASD, hold the right mouse button and drag to look around, press Space to jump and E to interact. Talk to Pip at the lookout, follow the flashes and glide down to your ship. Tab opens the journal.",
+            "screenshot": null,
+            "thumbnail": "\/games\/lesson-worlds-first-expedition\/images\/thumb.jpg"
         },
         {
             "id": "librecorsa",
@@ -905,11 +953,11 @@
         {
             "id": "robot-rooms",
             "title": "Robot Rooms",
-            "description": "Robot Rooms is a free multiplayer 3D sandbox made of rooms. You walk from room to room through their doors, build with blocks beside whoever is there, hang paintings, light up lamps, set up fans and cannons, and keep a robot pet that follows you around. There is nothing to download and no account to make: you come in as a guest.",
+            "description": "Robot Rooms is a free 3D multiplayer sandbox game in your browser, where you can build with blocks, raise robot pets, and chat with other players online. It is a building game and a virtual pet game in one: turn an empty room into a house, a gallery or a maze beside whoever is there, and sign in for free to raise a robot pet that follows you, talks with you and remembers what you tell it. No download is needed, and you can start playing at once as a guest.",
             "url": "https:\/\/app.thingspool.net\/?ref=3dwebgames",
             "category": "Sandbox",
             "how_to_play": "Drag on the screen to walk and turn, or use WASD or the arrow keys. Click a door to go through it. Type a message and press Send to chat. To build, switch to Edit mode with the button at the top (or press M), click a block, then add a block beside it, remove it or repaint it. A short tutorial shows the rest when you first arrive.",
-            "screenshot": "\/games\/robot-rooms\/screenshots\/robot-rooms-2026-11-30T03-48-21-768Z.jpg",
+            "screenshot": "\/games\/robot-rooms\/screenshots\/robot-rooms-2026-12-29T07-08-21-241Z.jpg",
             "thumbnail": "\/games\/robot-rooms\/images\/thumb.jpg"
         },
         {
@@ -921,6 +969,16 @@
             "how_to_play": "Use A\/D or Left\/Right arrows to move your tank. Adjust your firing angle with W\/S or Up\/Down. Press Space to fire your weapon. Collect power-ups and coins to upgrade your tank and weapons. The rising water level forces players to move upward as the match progresses. Be the last tank surviving to win!",
             "screenshot": "\/games\/rocket-bot-royale\/screenshots\/rocket-bot-royale-2026-11-11T04-47-40-498Z.jpg",
             "thumbnail": "\/games\/rocket-bot-royale\/images\/thumb.jpg"
+        },
+        {
+            "id": "rocket-squadron",
+            "title": "Rocket Squadron",
+            "description": "Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons and waterfalls, collect gold rings, break up trooper formations with guns and homing missiles, and fight four two-phase bosses. Free in the browser with no sign-up.",
+            "url": "https:\/\/www.nabendu.org\/games\/rocket-squadron",
+            "category": "Shooter",
+            "how_to_play": "Keyboard, desktop only. Fly through the rings, dodge solid rock, shoot enemy formations, roll through volleys, and pick upgrades for your squadron as you go.",
+            "screenshot": null,
+            "thumbnail": "\/games\/rocket-squadron\/images\/thumb.jpg"
         },
         {
             "id": "runescape",
@@ -1001,6 +1059,16 @@
             "how_to_play": "Use WASD or arrow keys to drive your kart: W\/Up to accelerate, S\/Down to brake\/reverse, A\/D or Left\/Right to steer. Drive over power-up boxes to collect weapons, then click or press Space to use them. Earn points by taking out other players and surviving longer than your opponents. Last kart standing wins!",
             "screenshot": "\/games\/smash-karts\/screenshots\/smash-karts-2025-05-18T03-42-52-059Z.jpg",
             "thumbnail": "\/games\/smash-karts\/images\/thumb.jpg"
+        },
+        {
+            "id": "smuk",
+            "title": "Smuk",
+            "description": "A free ski game with 37 real ski areas in Slovenia and Austria, among them Kranjska Gora, Vogel, Nassfeld and Gerlitzen. The mountains come from laser scans, the pistes and lifts are the real ones, and the weather is live. Ski alone or with friends, by day or at night. No download, no account, no ads.",
+            "url": "https:\/\/smuk.xtrslab.com\/?lang=en",
+            "category": "Sports",
+            "how_to_play": "Turn with the left and right arrow keys, brake with down, tuck with up, jump with Space. In the air, left and right spin and up and down flip. On a phone, use the touch controls.",
+            "screenshot": null,
+            "thumbnail": "\/games\/smuk\/images\/thumb.jpg"
         },
         {
             "id": "snooker-rivals",
@@ -1163,6 +1231,16 @@
             "thumbnail": "\/games\/tidewater\/images\/thumb.jpg"
         },
         {
+            "id": "tornado-simulator",
+            "title": "Tornado Simulator",
+            "description": "A free 3D tornado game: you are the storm. Steer a funnel through 11 places, from a farm to an airport and downtown, rip roofs off, strike with lightning, chain explosions at gas stations and grow from an EF0 rope into an EF5 wedge. Then switch sides in Storm Chaser mode: drive a truck, film the tornado and drop probes in its path.",
+            "url": "https:\/\/zoomygames.com\/games\/tornado-simulator",
+            "category": "Simulator",
+            "how_to_play": "The tornado follows your mouse, or steer with WASD \/ arrow keys. On phones, drag anywhere for a joystick. Finish the three goals before the storm fades to earn stars.",
+            "screenshot": null,
+            "thumbnail": "\/games\/tornado-simulator\/images\/thumb.jpg"
+        },
+        {
             "id": "townscaper",
             "title": "Townscaper",
             "description": "The web demo of the town-building toy. Click on the open sea and colourful houses, arches, stairways and towers assemble themselves into an island town. There are no goals and no way to lose.",
@@ -1261,6 +1339,16 @@
             "how_to_play": "Join a match from the menu and cast spells at the other wizards. Works on computers, phones and tablets. The game shows its controls on screen.",
             "screenshot": "\/games\/wizardos\/screenshots\/wizardos-2026-11-27T21-08-30-357Z.jpg",
             "thumbnail": "\/games\/wizardos\/images\/thumb.jpg"
+        },
+        {
+            "id": "worldfill",
+            "title": "Worldfill",
+            "description": "A free browser sandbox: explore and shape eight living 3D miniature worlds with spatial combos, four seasons, dynamic lighting, and a calm desk focus timer. Plant trees, build cozy towns, catch shooting stars, and save photo postcards. No sign-in, no ads.",
+            "url": "https:\/\/www.jang.work\/games\/worldfill",
+            "category": "Sandbox",
+            "how_to_play": "Drag to spin the planet, scroll or pinch to zoom, and tap the planet to open the Care Wheel and plant trees, flowers or farms, or build cottages, windmills and lighthouses. Place nature and buildings side by side to spark combos and earn Starlight. Escape closes dialogs.",
+            "screenshot": null,
+            "thumbnail": "\/games\/worldfill\/images\/thumb.jpg"
         },
         {
             "id": "xx142-b2-exe",

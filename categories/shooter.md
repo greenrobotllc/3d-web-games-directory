@@ -42,6 +42,20 @@ A first-person rail shooter that fits in 13 kilobytes and placed second overall 
 
 ---
 
+## Rocket Squadron
+
+<img src="../games/rocket-squadron/images/thumb.jpg" alt="Rocket Squadron thumbnail" width="200">
+
+**Category:** Shooter
+
+Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons and waterfalls, collect gold rings, break up trooper formations with guns and homing missiles, and fight four two-phase bosses. Free in the browser with no sign-up.
+
+**How to Play:** Keyboard, desktop only. Fly through the rings, dodge solid rock, shoot enemy formations, roll through volleys, and pick upgrades for your squadron as you go.
+
+[▶ Play Game](https://www.nabendu.org/games/rocket-squadron)
+
+---
+
 ## Sky Critters
 
 <img src="../games/sky-critters/images/thumb.jpg" alt="Sky Critters thumbnail" width="200">

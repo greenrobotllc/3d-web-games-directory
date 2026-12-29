@@ -28,6 +28,20 @@ A free 3D golf game with three 18-hole courses full of terrain, water and forest
 
 ---
 
+## Papifa
+
+<img src="../games/papifa/images/thumb.jpg" alt="Papifa thumbnail" width="200">
+
+**Category:** Sports
+
+Five-a-side football with Orthodox priests at Meteora. Call on St George and he rides onto the pitch. I used AI for the code, models, music and commentary. https://github.com/artnoage/papifa-game
+
+**How to Play:** Pick Arcade for four-button controls. Play against the computer or a friend and score more goals.
+
+[▶ Play Game](https://metaskepsis.com/games/papifa/)
+
+---
+
 ## Smuk
 
 <img src="../games/smuk/images/thumb.jpg" alt="Smuk thumbnail" width="200">

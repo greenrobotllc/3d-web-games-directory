@@ -42,6 +42,20 @@ A relaxing low-poly city builder that can build itself. Watch a city grow from a
 
 ---
 
+## AI Overrun: Weaver Run
+
+<img src="../games/weaver-run/images/thumb.jpg" alt="AI Overrun: Weaver Run thumbnail" width="200">
+
+**Category:** Racing
+
+A short driving challenge in a neon city. Climb aboard an eight-legged walker, steer it through 60 metres of traffic and finish with at least half its hull intact. A free browser prototype, made with AI assistance.
+
+**How to Play:** Select Start Run. Hold D or the right arrow to walk to the blue Weaver and press E to board. W or the up arrow drives, A/D or left/right steers, Space brakes and P pauses. Phones get experimental touch controls: drag the left pad to move and tap Enter / exit to board.
+
+[▶ Play Game](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=3d_web_games)
+
+---
+
 ## ALONE
 
 <img src="../games/alone/images/thumb.jpg" alt="ALONE thumbnail" width="200">
@@ -980,6 +994,20 @@ Fly a folded paper plane through a large shared sky over a paper city, mountains
 
 ---
 
+## Papifa
+
+<img src="../games/papifa/images/thumb.jpg" alt="Papifa thumbnail" width="200">
+
+**Category:** Sports
+
+Five-a-side football with Orthodox priests at Meteora. Call on St George and he rides onto the pitch. I used AI for the code, models, music and commentary. https://github.com/artnoage/papifa-game
+
+**How to Play:** Pick Arcade for four-button controls. Play against the computer or a friend and score more goals.
+
+[▶ Play Game](https://metaskepsis.com/games/papifa/)
+
+---
+
 ## Pixel Warfare
 
 <img src="../games/pixel-warfare/images/thumb.jpg" alt="Pixel Warfare thumbnail" width="200">
@@ -1019,6 +1047,20 @@ A low-poly 3D racing game with a built-in track editor. Race through colorful tr
 **How to Play:** Use WASD or arrow keys to control your vehicle: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Hold Space to drift. On mobile, use the on-screen controls. Race against the clock in time trials or create your own tracks in the editor mode.
 
 [▶ Play Game](https://kodub.itch.io/polytrack)
+
+---
+
+## Rideiculous
+
+<img src="../games/rideiculous/images/thumb.jpg" alt="Rideiculous thumbnail" width="200">
+
+**Category:** Racing
+
+Race a bathtub against a goat in a shopping trolley. Two players can share one keyboard. I used AI for the code, some models, music and voices. https://github.com/artnoage/rideiculous
+
+**How to Play:** Use WASD or the arrows to drive. Hold Space to drift. E attacks and Q helps.
+
+[▶ Play Game](https://metaskepsis.com/games/rideiculous/)
 
 ---
 
@@ -1168,7 +1210,7 @@ An arcade air-combat game where you fly a MiG-21 over real Himalayan terrain bui
 
 **Category:** Adventure
 
-A Christmas Eve delivery game in a snowy 3D village. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.
+A free 3D Santa delivery game set in the snowy village of Snowbell Hollow. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.
 
 **How to Play:** Choose New game, then Play as guest. WASD or the arrow keys walk or fly the sleigh, R and Q climb and descend, E boards the sleigh or picks up gifts, F opens doors and C sits or stands. Drag the mouse to look around and scroll to zoom.
 
@@ -1607,6 +1649,34 @@ A fast, colourful arena shooter in the Quake tradition, built on Babylon.js. Bun
 **How to Play:** Best with keyboard and mouse; controllers and touch controls are also supported. Quick Play starts a match with bots, so you can jump in alone. The game shows its key bindings in its settings and manuals.
 
 [▶ Play Game](https://washoi.net/)
+
+---
+
+## Waterdrop • One vs 300
+
+<img src="../games/waterdrop/images/thumb.jpg" alt="Waterdrop • One vs 300 thumbnail" width="200">
+
+**Category:** Action
+
+Steer a mirrored probe through five fleets above Earth. Keep a three-second combo alive across 300 moving ships, then switch to a pursuing fighter's camera in the replay. Free single-player Three.js game for desktop browsers. Simplified Chinese interface, fast motion and flashes. AI-assisted development and synthetic radio voices.
+
+**How to Play:** Use a keyboard and mouse. Click the pale blue 进入舰阵 button on the left, then tap Space to strike the first ship. Press Q to face the nearest ship and tap Space again. Hold the right mouse button and drag across up to eight targets to plot a route. Release to fly it. Press Esc to pause.
+
+[▶ Play Game](https://droplet-fleet.zzkws.chatgpt.site/)
+
+---
+
+## Wickhollow
+
+<img src="../games/wickhollow/images/thumb.jpg" alt="Wickhollow thumbnail" width="200">
+
+**Category:** Survival
+
+A 3D survivor-like roguelite set in a sunken dungeon. Your weapons fire on their own, so you choose where to stand, when to dash and which brazier to save. Stay near a lit brazier to attack faster, or light all four at once to burn every enemy. Between fights you shop for weapons and items, and you can bring a boxing bunny. No account needed. In English and Simplified Chinese.
+
+**How to Play:** WASD or arrow keys to move, Space to dash, P to pause. On a phone, drag to move and tap with a second finger to dash. A gamepad works in fights, but not in menus. Weapons fire automatically. Stand beside a brazier to light it, and survive each wave.
+
+[▶ Play Game](https://wickhollow.pingchengtech.com/)
 
 ---
 

@@ -98,6 +98,20 @@ A fast-paced 3D tunnel avoidance game built with Babylon.js. Speed through color
 
 ---
 
+## Waterdrop • One vs 300
+
+<img src="../games/waterdrop/images/thumb.jpg" alt="Waterdrop • One vs 300 thumbnail" width="200">
+
+**Category:** Action
+
+Steer a mirrored probe through five fleets above Earth. Keep a three-second combo alive across 300 moving ships, then switch to a pursuing fighter's camera in the replay. Free single-player Three.js game for desktop browsers. Simplified Chinese interface, fast motion and flashes. AI-assisted development and synthetic radio voices.
+
+**How to Play:** Use a keyboard and mouse. Click the pale blue 进入舰阵 button on the left, then tap Space to strike the first ship. Press Q to face the nearest ship and tap Space again. Hold the right mouse button and drag across up to eight targets to plot a route. Release to fly it. Press Esc to pause.
+
+[▶ Play Game](https://droplet-fleet.zzkws.chatgpt.site/)
+
+---
+
 ## Wizardos
 
 <img src="../games/wizardos/images/thumb.jpg" alt="Wizardos thumbnail" width="200">

@@ -2,7 +2,7 @@
     "categories": [
         {
             "name": "Action",
-            "game_count": 8,
+            "game_count": 9,
             "games": [
                 "dasher-3d",
                 "huss-valley-game",
@@ -11,6 +11,7 @@
                 "orb-knight",
                 "safed-sagar",
                 "tunnel-rush",
+                "waterdrop",
                 "wizardos"
             ]
         },
@@ -152,8 +153,9 @@
         },
         {
             "name": "Racing",
-            "game_count": 19,
+            "game_count": 21,
             "games": [
+                "weaver-run",
                 "apex-gp",
                 "drift-hunters",
                 "ev-loong-dongchuan-off-road",
@@ -168,6 +170,7 @@
                 "mars-rally-championship",
                 "paper-sky-rally",
                 "polytrack",
+                "rideiculous",
                 "smash-karts",
                 "sp13ktra",
                 "suncrest-gt",
@@ -216,10 +219,11 @@
         },
         {
             "name": "Sports",
-            "game_count": 5,
+            "game_count": 6,
             "games": [
                 "cosmokick-io",
                 "one-fairway-golf",
+                "papifa",
                 "smuk",
                 "snooker-rivals",
                 "tennis-town-open"
@@ -237,11 +241,12 @@
         },
         {
             "name": "Survival",
-            "game_count": 3,
+            "game_count": 4,
             "games": [
                 "alone",
                 "full-send-survive",
-                "hollowlands"
+                "hollowlands",
+                "wickhollow"
             ]
         }
     ],
@@ -275,6 +280,16 @@
             "how_to_play": "Choose a mode and press Play. Auto grows the city while you watch, Classic lets you zone and design it with the mouse, and Survive is the third mode to try once you know the basics.",
             "screenshot": "\/games\/afk-city\/screenshots\/afk-city-2026-11-11T04-58-09-372Z.jpg",
             "thumbnail": "\/games\/afk-city\/images\/thumb.jpg"
+        },
+        {
+            "id": "weaver-run",
+            "title": "AI Overrun: Weaver Run",
+            "description": "A short driving challenge in a neon city. Climb aboard an eight-legged walker, steer it through 60 metres of traffic and finish with at least half its hull intact. A free browser prototype, made with AI assistance.",
+            "url": "https:\/\/ai-overrun-living-city.jk939393.chatgpt.site\/weaver-drive?src=3d_web_games",
+            "category": "Racing",
+            "how_to_play": "Select Start Run. Hold D or the right arrow to walk to the blue Weaver and press E to board. W or the up arrow drives, A\/D or left\/right steers, Space brakes and P pauses. Phones get experimental touch controls: drag the left pad to move and tap Enter \/ exit to board.",
+            "screenshot": "\/games\/weaver-run\/screenshots\/weaver-run-2026-12-29T14-45-15-954Z.jpg",
+            "thumbnail": "\/games\/weaver-run\/images\/thumb.jpg"
         },
         {
             "id": "alone",
@@ -947,6 +962,16 @@
             "thumbnail": "\/games\/paper-sky-rally\/images\/thumb.jpg"
         },
         {
+            "id": "papifa",
+            "title": "Papifa",
+            "description": "Five-a-side football with Orthodox priests at Meteora. Call on St George and he rides onto the pitch. I used AI for the code, models, music and commentary. https:\/\/github.com\/artnoage\/papifa-game",
+            "url": "https:\/\/metaskepsis.com\/games\/papifa\/",
+            "category": "Sports",
+            "how_to_play": "Pick Arcade for four-button controls. Play against the computer or a friend and score more goals.",
+            "screenshot": null,
+            "thumbnail": "\/games\/papifa\/images\/thumb.jpg"
+        },
+        {
             "id": "pixel-warfare",
             "title": "Pixel Warfare",
             "description": "A fast-paced multiplayer FPS game with pixel graphics. Battle against other players in various game modes with a wide selection of weapons and maps. The blocky, retro aesthetic combines with modern FPS gameplay for a unique shooting experience.",
@@ -975,6 +1000,16 @@
             "how_to_play": "Use WASD or arrow keys to control your vehicle: W\/Up to accelerate, S\/Down to brake\/reverse, A\/D or Left\/Right to steer. Hold Space to drift. On mobile, use the on-screen controls. Race against the clock in time trials or create your own tracks in the editor mode.",
             "screenshot": "\/games\/polytrack\/screenshots\/polytrack-2025-05-18T03-42-25-359Z.jpg",
             "thumbnail": "\/games\/polytrack\/images\/thumb.jpg"
+        },
+        {
+            "id": "rideiculous",
+            "title": "Rideiculous",
+            "description": "Race a bathtub against a goat in a shopping trolley. Two players can share one keyboard. I used AI for the code, some models, music and voices. https:\/\/github.com\/artnoage\/rideiculous",
+            "url": "https:\/\/metaskepsis.com\/games\/rideiculous\/",
+            "category": "Racing",
+            "how_to_play": "Use WASD or the arrows to drive. Hold Space to drift. E attacks and Q helps.",
+            "screenshot": null,
+            "thumbnail": "\/games\/rideiculous\/images\/thumb.jpg"
         },
         {
             "id": "riviera-rivals",
@@ -1059,11 +1094,11 @@
         {
             "id": "santa-game-online",
             "title": "Santa Game Online",
-            "description": "A Christmas Eve delivery game in a snowy 3D village. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.",
+            "description": "A free 3D Santa delivery game set in the snowy village of Snowbell Hollow. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.",
             "url": "https:\/\/santagameonline.com\/",
             "category": "Adventure",
             "how_to_play": "Choose New game, then Play as guest. WASD or the arrow keys walk or fly the sleigh, R and Q climb and descend, E boards the sleigh or picks up gifts, F opens doors and C sits or stands. Drag the mouse to look around and scroll to zoom.",
-            "screenshot": "\/games\/santa-game-online\/screenshots\/santa-game-online-2026-11-30T17-16-17-314Z.jpg",
+            "screenshot": "\/games\/santa-game-online\/screenshots\/santa-game-online-2026-12-29T14-44-59-545Z.jpg",
             "thumbnail": "\/games\/santa-game-online\/images\/thumb.jpg"
         },
         {
@@ -1395,6 +1430,26 @@
             "how_to_play": "Best with keyboard and mouse; controllers and touch controls are also supported. Quick Play starts a match with bots, so you can jump in alone. The game shows its key bindings in its settings and manuals.",
             "screenshot": "\/games\/washiki-washoi\/screenshots\/washiki-washoi-2026-11-27T21-08-19-494Z.jpg",
             "thumbnail": "\/games\/washiki-washoi\/images\/thumb.jpg"
+        },
+        {
+            "id": "waterdrop",
+            "title": "Waterdrop \u2022 One vs 300",
+            "description": "Steer a mirrored probe through five fleets above Earth. Keep a three-second combo alive across 300 moving ships, then switch to a pursuing fighter's camera in the replay. Free single-player Three.js game for desktop browsers. Simplified Chinese interface, fast motion and flashes. AI-assisted development and synthetic radio voices.",
+            "url": "https:\/\/droplet-fleet.zzkws.chatgpt.site\/",
+            "category": "Action",
+            "how_to_play": "Use a keyboard and mouse. Click the pale blue \u8fdb\u5165\u8230\u9635 button on the left, then tap Space to strike the first ship. Press Q to face the nearest ship and tap Space again. Hold the right mouse button and drag across up to eight targets to plot a route. Release to fly it. Press Esc to pause.",
+            "screenshot": null,
+            "thumbnail": "\/games\/waterdrop\/images\/thumb.jpg"
+        },
+        {
+            "id": "wickhollow",
+            "title": "Wickhollow",
+            "description": "A 3D survivor-like roguelite set in a sunken dungeon. Your weapons fire on their own, so you choose where to stand, when to dash and which brazier to save. Stay near a lit brazier to attack faster, or light all four at once to burn every enemy. Between fights you shop for weapons and items, and you can bring a boxing bunny. No account needed. In English and Simplified Chinese.",
+            "url": "https:\/\/wickhollow.pingchengtech.com\/",
+            "category": "Survival",
+            "how_to_play": "WASD or arrow keys to move, Space to dash, P to pause. On a phone, drag to move and tap with a second finger to dash. A gamepad works in fights, but not in menus. Weapons fire automatically. Stand beside a brazier to light it, and survive each wave.",
+            "screenshot": null,
+            "thumbnail": "\/games\/wickhollow\/images\/thumb.jpg"
         },
         {
             "id": "wizardos",

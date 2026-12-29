@@ -1,5 +1,19 @@
 # Racing Games
 
+## AI Overrun: Weaver Run
+
+<img src="../games/weaver-run/images/thumb.jpg" alt="AI Overrun: Weaver Run thumbnail" width="200">
+
+**Category:** Racing
+
+A short driving challenge in a neon city. Climb aboard an eight-legged walker, steer it through 60 metres of traffic and finish with at least half its hull intact. A free browser prototype, made with AI assistance.
+
+**How to Play:** Select Start Run. Hold D or the right arrow to walk to the blue Weaver and press E to board. W or the up arrow drives, A/D or left/right steers, Space brakes and P pauses. Phones get experimental touch controls: drag the left pad to move and tap Enter / exit to board.
+
+[▶ Play Game](https://ai-overrun-living-city.jk939393.chatgpt.site/weaver-drive?src=3d_web_games)
+
+---
+
 ## Apex GP
 
 <img src="../games/apex-gp/images/thumb.jpg" alt="Apex GP thumbnail" width="200">
@@ -193,6 +207,20 @@ A low-poly 3D racing game with a built-in track editor. Race through colorful tr
 **How to Play:** Use WASD or arrow keys to control your vehicle: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Hold Space to drift. On mobile, use the on-screen controls. Race against the clock in time trials or create your own tracks in the editor mode.
 
 [▶ Play Game](https://kodub.itch.io/polytrack)
+
+---
+
+## Rideiculous
+
+<img src="../games/rideiculous/images/thumb.jpg" alt="Rideiculous thumbnail" width="200">
+
+**Category:** Racing
+
+Race a bathtub against a goat in a shopping trolley. Two players can share one keyboard. I used AI for the code, some models, music and voices. https://github.com/artnoage/rideiculous
+
+**How to Play:** Use WASD or the arrows to drive. Hold Space to drift. E attacks and Q helps.
+
+[▶ Play Game](https://metaskepsis.com/games/rideiculous/)
 
 ---
 

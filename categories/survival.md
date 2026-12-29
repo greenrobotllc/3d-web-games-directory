@@ -42,3 +42,17 @@ A third-person survival and crafting game in a stylised, procedurally generated 
 
 ---
 
+## Wickhollow
+
+<img src="../games/wickhollow/images/thumb.jpg" alt="Wickhollow thumbnail" width="200">
+
+**Category:** Survival
+
+A 3D survivor-like roguelite set in a sunken dungeon. Your weapons fire on their own, so you choose where to stand, when to dash and which brazier to save. Stay near a lit brazier to attack faster, or light all four at once to burn every enemy. Between fights you shop for weapons and items, and you can bring a boxing bunny. No account needed. In English and Simplified Chinese.
+
+**How to Play:** WASD or arrow keys to move, Space to dash, P to pause. On a phone, drag to move and tap with a second finger to dash. A gamepad works in fights, but not in menus. Weapons fire automatically. Stand beside a brazier to light it, and survive each wave.
+
+[▶ Play Game](https://wickhollow.pingchengtech.com/)
+
+---
+

@@ -3,5 +3,7 @@
   "url": "https://droplet-fleet.zzkws.chatgpt.site/",
   "description": "Steer a mirrored probe through five fleets above Earth. Keep a three-second combo alive across 300 moving ships, then switch to a pursuing fighter's camera in the replay. Free single-player Three.js game for desktop browsers. Simplified Chinese interface, fast motion and flashes. AI-assisted development and synthetic radio voices.",
   "how_to_play": "Use a keyboard and mouse. Click the pale blue 进入舰阵 button on the left, then tap Space to strike the first ship. Press Q to face the nearest ship and tap Space again. Hold the right mouse button and drag across up to eight targets to plot a route. Release to fly it. Press Esc to pause.",
-  "category": "Action"
+  "category": "Action",
+  "thumbnail": "/games/waterdrop/images/thumb.jpg",
+  "screenshot": "/games/waterdrop/screenshots/waterdrop-2026-12-29T14-46-23-926Z.jpg"
 }

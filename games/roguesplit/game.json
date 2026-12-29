@@ -1,0 +1,7 @@
+{
+  "title": "RogueSplit",
+  "url": "https://play.roguesplit.com/",
+  "description": "An arcade game built with Babylon.js where you fire barriers across a board full of bouncing balls. Each finished barrier cuts the board, and any zone left without a ball becomes yours. Capture 80% of the board to move on, across more than a hundred themed universes with bonuses such as magnets, frost and decoys.",
+  "how_to_play": "Click to fire a barrier across the board; press Space or right-click to switch its direction. A ball that hits a barrier while it is still being built breaks it and costs a life, as do rockets, the shark and the flying saucer. Trap the balls in smaller zones until 80% of the board is captured.",
+  "category": "Puzzle"
+}

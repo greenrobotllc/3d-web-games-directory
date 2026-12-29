@@ -1078,6 +1078,20 @@ Five-a-side football with Orthodox priests at Meteora. Call on St George and he 
 
 ---
 
+## Parallax Shift
+
+<img src="../games/parallax-shift/images/thumb.jpg" alt="Parallax Shift thumbnail" width="200">
+
+**Category:** Puzzle
+
+A 3D perspective puzzle game in eight chapters, made with three.js for GitHub Game Off 2026. Turn a brass diorama and flatten the camera from perspective to orthographic so that broken bridges line up, then walk a clockwork lantern courier across to the beacon. Later chapters add colour phases, light beams, rotating causeways and a mirrored twin.
+
+**How to Play:** The in-game menus are in Chinese: press the large gold button to start. Click a tile or use WASD or the arrow keys to move the courier. Q and E turn the diorama 90 degrees. Shift or Space switches between perspective and flat view. From chapter 4, F switches between the amber and cyan phases. Z undoes a step and R restarts the chapter.
+
+[▶ Play Game](https://x-t-e-r.itch.io/parallax-shift)
+
+---
+
 ## Pixel Warfare
 
 <img src="../games/pixel-warfare/images/thumb.jpg" alt="Pixel Warfare thumbnail" width="200">
@@ -1260,6 +1274,20 @@ Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons 
 
 ---
 
+## RogueSplit
+
+<img src="../games/roguesplit/images/thumb.jpg" alt="RogueSplit thumbnail" width="200">
+
+**Category:** Puzzle
+
+An arcade game built with Babylon.js where you fire barriers across a board full of bouncing balls. Each finished barrier cuts the board, and any zone left without a ball becomes yours. Capture 80% of the board to move on, across more than a hundred themed universes with bonuses such as magnets, frost and decoys.
+
+**How to Play:** Click to fire a barrier across the board; press Space or right-click to switch its direction. A ball that hits a barrier while it is still being built breaks it and costs a life, as do rockets, the shark and the flying saucer. Trap the balls in smaller zones until 80% of the board is captured.
+
+[▶ Play Game](https://play.roguesplit.com/)
+
+---
+
 ## Rome: War of Empires
 
 <img src="../games/rome-war-of-empires/images/thumb.jpg" alt="Rome: War of Empires thumbnail" width="200">
@@ -1439,6 +1467,20 @@ Full-size 3D snooker with a custom ball physics simulation, including spin, cush
 **How to Play:** Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.
 
 [▶ Play Game](https://snookerrivals.com/)
+
+---
+
+## Space Pirates
+
+<img src="../games/space-pirates/images/thumb.jpg" alt="Space Pirates thumbnail" width="200">
+
+**Category:** Shooter
+
+A space dogfighting game made by the Babylon.js team to show off the 5.0 release of the engine. Fly a starfighter alongside allied ships and shoot down the pirate fleet among asteroids and planets.
+
+**How to Play:** Press Play, then pick a Solo, Squad or Battle mission. Steer with the mouse, fire cannons with the left button and missiles with the right. W is the afterburner, S brakes and Q reverses course. Shoot down the enemy fighters to win.
+
+[▶ Play Game](https://spacepirates.babylonjs.com/)
 
 ---
 

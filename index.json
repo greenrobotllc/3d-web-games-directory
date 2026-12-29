@@ -125,12 +125,14 @@
         },
         {
             "name": "Puzzle",
-            "game_count": 6,
+            "game_count": 8,
             "games": [
                 "astray",
                 "earth-recall",
                 "kacho-refine",
                 "outlier-unlimited-krillion",
+                "parallax-shift",
+                "roguesplit",
                 "the-cube",
                 "xx142-b2-exe"
             ]
@@ -197,7 +199,7 @@
         },
         {
             "name": "Shooter",
-            "game_count": 7,
+            "game_count": 8,
             "games": [
                 "aegis-starfighter",
                 "driftborn",
@@ -205,6 +207,7 @@
                 "panzercorn",
                 "rocket-squadron",
                 "sky-critters",
+                "space-pirates",
                 "underrun"
             ]
         },
@@ -1033,6 +1036,16 @@
             "thumbnail": "\/games\/papifa\/images\/thumb.jpg"
         },
         {
+            "id": "parallax-shift",
+            "title": "Parallax Shift",
+            "description": "A 3D perspective puzzle game in eight chapters, made with three.js for GitHub Game Off 2026. Turn a brass diorama and flatten the camera from perspective to orthographic so that broken bridges line up, then walk a clockwork lantern courier across to the beacon. Later chapters add colour phases, light beams, rotating causeways and a mirrored twin.",
+            "url": "https:\/\/x-t-e-r.itch.io\/parallax-shift",
+            "category": "Puzzle",
+            "how_to_play": "The in-game menus are in Chinese: press the large gold button to start. Click a tile or use WASD or the arrow keys to move the courier. Q and E turn the diorama 90 degrees. Shift or Space switches between perspective and flat view. From chapter 4, F switches between the amber and cyan phases. Z undoes a step and R restarts the chapter.",
+            "screenshot": "\/games\/parallax-shift\/screenshots\/parallax-shift-2026-12-29T22-47-18-763Z.jpg",
+            "thumbnail": "\/games\/parallax-shift\/images\/thumb.jpg"
+        },
+        {
             "id": "pixel-warfare",
             "title": "Pixel Warfare",
             "description": "A fast-paced multiplayer FPS game with pixel graphics. Battle against other players in various game modes with a wide selection of weapons and maps. The blocky, retro aesthetic combines with modern FPS gameplay for a unique shooting experience.",
@@ -1163,6 +1176,16 @@
             "thumbnail": "\/games\/rocket-squadron\/images\/thumb.jpg"
         },
         {
+            "id": "roguesplit",
+            "title": "RogueSplit",
+            "description": "An arcade game built with Babylon.js where you fire barriers across a board full of bouncing balls. Each finished barrier cuts the board, and any zone left without a ball becomes yours. Capture 80% of the board to move on, across more than a hundred themed universes with bonuses such as magnets, frost and decoys.",
+            "url": "https:\/\/play.roguesplit.com\/",
+            "category": "Puzzle",
+            "how_to_play": "Click to fire a barrier across the board; press Space or right-click to switch its direction. A ball that hits a barrier while it is still being built breaks it and costs a life, as do rockets, the shark and the flying saucer. Trap the balls in smaller zones until 80% of the board is captured.",
+            "screenshot": "\/games\/roguesplit\/screenshots\/roguesplit-2026-12-29T22-47-38-058Z.jpg",
+            "thumbnail": "\/games\/roguesplit\/images\/thumb.jpg"
+        },
+        {
             "id": "rome-war-of-empires",
             "title": "Rome: War of Empires",
             "description": "Free-to-play 3D Roman real-time strategy game built in Three.js for desktop and mobile browsers with no download required. Command legions, artillery, siege weapons, heroes, and naval fleets across campaign, skirmish, siege, and survival modes in 6 languages (EN, ES, DE, FR, IT, PT).",
@@ -1281,6 +1304,16 @@
             "how_to_play": "W, Up or the left mouse button to accelerate; steer with the mouse, arrow keys or A\/D. Right mouse or Shift for turbo, Space or middle mouse to brake. Turbo and crashes drain your energy and rainbow strips refill it. Finish a race to unlock the next circuit.",
             "screenshot": "\/games\/sp13ktra\/screenshots\/sp13ktra-2026-12-03T18-28-43-617Z.jpg",
             "thumbnail": "\/games\/sp13ktra\/images\/thumb.jpg"
+        },
+        {
+            "id": "space-pirates",
+            "title": "Space Pirates",
+            "description": "A space dogfighting game made by the Babylon.js team to show off the 5.0 release of the engine. Fly a starfighter alongside allied ships and shoot down the pirate fleet among asteroids and planets.",
+            "url": "https:\/\/spacepirates.babylonjs.com\/",
+            "category": "Shooter",
+            "how_to_play": "Press Play, then pick a Solo, Squad or Battle mission. Steer with the mouse, fire cannons with the left button and missiles with the right. W is the afterburner, S brakes and Q reverses course. Shoot down the enemy fighters to win.",
+            "screenshot": "\/games\/space-pirates\/screenshots\/space-pirates-2026-12-29T22-47-53-785Z.jpg",
+            "thumbnail": "\/games\/space-pirates\/images\/thumb.jpg"
         },
         {
             "id": "stovetop",

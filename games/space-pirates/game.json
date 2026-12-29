@@ -3,5 +3,7 @@
   "url": "https://spacepirates.babylonjs.com/",
   "description": "A space dogfighting game made by the Babylon.js team to show off the 5.0 release of the engine. Fly a starfighter alongside allied ships and shoot down the pirate fleet among asteroids and planets.",
   "how_to_play": "Press Play, then pick a Solo, Squad or Battle mission. Steer with the mouse, fire cannons with the left button and missiles with the right. W is the afterburner, S brakes and Q reverses course. Shoot down the enemy fighters to win.",
-  "category": "Shooter"
+  "category": "Shooter",
+  "thumbnail": "/games/space-pirates/images/thumb.jpg",
+  "screenshot": "/games/space-pirates/screenshots/space-pirates-2026-12-29T22-47-53-785Z.jpg"
 }

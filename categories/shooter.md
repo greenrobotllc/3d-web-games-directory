@@ -84,6 +84,20 @@ Fly a drone over a toy-like 3D city and shoot down waves of flying critters befo
 
 ---
 
+## Space Pirates
+
+<img src="../games/space-pirates/images/thumb.jpg" alt="Space Pirates thumbnail" width="200">
+
+**Category:** Shooter
+
+A space dogfighting game made by the Babylon.js team to show off the 5.0 release of the engine. Fly a starfighter alongside allied ships and shoot down the pirate fleet among asteroids and planets.
+
+**How to Play:** Press Play, then pick a Solo, Squad or Battle mission. Steer with the mouse, fire cannons with the left button and missiles with the right. W is the afterburner, S brakes and Q reverses course. Shoot down the enemy fighters to win.
+
+[▶ Play Game](https://spacepirates.babylonjs.com/)
+
+---
+
 ## Underrun
 
 <img src="../games/underrun/images/thumb.jpg" alt="Underrun thumbnail" width="200">

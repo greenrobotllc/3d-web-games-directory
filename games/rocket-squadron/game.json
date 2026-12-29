@@ -3,5 +3,7 @@
   "url": "https://www.nabendu.org/games/rocket-squadron",
   "description": "Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons and waterfalls, collect gold rings, break up trooper formations with guns and homing missiles, and fight four two-phase bosses. Free in the browser with no sign-up.",
   "how_to_play": "Keyboard, desktop only. Fly through the rings, dodge solid rock, shoot enemy formations, roll through volleys, and pick upgrades for your squadron as you go.",
-  "category": "Shooter"
+  "category": "Shooter",
+  "thumbnail": "/games/rocket-squadron/images/thumb.jpg",
+  "screenshot": "/games/rocket-squadron/screenshots/rocket-squadron-2026-12-29T07-10-21-561Z.jpg"
 }

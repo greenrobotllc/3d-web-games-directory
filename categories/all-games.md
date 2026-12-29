@@ -266,6 +266,20 @@ A free 3D battle royale on a shrinking island. Twelve contestants smash crates f
 
 ---
 
+## Deep-seated Signal
+
+<img src="../games/deep-seated-signal/images/thumb.jpg" alt="Deep-seated Signal thumbnail" width="200">
+
+**Category:** Adventure
+
+A free 3D digging adventure in development for solo players or up to eight friends online. Collect minerals, upgrade tools, find three keys and compete on the leaderboard. Plan a route back to the surface as you dig. AI assisted in development.
+
+**How to Play:** Use WASD to move, the mouse to look, left click to dig, Space to jump, E for the shop and L for the lamp. Leave a climbable route to the surface as you dig, then find three keys to the buried chest.
+
+[▶ Play Game](https://deep-seated-signal.online/?utm_source=3dwebgames&utm_medium=directory&utm_campaign=indie_playtest)
+
+---
+
 ## Devayan: The Ten Drops of Amrita
 
 <img src="../games/devayan/images/thumb.jpg" alt="Devayan: The Ten Drops of Amrita thumbnail" width="200">
@@ -1078,6 +1092,20 @@ Endless 3D jetpack flight in a cel-shaded world. Skim the waves, thread canyons 
 
 ---
 
+## Rome: War of Empires
+
+<img src="../games/rome-war-of-empires/images/thumb.jpg" alt="Rome: War of Empires thumbnail" width="200">
+
+**Category:** RTS
+
+Free-to-play 3D Roman real-time strategy game built in Three.js for desktop and mobile browsers with no download required. Command legions, artillery, siege weapons, heroes, and naval fleets across campaign, skirmish, siege, and survival modes in 6 languages (EN, ES, DE, FR, IT, PT).
+
+**How to Play:** Click or tap units and structures to command legions, build defenses, and deploy siege engines. Drag or use WASD/arrow keys to pan the camera and scroll or pinch to zoom. Capture enemy territory and complete campaign objectives in real time.
+
+[▶ Play Game](https://rome-war-of-empires.surge.sh/)
+
+---
+
 ## RuneScape
 
 <img src="../games/runescape/images/thumb.jpg" alt="RuneScape thumbnail" width="200">
@@ -1509,6 +1537,20 @@ A relaxing 3D sailing experience where you navigate through beautiful waters and
 **How to Play:** Use WASD or arrow keys to control your sailboat. Adjust the sails to catch the wind and navigate through the waters. On mobile, use the virtual joystick!
 
 [▶ Play Game](https://vibesail.com)
+
+---
+
+## Volan
+
+<img src="../games/volan/images/thumb.jpg" alt="Volan thumbnail" width="200">
+
+**Category:** Racing
+
+A free driving game across the whole of Slovenia. The roads, houses and hills are built from real map and terrain data, there is traffic on the road, and the weather is live. Search for any of about 22,000 place names and start there, in one of 39 cars. No download, no account, no ads.
+
+**How to Play:** Drive with WASD or the arrow keys, handbrake with Space, change the camera with C, reset the car with R. A gamepad and touch controls work too.
+
+[▶ Play Game](https://volan.xtrslab.com/?lang=en)
 
 ---
 

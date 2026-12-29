@@ -1,5 +1,19 @@
 # Adventure Games
 
+## Deep-seated Signal
+
+<img src="../games/deep-seated-signal/images/thumb.jpg" alt="Deep-seated Signal thumbnail" width="200">
+
+**Category:** Adventure
+
+A free 3D digging adventure in development for solo players or up to eight friends online. Collect minerals, upgrade tools, find three keys and compete on the leaderboard. Plan a route back to the surface as you dig. AI assisted in development.
+
+**How to Play:** Use WASD to move, the mouse to look, left click to dig, Space to jump, E for the shop and L for the lamp. Leave a climbable route to the surface as you dig, then find three keys to the buried chest.
+
+[▶ Play Game](https://deep-seated-signal.online/?utm_source=3dwebgames&utm_medium=directory&utm_campaign=indie_playtest)
+
+---
+
 ## Devayan: The Ten Drops of Amrita
 
 <img src="../games/devayan/images/thumb.jpg" alt="Devayan: The Ten Drops of Amrita thumbnail" width="200">

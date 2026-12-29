@@ -252,3 +252,17 @@ A cyberpunk driving game set in a rain-soaked neon city at night, with drifting 
 
 ---
 
+## Volan
+
+<img src="../games/volan/images/thumb.jpg" alt="Volan thumbnail" width="200">
+
+**Category:** Racing
+
+A free driving game across the whole of Slovenia. The roads, houses and hills are built from real map and terrain data, there is traffic on the road, and the weather is live. Search for any of about 22,000 place names and start there, in one of 39 cars. No download, no account, no ads.
+
+**How to Play:** Drive with WASD or the arrow keys, handbrake with Space, change the camera with C, reset the car with R. A gamepad and touch controls work too.
+
+[▶ Play Game](https://volan.xtrslab.com/?lang=en)
+
+---
+

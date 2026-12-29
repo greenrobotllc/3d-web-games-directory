@@ -28,6 +28,20 @@ A multiplayer territory-conquest strategy game on 3D terraced maps for up to 100
 
 ---
 
+## Rome: War of Empires
+
+<img src="../games/rome-war-of-empires/images/thumb.jpg" alt="Rome: War of Empires thumbnail" width="200">
+
+**Category:** RTS
+
+Free-to-play 3D Roman real-time strategy game built in Three.js for desktop and mobile browsers with no download required. Command legions, artillery, siege weapons, heroes, and naval fleets across campaign, skirmish, siege, and survival modes in 6 languages (EN, ES, DE, FR, IT, PT).
+
+**How to Play:** Click or tap units and structures to command legions, build defenses, and deploy siege engines. Drag or use WASD/arrow keys to pan the camera and scroll or pinch to zoom. Capture enemy territory and complete campaign objectives in real time.
+
+[▶ Play Game](https://rome-war-of-empires.surge.sh/)
+
+---
+
 ## Warzone 2100
 
 <img src="../games/warzone-2100/images/thumb.jpg" alt="Warzone 2100 thumbnail" width="200">

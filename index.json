@@ -16,8 +16,9 @@
         },
         {
             "name": "Adventure",
-            "game_count": 9,
+            "game_count": 10,
             "games": [
+                "deep-seated-signal",
                 "devayan",
                 "heraclos",
                 "jolly-roger",
@@ -141,16 +142,17 @@
         },
         {
             "name": "RTS",
-            "game_count": 3,
+            "game_count": 4,
             "games": [
                 "botgrid",
                 "omnistew",
+                "rome-war-of-empires",
                 "warzone-2100"
             ]
         },
         {
             "name": "Racing",
-            "game_count": 18,
+            "game_count": 19,
             "games": [
                 "apex-gp",
                 "drift-hunters",
@@ -169,7 +171,8 @@
                 "smash-karts",
                 "sp13ktra",
                 "suncrest-gt",
-                "threejs-punk-drive"
+                "threejs-punk-drive",
+                "volan"
             ]
         },
         {
@@ -432,6 +435,16 @@
             "how_to_play": "WASD to move, mouse or drag to look, click or J to attack, Space to jump, Shift or right-click to dodge-roll, Q to switch weapons, Tab for the scoreboard. Walk over loot to take it and over food to heal. Land three hits in a row for a heavy finisher, and keep to high ground at night because the sea drains your health. Touch: left thumb moves, drag on the right to look, the big button attacks.",
             "screenshot": "\/games\/daybreak\/screenshots\/daybreak-2026-11-11T00-47-04-270Z.jpg",
             "thumbnail": "\/games\/daybreak\/images\/thumb.jpg"
+        },
+        {
+            "id": "deep-seated-signal",
+            "title": "Deep-seated Signal",
+            "description": "A free 3D digging adventure in development for solo players or up to eight friends online. Collect minerals, upgrade tools, find three keys and compete on the leaderboard. Plan a route back to the surface as you dig. AI assisted in development.",
+            "url": "https:\/\/deep-seated-signal.online\/?utm_source=3dwebgames&utm_medium=directory&utm_campaign=indie_playtest",
+            "category": "Adventure",
+            "how_to_play": "Use WASD to move, the mouse to look, left click to dig, Space to jump, E for the shop and L for the lamp. Leave a climbable route to the surface as you dig, then find three keys to the buried chest.",
+            "screenshot": null,
+            "thumbnail": "\/games\/deep-seated-signal\/images\/thumb.jpg"
         },
         {
             "id": "devayan",
@@ -1014,6 +1027,16 @@
             "thumbnail": "\/games\/rocket-squadron\/images\/thumb.jpg"
         },
         {
+            "id": "rome-war-of-empires",
+            "title": "Rome: War of Empires",
+            "description": "Free-to-play 3D Roman real-time strategy game built in Three.js for desktop and mobile browsers with no download required. Command legions, artillery, siege weapons, heroes, and naval fleets across campaign, skirmish, siege, and survival modes in 6 languages (EN, ES, DE, FR, IT, PT).",
+            "url": "https:\/\/rome-war-of-empires.surge.sh\/",
+            "category": "RTS",
+            "how_to_play": "Click or tap units and structures to command legions, build defenses, and deploy siege engines. Drag or use WASD\/arrow keys to pan the camera and scroll or pinch to zoom. Capture enemy territory and complete campaign objectives in real time.",
+            "screenshot": null,
+            "thumbnail": "\/games\/rome-war-of-empires\/images\/thumb.jpg"
+        },
+        {
             "id": "runescape",
             "title": "RuneScape",
             "description": "The iconic MMORPG with a browser-accessible version. Explore the vast fantasy world of Gielinor with thousands of other players. Features hundreds of quests, dozens of skills to master, PvP combat, player-driven economy, and regular content updates in a persistent online world with 20+ years of development.",
@@ -1322,6 +1345,16 @@
             "how_to_play": "Use WASD or arrow keys to control your sailboat. Adjust the sails to catch the wind and navigate through the waters. On mobile, use the virtual joystick!",
             "screenshot": "\/games\/vibesail.com\/screenshots\/vibesail.com-2025-05-18T03-40-31-684Z.jpg",
             "thumbnail": "\/games\/vibesail.com\/images\/thumb.jpg"
+        },
+        {
+            "id": "volan",
+            "title": "Volan",
+            "description": "A free driving game across the whole of Slovenia. The roads, houses and hills are built from real map and terrain data, there is traffic on the road, and the weather is live. Search for any of about 22,000 place names and start there, in one of 39 cars. No download, no account, no ads.",
+            "url": "https:\/\/volan.xtrslab.com\/?lang=en",
+            "category": "Racing",
+            "how_to_play": "Drive with WASD or the arrow keys, handbrake with Space, change the camera with C, reset the car with R. A gamepad and touch controls work too.",
+            "screenshot": "\/games\/volan\/screenshots\/volan-2026-12-29T14-27-45-906Z.jpg",
+            "thumbnail": "\/games\/volan\/images\/thumb.jpg"
         },
         {
             "id": "war-brokers",

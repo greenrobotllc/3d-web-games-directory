@@ -1,5 +1,19 @@
 # Shooter Games
 
+## Aegis Starfighter
+
+<img src="../games/aegis-starfighter/images/thumb.jpg" alt="Aegis Starfighter thumbnail" width="200">
+
+**Category:** Shooter
+
+A 3D space shooter built with three.js. Fly one of six starfighters through ten sectors of enemy waves and bosses, or try the endless survival mode. Weapon pickups evolve your guns from a basic pulse blaster through missiles, railguns, chain lightning and combat drones, and credits buy permanent ship upgrades in the hangar.
+
+**How to Play:** Move with WASD or the arrow keys and fire with Space or the left mouse button. E or Shift triggers your ship's ultimate once it has charged, and Esc pauses. Settings offer a top-down or chase camera, auto-fire and mouse steering. Touch controls work on phones.
+
+[▶ Play Game](https://aegis.cikinodapz.dev/)
+
+---
+
 ## Driftborn
 
 <img src="../games/driftborn/images/thumb.jpg" alt="Driftborn thumbnail" width="200">
@@ -67,6 +81,20 @@ Fly a drone over a toy-like 3D city and shoot down waves of flying critters befo
 **How to Play:** WASD to fly, mouse to look, Space and Shift to go up and down, and click to shoot. Keys 1-4 switch weapons. M mutes sounds and N mutes music.
 
 [▶ Play Game](https://skycritters.io/)
+
+---
+
+## Underrun
+
+<img src="../games/underrun/images/thumb.jpg" alt="Underrun thumbnail" width="200">
+
+**Category:** Shooter
+
+A moody twin-stick shooter that fits in 13 kilobytes, written by Dominic Szablewski for js13kGames 2018. Fight through the dark corridors of an overrun facility in a top-down 3D view with dynamic lighting.
+
+**How to Play:** Move through the levels, aim and shoot the creatures, and reach the terminals to progress. The game shows its controls on screen.
+
+[▶ Play Game](https://phoboslab.org/underrun/)
 
 ---
 

@@ -3,5 +3,7 @@
   "url": "https://wwwtyro.github.io/Astray/",
   "description": "A small WebGL classic built with Three.js and Box2D. Roll a ball through a dimly lit 3D maze to find the exit; every level you clear makes the next maze bigger.",
   "how_to_play": "Use the arrow keys (or H, J, K, L) to roll the ball and find the way out of the maze. Hold I to see the instructions.",
-  "category": "Puzzle"
+  "category": "Puzzle",
+  "thumbnail": "/games/astray/images/thumb.jpg",
+  "screenshot": "/games/astray/screenshots/astray-2026-12-29T17-59-38-629Z.jpg"
 }

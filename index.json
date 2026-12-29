@@ -17,7 +17,7 @@
         },
         {
             "name": "Adventure",
-            "game_count": 10,
+            "game_count": 11,
             "games": [
                 "deep-seated-signal",
                 "devayan",
@@ -26,6 +26,7 @@
                 "lesson-worlds-first-expedition",
                 "odd-and-out",
                 "plume",
+                "protocol-91",
                 "santa-game-online",
                 "the-aviator",
                 "valorous-rabbit"
@@ -124,8 +125,9 @@
         },
         {
             "name": "Puzzle",
-            "game_count": 5,
+            "game_count": 6,
             "games": [
+                "astray",
                 "earth-recall",
                 "kacho-refine",
                 "outlier-unlimited-krillion",
@@ -153,7 +155,7 @@
         },
         {
             "name": "Racing",
-            "game_count": 21,
+            "game_count": 24,
             "games": [
                 "weaver-run",
                 "apex-gp",
@@ -167,22 +169,27 @@
                 "hexgl",
                 "librecorsa",
                 "madalin-stunt-cars-2",
+                "marble-descent",
                 "mars-rally-championship",
                 "paper-sky-rally",
+                "podium-rush",
                 "polytrack",
                 "rideiculous",
                 "smash-karts",
                 "sp13ktra",
                 "suncrest-gt",
                 "threejs-punk-drive",
+                "vectorchase",
                 "volan"
             ]
         },
         {
             "name": "Sandbox",
-            "game_count": 4,
+            "game_count": 6,
             "games": [
+                "another-orb",
                 "minecraft-classic",
+                "puka-in-amsterdam",
                 "robot-rooms",
                 "townscaper",
                 "worldfill"
@@ -190,13 +197,15 @@
         },
         {
             "name": "Shooter",
-            "game_count": 5,
+            "game_count": 7,
             "games": [
+                "aegis-starfighter",
                 "driftborn",
                 "freeze-out",
                 "panzercorn",
                 "rocket-squadron",
-                "sky-critters"
+                "sky-critters",
+                "underrun"
             ]
         },
         {
@@ -219,11 +228,12 @@
         },
         {
             "name": "Sports",
-            "game_count": 6,
+            "game_count": 7,
             "games": [
                 "cosmokick-io",
                 "one-fairway-golf",
                 "papifa",
+                "rixoball",
                 "smuk",
                 "snooker-rivals",
                 "tennis-town-open"
@@ -241,9 +251,10 @@
         },
         {
             "name": "Survival",
-            "game_count": 4,
+            "game_count": 5,
             "games": [
                 "alone",
+                "brain-shift",
                 "full-send-survive",
                 "hollowlands",
                 "wickhollow"
@@ -270,6 +281,16 @@
             "how_to_play": "Use WASD or arrow keys to drive your tank, tank turrets auto-fire. On mobile, use the virtual joystick to move!",
             "screenshot": "\/games\/3d-tank-battle\/screenshots\/3d-tank-battle-2025-05-18T03-40-10-769Z.jpg",
             "thumbnail": "\/games\/3d-tank-battle\/images\/thumb.jpg"
+        },
+        {
+            "id": "aegis-starfighter",
+            "title": "Aegis Starfighter",
+            "description": "A 3D space shooter built with three.js. Fly one of six starfighters through ten sectors of enemy waves and bosses, or try the endless survival mode. Weapon pickups evolve your guns from a basic pulse blaster through missiles, railguns, chain lightning and combat drones, and credits buy permanent ship upgrades in the hangar.",
+            "url": "https:\/\/aegis.cikinodapz.dev\/",
+            "category": "Shooter",
+            "how_to_play": "Move with WASD or the arrow keys and fire with Space or the left mouse button. E or Shift triggers your ship's ultimate once it has charged, and Esc pauses. Settings offer a top-down or chase camera, auto-fire and mouse steering. Touch controls work on phones.",
+            "screenshot": "\/games\/aegis-starfighter\/screenshots\/aegis-starfighter-2026-12-29T17-59-19-553Z.jpg",
+            "thumbnail": "\/games\/aegis-starfighter\/images\/thumb.jpg"
         },
         {
             "id": "afk-city",
@@ -302,6 +323,16 @@
             "thumbnail": "\/games\/alone\/images\/thumb.jpg"
         },
         {
+            "id": "another-orb",
+            "title": "Another Orb",
+            "description": "A small procedural storybook planet made with three.js that you can build on. Place things on the curved surface, lay out a rollercoaster, meet animals and look for rare mutations. Friends can build together, sit by a campfire and release sky lanterns, and there is a seasonal gingerbread area.",
+            "url": "https:\/\/anotherorb.com\/",
+            "category": "Sandbox",
+            "how_to_play": "Open the page to land on your planet. The game shows its controls on screen: move around the sphere, pick items to build with and place them on the surface.",
+            "screenshot": "\/games\/another-orb\/screenshots\/another-orb-2026-12-29T17-59-28-959Z.jpg",
+            "thumbnail": "\/games\/another-orb\/images\/thumb.jpg"
+        },
+        {
             "id": "apex-gp",
             "title": "Apex GP",
             "description": "Open-wheel formula racing with a 22-car grid, tyre wear, DRS overtaking and changing weather including rain. Run a quick race, a single race or a full championship that ends on a podium, or race friends online with a room code.",
@@ -320,6 +351,16 @@
             "how_to_play": "Use the radar, flight strips and radio command panels to give instructions to aircraft. A built-in tutorial and help screen explain the commands; camera buttons switch between tower, orbit, follow and chase views.",
             "screenshot": "\/games\/approach-world-atc\/screenshots\/approach-world-atc-2026-12-03T02-48-46-525Z.jpg",
             "thumbnail": "\/games\/approach-world-atc\/images\/thumb.jpg"
+        },
+        {
+            "id": "astray",
+            "title": "Astray",
+            "description": "A small WebGL classic built with Three.js and Box2D. Roll a ball through a dimly lit 3D maze to find the exit; every level you clear makes the next maze bigger.",
+            "url": "https:\/\/wwwtyro.github.io\/Astray\/",
+            "category": "Puzzle",
+            "how_to_play": "Use the arrow keys (or H, J, K, L) to roll the ball and find the way out of the maze. Hold I to see the instructions.",
+            "screenshot": "\/games\/astray\/screenshots\/astray-2026-12-29T17-59-38-629Z.jpg",
+            "thumbnail": "\/games\/astray\/images\/thumb.jpg"
         },
         {
             "id": "baron",
@@ -360,6 +401,16 @@
             "how_to_play": "Own 3 of a cell's 4 corner nodes to claim it and earn energy, then spend energy on bots: Build bots claim nodes, Strike bots fight and Hack bots break enemy nodes and Cores. Nodes cut off from your Core go dark. Win by crashing every rival Core or by holding most of the grid for 40 seconds. Keyboard: drag or WASD to pan, wheel to zoom, 1-9 to build, U to upgrade, Space to jump home. Touch: drag to look, pinch to zoom, tap a bot to build it.",
             "screenshot": "\/games\/botgrid\/screenshots\/botgrid-2026-11-11T00-46-07-874Z.jpg",
             "thumbnail": "\/games\/botgrid\/images\/thumb.jpg"
+        },
+        {
+            "id": "brain-shift",
+            "title": "Brain Shift",
+            "description": "A top-down 3D zombie survival game made for GitHub Game Off 2026. You can't fight the horde, only outrun it: vault low walls, drop barriers, set traps and throw bait while you collect six radio parts and call a rescue helicopter. The horde watches which tricks you rely on and changes its mix of zombies to counter them.",
+            "url": "https:\/\/cliffleecl.github.io\/GameOff2026\/",
+            "category": "Survival",
+            "how_to_play": "Move with WASD, the arrow keys or by clicking. Use items with 1, 2 and 3 or the on-screen buttons, and press Esc to pause. Follow the arrow at the screen edge to the blue beams, bring the parts back to the campfire radio, survive 30 seconds, then run to the extraction zone. On phones, play in landscape with the floating joystick.",
+            "screenshot": "\/games\/brain-shift\/screenshots\/brain-shift-2026-12-29T17-59-57-949Z.jpg",
+            "thumbnail": "\/games\/brain-shift\/images\/thumb.jpg"
         },
         {
             "id": "bruno-simon-portfolio",
@@ -822,6 +873,16 @@
             "thumbnail": "\/games\/mana-blade\/images\/thumb.jpg"
         },
         {
+            "id": "marble-descent",
+            "title": "Marble Descent",
+            "description": "A downhill marble racer where six marbles roll through obstacle-packed courses generated from a seed, so there are billions of different tracks. Race alone against five bots, join a quick online race, set up a private room with friends, or play a ten-round championship.",
+            "url": "https:\/\/marbledescent.co.uk\/",
+            "category": "Racing",
+            "how_to_play": "Steer with A and D or the left and right arrow keys. Jump with Space, W or the up arrow, and press S or the down arrow in the air to dive. Dash left with Q and right with E. Press R to restart. First marble across the line wins.",
+            "screenshot": "\/games\/marble-descent\/screenshots\/marble-descent-2026-12-29T18-00-09-286Z.jpg",
+            "thumbnail": "\/games\/marble-descent\/images\/thumb.jpg"
+        },
+        {
             "id": "mars-rally-championship",
             "title": "Mars Rally Championship",
             "description": "A free rally game set on Mars, built with three.js. Drive an electric rover through low-gravity dunes, basins and ridges against the clock, with a daily seeded stage, dust-storm variants that drain your battery, ghost replays and online rooms for up to 8 drivers.",
@@ -992,6 +1053,16 @@
             "thumbnail": "\/games\/plume\/images\/thumb.jpg"
         },
         {
+            "id": "podium-rush",
+            "title": "Podium Rush",
+            "description": "A grand prix racer with an eight-car grid and five circuits, including a desert track, a snowy loop, a night race around a harbour and a tight street course. Run a single race, a five-round championship with points, or the daily challenge.",
+            "url": "https:\/\/www.pitchpin.online\/racing",
+            "category": "Racing",
+            "how_to_play": "Accelerate and brake with W and S or the up and down arrows, and steer with A and D or the left and right arrows. Space or Ctrl is the handbrake for drifting, C changes the camera and M mutes the sound. The boost fires by itself on straights.",
+            "screenshot": "\/games\/podium-rush\/screenshots\/podium-rush-2026-12-29T18-00-19-269Z.jpg",
+            "thumbnail": "\/games\/podium-rush\/images\/thumb.jpg"
+        },
+        {
             "id": "polytrack",
             "title": "PolyTrack",
             "description": "A low-poly 3D racing game with a built-in track editor. Race through colorful tracks in arcade-style gameplay with drift mechanics and time trials. Create and share your own tracks with the community, featuring an intuitive track editor and multiple vehicle options.",
@@ -1000,6 +1071,26 @@
             "how_to_play": "Use WASD or arrow keys to control your vehicle: W\/Up to accelerate, S\/Down to brake\/reverse, A\/D or Left\/Right to steer. Hold Space to drift. On mobile, use the on-screen controls. Race against the clock in time trials or create your own tracks in the editor mode.",
             "screenshot": "\/games\/polytrack\/screenshots\/polytrack-2025-05-18T03-42-25-359Z.jpg",
             "thumbnail": "\/games\/polytrack\/images\/thumb.jpg"
+        },
+        {
+            "id": "protocol-91",
+            "title": "Protocol '91",
+            "description": "An open-source first-person survival and puzzle game by David Jendreizak, built with three.js. You wake in an underground shelter and work down into the facility: read notes, hack retro computer terminals, solve crate, pressure-plate and laser puzzles with a gravity gun, and deal with security drones. Chapter 1 is playable start to finish as an early alpha, in English or German. Desktop only.",
+            "url": "https:\/\/protocol91.davjzk.com\/",
+            "category": "Adventure",
+            "how_to_play": "WASD to move, Space to jump, and C or Ctrl to crouch. Press E to use objects and terminals and F to open the inventory. While holding an object with the gravity gun, the mouse wheel changes its distance, R or the right mouse button rotates it and the left button throws it. Needs a mouse and keyboard.",
+            "screenshot": "\/games\/protocol-91\/screenshots\/protocol-91-2026-12-29T18-00-58-825Z.jpg",
+            "thumbnail": "\/games\/protocol-91\/images\/thumb.jpg"
+        },
+        {
+            "id": "puka-in-amsterdam",
+            "title": "Puka in Amsterdam",
+            "description": "Roam a low-poly Amsterdam as Puka the cat. The city centre is built from real map data, with canals, trams, ferries, bikes and pigeons to bother. Find the city's landmark spots, knock over rows of bikes, hitch rides on trams, cars and boats, and try not to end up in the canal.",
+            "url": "https:\/\/pukainamsterdam.com\/",
+            "category": "Sandbox",
+            "how_to_play": "The game opens on a map of the city: drag to orbit, right-drag or use WASD to move and scroll to zoom, then click anywhere to drop in as Puka the cat. Walk the streets to discover places, hop onto vehicles to ride along (Space hops off), and swim to a wall to climb out if you fall into a canal. Further controls are shown on screen.",
+            "screenshot": "\/games\/puka-in-amsterdam\/screenshots\/puka-in-amsterdam-2026-12-29T18-01-35-253Z.jpg",
+            "thumbnail": "\/games\/puka-in-amsterdam\/images\/thumb.jpg"
         },
         {
             "id": "rideiculous",
@@ -1020,6 +1111,16 @@
             "how_to_play": "Played with the mouse. Start with Learn to play for a guided game, then choose Play now for a match against two bots, or share a room code with a friend. The rulebook is linked from the menu.",
             "screenshot": "\/games\/riviera-rivals\/screenshots\/riviera-rivals-2026-11-11T05-00-49-819Z.jpg",
             "thumbnail": "\/games\/riviera-rivals\/images\/thumb.jpg"
+        },
+        {
+            "id": "rixoball",
+            "title": "RixoBall",
+            "description": "A 3D racket duel set in a corridor arena with a wall of blocks between you and your rival. Break through the wall, bend shots around it and get the ball into the far goal. Play quick matches against a bot on five arenas, duel a friend online with an invite link, work through a seven-rival campaign or learn the shots in short training drills. It also runs in VR headsets.",
+            "url": "https:\/\/rixoball.com\/",
+            "category": "Sports",
+            "how_to_play": "Press Play on the landing page. Move the mouse to steer your racket and click to serve. Hit with the racket's edge to angle the ball and swipe sideways as you hit to curve it. Catch capsules that fall from energy blocks and right-click to use the power-up. First to 5 goals wins.",
+            "screenshot": "\/games\/rixoball\/screenshots\/rixoball-2026-12-29T18-01-44-387Z.jpg",
+            "thumbnail": "\/games\/rixoball\/images\/thumb.jpg"
         },
         {
             "id": "roadrival",
@@ -1352,6 +1453,16 @@
             "thumbnail": "\/games\/tunnel-rush\/images\/thumb.jpg"
         },
         {
+            "id": "underrun",
+            "title": "Underrun",
+            "description": "A moody twin-stick shooter that fits in 13 kilobytes, written by Dominic Szablewski for js13kGames 2018. Fight through the dark corridors of an overrun facility in a top-down 3D view with dynamic lighting.",
+            "url": "https:\/\/phoboslab.org\/underrun\/",
+            "category": "Shooter",
+            "how_to_play": "Move through the levels, aim and shoot the creatures, and reach the terminals to progress. The game shows its controls on screen.",
+            "screenshot": "\/games\/underrun\/screenshots\/underrun-2026-12-29T18-01-53-876Z.jpg",
+            "thumbnail": "\/games\/underrun\/images\/thumb.jpg"
+        },
+        {
             "id": "unifrost",
             "title": "Unifrost",
             "description": "A cel-shaded 3D platformer made in 13 kilobytes for js13kGames 2026. Guide a galloping unicorn across floating cloud islands to recover the seven shards of a broken rainbow bridge, using its horn to stick to walls and fling itself upward. Desktop only.",
@@ -1360,6 +1471,16 @@
             "how_to_play": "WASD to move, Space to jump, and the mouse to turn the camera. Once unlocked, press Space again in mid-air to make a rainbow. Run at walls to plant your horn and flip up them. Checkpoints respawn you nearby after a fall.",
             "screenshot": "\/games\/unifrost\/screenshots\/unifrost-2026-12-03T18-28-56-787Z.jpg",
             "thumbnail": "\/games\/unifrost\/images\/thumb.jpg"
+        },
+        {
+            "id": "vectorchase",
+            "title": "VectorChase",
+            "description": "A 3D racing game made with three.js for GitHub Game Off 2026 in which you can retune your car's physics in the middle of a race. There are no driving assists, walls and other cars are solid, and opening the tuner slows time while you adjust the setup.",
+            "url": "https:\/\/vector-chase.netlify.app\/",
+            "category": "Racing",
+            "how_to_play": "W and S accelerate and brake (hold S when stopped to reverse), A and D steer, and Space is the handbrake for starting a drift. C cycles the camera between first-person, chase and rear views. E opens the car tuner during a race, and Esc pauses. Hold the left mouse button and move to look around the car.",
+            "screenshot": "\/games\/vectorchase\/screenshots\/vectorchase-2026-12-29T18-02-10-446Z.jpg",
+            "thumbnail": "\/games\/vectorchase\/images\/thumb.jpg"
         },
         {
             "id": "venge-io",

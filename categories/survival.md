@@ -14,6 +14,20 @@ A quiet story-driven survival game in low-poly isometric 3D. Years after the wor
 
 ---
 
+## Brain Shift
+
+<img src="../games/brain-shift/images/thumb.jpg" alt="Brain Shift thumbnail" width="200">
+
+**Category:** Survival
+
+A top-down 3D zombie survival game made for GitHub Game Off 2026. You can't fight the horde, only outrun it: vault low walls, drop barriers, set traps and throw bait while you collect six radio parts and call a rescue helicopter. The horde watches which tricks you rely on and changes its mix of zombies to counter them.
+
+**How to Play:** Move with WASD, the arrow keys or by clicking. Use items with 1, 2 and 3 or the on-screen buttons, and press Esc to pause. Follow the arrow at the screen edge to the blue beams, bring the parts back to the campfire radio, survive 30 seconds, then run to the extraction zone. On phones, play in landscape with the floating joystick.
+
+[▶ Play Game](https://cliffleecl.github.io/GameOff2026/)
+
+---
+
 ## Full Send Survive
 
 <img src="../games/full-send-survive/images/thumb.jpg" alt="Full Send Survive thumbnail" width="200">

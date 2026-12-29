@@ -168,6 +168,20 @@ An open-world stunt driving game with a selection of high-performance cars and l
 
 ---
 
+## Marble Descent
+
+<img src="../games/marble-descent/images/thumb.jpg" alt="Marble Descent thumbnail" width="200">
+
+**Category:** Racing
+
+A downhill marble racer where six marbles roll through obstacle-packed courses generated from a seed, so there are billions of different tracks. Race alone against five bots, join a quick online race, set up a private room with friends, or play a ten-round championship.
+
+**How to Play:** Steer with A and D or the left and right arrow keys. Jump with Space, W or the up arrow, and press S or the down arrow in the air to dive. Dash left with Q and right with E. Press R to restart. First marble across the line wins.
+
+[▶ Play Game](https://marbledescent.co.uk/)
+
+---
+
 ## Mars Rally Championship
 
 <img src="../games/mars-rally-championship/images/thumb.jpg" alt="Mars Rally Championship thumbnail" width="200">
@@ -193,6 +207,20 @@ Fly a folded paper plane through a large shared sky over a paper city, mountains
 **How to Play:** W/S or the up/down arrows climb and dive, A/D or left/right bank and turn. Space or Shift boosts, B is the airbrake, Q and E do barrel rolls and F loops. Press R at a start gate to race a course, and H shows the full controls.
 
 [▶ Play Game](https://paperskyrally.com/)
+
+---
+
+## Podium Rush
+
+<img src="../games/podium-rush/images/thumb.jpg" alt="Podium Rush thumbnail" width="200">
+
+**Category:** Racing
+
+A grand prix racer with an eight-car grid and five circuits, including a desert track, a snowy loop, a night race around a harbour and a tight street course. Run a single race, a five-round championship with points, or the daily challenge.
+
+**How to Play:** Accelerate and brake with W and S or the up and down arrows, and steer with A and D or the left and right arrows. Space or Ctrl is the handbrake for drifting, C changes the camera and M mutes the sound. The boost fires by itself on straights.
+
+[▶ Play Game](https://www.pitchpin.online/racing)
 
 ---
 
@@ -277,6 +305,20 @@ A cyberpunk driving game set in a rain-soaked neon city at night, with drifting 
 **How to Play:** The game shows its driving controls on screen. Drift to score points and complete missions around the city. Needs a browser with WebGPU.
 
 [▶ Play Game](https://www.threejspunk.com/)
+
+---
+
+## VectorChase
+
+<img src="../games/vectorchase/images/thumb.jpg" alt="VectorChase thumbnail" width="200">
+
+**Category:** Racing
+
+A 3D racing game made with three.js for GitHub Game Off 2026 in which you can retune your car's physics in the middle of a race. There are no driving assists, walls and other cars are solid, and opening the tuner slows time while you adjust the setup.
+
+**How to Play:** W and S accelerate and brake (hold S when stopped to reverse), A and D steer, and Space is the handbrake for starting a drift. C cycles the camera between first-person, chase and rear views. E opens the car tuner during a race, and Esc pauses. Hold the left mouse button and move to look around the car.
+
+[▶ Play Game](https://vector-chase.netlify.app/)
 
 ---
 

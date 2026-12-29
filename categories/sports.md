@@ -42,6 +42,20 @@ Five-a-side football with Orthodox priests at Meteora. Call on St George and he 
 
 ---
 
+## RixoBall
+
+<img src="../games/rixoball/images/thumb.jpg" alt="RixoBall thumbnail" width="200">
+
+**Category:** Sports
+
+A 3D racket duel set in a corridor arena with a wall of blocks between you and your rival. Break through the wall, bend shots around it and get the ball into the far goal. Play quick matches against a bot on five arenas, duel a friend online with an invite link, work through a seven-rival campaign or learn the shots in short training drills. It also runs in VR headsets.
+
+**How to Play:** Press Play on the landing page. Move the mouse to steer your racket and click to serve. Hit with the racket's edge to angle the ball and swipe sideways as you hit to curve it. Catch capsules that fall from energy blocks and right-click to use the power-up. First to 5 goals wins.
+
+[▶ Play Game](https://rixoball.com/)
+
+---
+
 ## Smuk
 
 <img src="../games/smuk/images/thumb.jpg" alt="Smuk thumbnail" width="200">

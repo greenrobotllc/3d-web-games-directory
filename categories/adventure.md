@@ -98,6 +98,20 @@ A beautiful third-person adventure game with a unique art style and stunning vis
 
 ---
 
+## Protocol '91
+
+<img src="../games/protocol-91/images/thumb.jpg" alt="Protocol '91 thumbnail" width="200">
+
+**Category:** Adventure
+
+An open-source first-person survival and puzzle game by David Jendreizak, built with three.js. You wake in an underground shelter and work down into the facility: read notes, hack retro computer terminals, solve crate, pressure-plate and laser puzzles with a gravity gun, and deal with security drones. Chapter 1 is playable start to finish as an early alpha, in English or German. Desktop only.
+
+**How to Play:** WASD to move, Space to jump, and C or Ctrl to crouch. Press E to use objects and terminals and F to open the inventory. While holding an object with the gravity gun, the mouse wheel changes its distance, R or the right mouse button rotates it and the left button throws it. Needs a mouse and keyboard.
+
+[▶ Play Game](https://protocol91.davjzk.com/)
+
+---
+
 ## Santa Game Online
 
 <img src="../games/santa-game-online/images/thumb.jpg" alt="Santa Game Online thumbnail" width="200">

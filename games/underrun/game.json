@@ -3,5 +3,7 @@
   "url": "https://phoboslab.org/underrun/",
   "description": "A moody twin-stick shooter that fits in 13 kilobytes, written by Dominic Szablewski for js13kGames 2018. Fight through the dark corridors of an overrun facility in a top-down 3D view with dynamic lighting.",
   "how_to_play": "Move through the levels, aim and shoot the creatures, and reach the terminals to progress. The game shows its controls on screen.",
-  "category": "Shooter"
+  "category": "Shooter",
+  "thumbnail": "/games/underrun/images/thumb.jpg",
+  "screenshot": "/games/underrun/screenshots/underrun-2026-12-29T18-01-53-876Z.jpg"
 }

@@ -70,6 +70,34 @@ A quiet story-driven survival game in low-poly isometric 3D. Years after the wor
 
 ---
 
+## Aegis Starfighter
+
+<img src="../games/aegis-starfighter/images/thumb.jpg" alt="Aegis Starfighter thumbnail" width="200">
+
+**Category:** Shooter
+
+A 3D space shooter built with three.js. Fly one of six starfighters through ten sectors of enemy waves and bosses, or try the endless survival mode. Weapon pickups evolve your guns from a basic pulse blaster through missiles, railguns, chain lightning and combat drones, and credits buy permanent ship upgrades in the hangar.
+
+**How to Play:** Move with WASD or the arrow keys and fire with Space or the left mouse button. E or Shift triggers your ship's ultimate once it has charged, and Esc pauses. Settings offer a top-down or chase camera, auto-fire and mouse steering. Touch controls work on phones.
+
+[▶ Play Game](https://aegis.cikinodapz.dev/)
+
+---
+
+## Another Orb
+
+<img src="../games/another-orb/images/thumb.jpg" alt="Another Orb thumbnail" width="200">
+
+**Category:** Sandbox
+
+A small procedural storybook planet made with three.js that you can build on. Place things on the curved surface, lay out a rollercoaster, meet animals and look for rare mutations. Friends can build together, sit by a campfire and release sky lanterns, and there is a seasonal gingerbread area.
+
+**How to Play:** Open the page to land on your planet. The game shows its controls on screen: move around the sphere, pick items to build with and place them on the surface.
+
+[▶ Play Game](https://anotherorb.com/)
+
+---
+
 ## Apex GP
 
 <img src="../games/apex-gp/images/thumb.jpg" alt="Apex GP thumbnail" width="200">
@@ -95,6 +123,20 @@ A 3D air traffic control simulator at a fictional international airport. Guide a
 **How to Play:** Use the radar, flight strips and radio command panels to give instructions to aircraft. A built-in tutorial and help screen explain the commands; camera buttons switch between tower, orbit, follow and chase views.
 
 [▶ Play Game](https://approach-world-atc.app/)
+
+---
+
+## Astray
+
+<img src="../games/astray/images/thumb.jpg" alt="Astray thumbnail" width="200">
+
+**Category:** Puzzle
+
+A small WebGL classic built with Three.js and Box2D. Roll a ball through a dimly lit 3D maze to find the exit; every level you clear makes the next maze bigger.
+
+**How to Play:** Use the arrow keys (or H, J, K, L) to roll the ball and find the way out of the maze. Hold I to see the instructions.
+
+[▶ Play Game](https://wwwtyro.github.io/Astray/)
 
 ---
 
@@ -151,6 +193,20 @@ A real-time territory strategy game on a neon circuit board. Build robots that c
 **How to Play:** Own 3 of a cell's 4 corner nodes to claim it and earn energy, then spend energy on bots: Build bots claim nodes, Strike bots fight and Hack bots break enemy nodes and Cores. Nodes cut off from your Core go dark. Win by crashing every rival Core or by holding most of the grid for 40 seconds. Keyboard: drag or WASD to pan, wheel to zoom, 1-9 to build, U to upgrade, Space to jump home. Touch: drag to look, pinch to zoom, tap a bot to build it.
 
 [▶ Play Game](https://botgrid.greenrobot.com/)
+
+---
+
+## Brain Shift
+
+<img src="../games/brain-shift/images/thumb.jpg" alt="Brain Shift thumbnail" width="200">
+
+**Category:** Survival
+
+A top-down 3D zombie survival game made for GitHub Game Off 2026. You can't fight the horde, only outrun it: vault low walls, drop barriers, set traps and throw bait while you collect six radio parts and call a rescue helicopter. The horde watches which tricks you rely on and changes its mix of zombies to counter them.
+
+**How to Play:** Move with WASD, the arrow keys or by clicking. Use items with 1, 2 and 3 or the on-screen buttons, and press Esc to pause. Follow the arrow at the screen edge to the blue beams, bring the parts back to the campfire radio, survive 30 seconds, then run to the extraction zone. On phones, play in landscape with the floating joystick.
+
+[▶ Play Game](https://cliffleecl.github.io/GameOff2026/)
 
 ---
 
@@ -798,6 +854,20 @@ A free anime-styled 3D multiplayer RPG that drops you straight onto a tutorial b
 
 ---
 
+## Marble Descent
+
+<img src="../games/marble-descent/images/thumb.jpg" alt="Marble Descent thumbnail" width="200">
+
+**Category:** Racing
+
+A downhill marble racer where six marbles roll through obstacle-packed courses generated from a seed, so there are billions of different tracks. Race alone against five bots, join a quick online race, set up a private room with friends, or play a ten-round championship.
+
+**How to Play:** Steer with A and D or the left and right arrow keys. Jump with Space, W or the up arrow, and press S or the down arrow in the air to dive. Dash left with Q and right with E. Press R to restart. First marble across the line wins.
+
+[▶ Play Game](https://marbledescent.co.uk/)
+
+---
+
 ## Mars Rally Championship
 
 <img src="../games/mars-rally-championship/images/thumb.jpg" alt="Mars Rally Championship thumbnail" width="200">
@@ -1036,6 +1106,20 @@ A beautiful third-person adventure game with a unique art style and stunning vis
 
 ---
 
+## Podium Rush
+
+<img src="../games/podium-rush/images/thumb.jpg" alt="Podium Rush thumbnail" width="200">
+
+**Category:** Racing
+
+A grand prix racer with an eight-car grid and five circuits, including a desert track, a snowy loop, a night race around a harbour and a tight street course. Run a single race, a five-round championship with points, or the daily challenge.
+
+**How to Play:** Accelerate and brake with W and S or the up and down arrows, and steer with A and D or the left and right arrows. Space or Ctrl is the handbrake for drifting, C changes the camera and M mutes the sound. The boost fires by itself on straights.
+
+[▶ Play Game](https://www.pitchpin.online/racing)
+
+---
+
 ## PolyTrack
 
 <img src="../games/polytrack/images/thumb.jpg" alt="PolyTrack thumbnail" width="200">
@@ -1047,6 +1131,34 @@ A low-poly 3D racing game with a built-in track editor. Race through colorful tr
 **How to Play:** Use WASD or arrow keys to control your vehicle: W/Up to accelerate, S/Down to brake/reverse, A/D or Left/Right to steer. Hold Space to drift. On mobile, use the on-screen controls. Race against the clock in time trials or create your own tracks in the editor mode.
 
 [▶ Play Game](https://kodub.itch.io/polytrack)
+
+---
+
+## Protocol '91
+
+<img src="../games/protocol-91/images/thumb.jpg" alt="Protocol '91 thumbnail" width="200">
+
+**Category:** Adventure
+
+An open-source first-person survival and puzzle game by David Jendreizak, built with three.js. You wake in an underground shelter and work down into the facility: read notes, hack retro computer terminals, solve crate, pressure-plate and laser puzzles with a gravity gun, and deal with security drones. Chapter 1 is playable start to finish as an early alpha, in English or German. Desktop only.
+
+**How to Play:** WASD to move, Space to jump, and C or Ctrl to crouch. Press E to use objects and terminals and F to open the inventory. While holding an object with the gravity gun, the mouse wheel changes its distance, R or the right mouse button rotates it and the left button throws it. Needs a mouse and keyboard.
+
+[▶ Play Game](https://protocol91.davjzk.com/)
+
+---
+
+## Puka in Amsterdam
+
+<img src="../games/puka-in-amsterdam/images/thumb.jpg" alt="Puka in Amsterdam thumbnail" width="200">
+
+**Category:** Sandbox
+
+Roam a low-poly Amsterdam as Puka the cat. The city centre is built from real map data, with canals, trams, ferries, bikes and pigeons to bother. Find the city's landmark spots, knock over rows of bikes, hitch rides on trams, cars and boats, and try not to end up in the canal.
+
+**How to Play:** The game opens on a map of the city: drag to orbit, right-drag or use WASD to move and scroll to zoom, then click anywhere to drop in as Puka the cat. Walk the streets to discover places, hop onto vehicles to ride along (Space hops off), and swim to a wall to climb out if you fall into a canal. Further controls are shown on screen.
+
+[▶ Play Game](https://pukainamsterdam.com/)
 
 ---
 
@@ -1075,6 +1187,20 @@ A 15-minute strategy card game played on a 3D seaside resort. Draft rooms and am
 **How to Play:** Played with the mouse. Start with Learn to play for a guided game, then choose Play now for a match against two bots, or share a room code with a friend. The rulebook is linked from the menu.
 
 [▶ Play Game](https://rivierarivals.com/)
+
+---
+
+## RixoBall
+
+<img src="../games/rixoball/images/thumb.jpg" alt="RixoBall thumbnail" width="200">
+
+**Category:** Sports
+
+A 3D racket duel set in a corridor arena with a wall of blocks between you and your rival. Break through the wall, bend shots around it and get the ball into the far goal. Play quick matches against a bot on five arenas, duel a friend online with an invite link, work through a seven-rival campaign or learn the shots in short training drills. It also runs in VR headsets.
+
+**How to Play:** Press Play on the landing page. Move the mouse to steer your racket and click to serve. Hit with the racket's edge to angle the ball and swipe sideways as you hit to curve it. Catch capsules that fall from energy blocks and right-click to use the power-up. First to 5 goals wins.
+
+[▶ Play Game](https://rixoball.com/)
 
 ---
 
@@ -1540,6 +1666,20 @@ A fast-paced 3D tunnel avoidance game built with Babylon.js. Speed through color
 
 ---
 
+## Underrun
+
+<img src="../games/underrun/images/thumb.jpg" alt="Underrun thumbnail" width="200">
+
+**Category:** Shooter
+
+A moody twin-stick shooter that fits in 13 kilobytes, written by Dominic Szablewski for js13kGames 2018. Fight through the dark corridors of an overrun facility in a top-down 3D view with dynamic lighting.
+
+**How to Play:** Move through the levels, aim and shoot the creatures, and reach the terminals to progress. The game shows its controls on screen.
+
+[▶ Play Game](https://phoboslab.org/underrun/)
+
+---
+
 ## Unifrost
 
 <img src="../games/unifrost/images/thumb.jpg" alt="Unifrost thumbnail" width="200">
@@ -1551,6 +1691,20 @@ A cel-shaded 3D platformer made in 13 kilobytes for js13kGames 2026. Guide a gal
 **How to Play:** WASD to move, Space to jump, and the mouse to turn the camera. Once unlocked, press Space again in mid-air to make a rainbow. Run at walls to plant your horn and flip up them. Checkpoints respawn you nearby after a fall.
 
 [▶ Play Game](https://play.js13kgames.com/unifrost/)
+
+---
+
+## VectorChase
+
+<img src="../games/vectorchase/images/thumb.jpg" alt="VectorChase thumbnail" width="200">
+
+**Category:** Racing
+
+A 3D racing game made with three.js for GitHub Game Off 2026 in which you can retune your car's physics in the middle of a race. There are no driving assists, walls and other cars are solid, and opening the tuner slows time while you adjust the setup.
+
+**How to Play:** W and S accelerate and brake (hold S when stopped to reverse), A and D steer, and Space is the handbrake for starting a drift. C cycles the camera between first-person, chase and rear views. E opens the car tuner during a race, and Esc pauses. Hold the left mouse button and move to look around the car.
+
+[▶ Play Game](https://vector-chase.netlify.app/)
 
 ---
 

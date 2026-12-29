@@ -1,5 +1,19 @@
 # Sandbox Games
 
+## Another Orb
+
+<img src="../games/another-orb/images/thumb.jpg" alt="Another Orb thumbnail" width="200">
+
+**Category:** Sandbox
+
+A small procedural storybook planet made with three.js that you can build on. Place things on the curved surface, lay out a rollercoaster, meet animals and look for rare mutations. Friends can build together, sit by a campfire and release sky lanterns, and there is a seasonal gingerbread area.
+
+**How to Play:** Open the page to land on your planet. The game shows its controls on screen: move around the sphere, pick items to build with and place them on the surface.
+
+[▶ Play Game](https://anotherorb.com/)
+
+---
+
 ## Minecraft Classic
 
 <img src="../games/minecraft-classic/images/thumb.jpg" alt="Minecraft Classic thumbnail" width="200">
@@ -11,6 +25,20 @@ Mojang's official browser release of the original 2009 creative build of Minecra
 **How to Play:** WASD to move, Space to jump and the mouse to look. Use the mouse buttons to break and place blocks. Press B to choose a block, or use the number keys for the hotbar.
 
 [▶ Play Game](https://classic.minecraft.net/)
+
+---
+
+## Puka in Amsterdam
+
+<img src="../games/puka-in-amsterdam/images/thumb.jpg" alt="Puka in Amsterdam thumbnail" width="200">
+
+**Category:** Sandbox
+
+Roam a low-poly Amsterdam as Puka the cat. The city centre is built from real map data, with canals, trams, ferries, bikes and pigeons to bother. Find the city's landmark spots, knock over rows of bikes, hitch rides on trams, cars and boats, and try not to end up in the canal.
+
+**How to Play:** The game opens on a map of the city: drag to orbit, right-drag or use WASD to move and scroll to zoom, then click anywhere to drop in as Puka the cat. Walk the streets to discover places, hop onto vehicles to ride along (Space hops off), and swim to a wall to climb out if you fall into a canal. Further controls are shown on screen.
+
+[▶ Play Game](https://pukainamsterdam.com/)
 
 ---
 

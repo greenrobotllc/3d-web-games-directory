@@ -1,5 +1,19 @@
 # Puzzle Games
 
+## Astray
+
+<img src="../games/astray/images/thumb.jpg" alt="Astray thumbnail" width="200">
+
+**Category:** Puzzle
+
+A small WebGL classic built with Three.js and Box2D. Roll a ball through a dimly lit 3D maze to find the exit; every level you clear makes the next maze bigger.
+
+**How to Play:** Use the arrow keys (or H, J, K, L) to roll the ball and find the way out of the maze. Hold I to see the instructions.
+
+[▶ Play Game](https://wwwtyro.github.io/Astray/)
+
+---
+
 ## Earth Recall
 
 <img src="../games/earth-recall/images/thumb.jpg" alt="Earth Recall thumbnail" width="200">

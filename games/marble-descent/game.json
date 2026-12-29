@@ -3,5 +3,7 @@
   "url": "https://marbledescent.co.uk/",
   "description": "A downhill marble racer where six marbles roll through obstacle-packed courses generated from a seed, so there are billions of different tracks. Race alone against five bots, join a quick online race, set up a private room with friends, or play a ten-round championship.",
   "how_to_play": "Steer with A and D or the left and right arrow keys. Jump with Space, W or the up arrow, and press S or the down arrow in the air to dive. Dash left with Q and right with E. Press R to restart. First marble across the line wins.",
-  "category": "Racing"
+  "category": "Racing",
+  "thumbnail": "/games/marble-descent/images/thumb.jpg",
+  "screenshot": "/games/marble-descent/screenshots/marble-descent-2026-12-29T18-00-09-286Z.jpg"
 }

@@ -150,10 +150,13 @@
         },
         {
             "name": "Racing",
-            "game_count": 15,
+            "game_count": 18,
             "games": [
                 "apex-gp",
                 "drift-hunters",
+                "ev-loong-dongchuan-off-road",
+                "ev-loong-electric-racing",
+                "ev-loong-alpine-rush-christmas-edition",
                 "fast-and-fable",
                 "growblocks-rally",
                 "hard-road",
@@ -469,6 +472,36 @@
             "how_to_play": "Type a country in any order and press Enter. Drag to spin the globe and scroll to zoom. In Find Countries, click the country matching the name or flag. In Guess the Flag, type the country's name. After a miss, choose Show on Globe for a location hint, then try once more.",
             "screenshot": "\/games\/earth-recall\/screenshots\/earth-recall-2026-12-29T07-09-27-801Z.jpg",
             "thumbnail": "\/games\/earth-recall\/images\/thumb.jpg"
+        },
+        {
+            "id": "ev-loong-dongchuan-off-road",
+            "title": "EV LOONG: Dongchuan Off-Road",
+            "description": "Drive an off-road SUV over a 6.89 km course inspired by Yunnan's red-earth hills. Negotiate steep terrain, real river crossings and changing weather in a free 3D browser racer. Developed iteratively with AI assistance and human-directed playtesting.",
+            "url": "https:\/\/evloong-dongchuan.crdc95k4nj.chatgpt.site\/?lang=en",
+            "category": "Racing",
+            "how_to_play": "Choose an SUV, accelerate, steer and brake with the driving controls. Follow the marked course through the hills, descend carefully and cross rivers to reach the finish. Touch controls are included.",
+            "screenshot": null,
+            "thumbnail": "\/games\/ev-loong-dongchuan-off-road\/images\/thumb.jpg"
+        },
+        {
+            "id": "ev-loong-electric-racing",
+            "title": "EV-LOONG Electric Racing",
+            "description": "Race electric sports cars on seven circuits, including the Nordschleife. Drive a race yourself, watch the field from TV-style cameras, or pause to frame a still in Photo Mode.",
+            "url": "https:\/\/evloong.crdc95k4nj.chatgpt.site\/?lang=en",
+            "category": "Racing",
+            "how_to_play": "On a desktop browser, choose a circuit and start a race. Use the in-game keyboard controls to steer, accelerate, and brake. The driving lesson is a good first stop.",
+            "screenshot": "\/games\/ev-loong-electric-racing\/screenshots\/ev-loong-electric-racing-2026-12-29T07-15-39-289Z.jpg",
+            "thumbnail": "\/games\/ev-loong-electric-racing\/images\/thumb.jpg"
+        },
+        {
+            "id": "ev-loong-alpine-rush-christmas-edition",
+            "title": "EV-LOONG: Alpine Rush Christmas Edition",
+            "description": "A standalone snowy downhill arcade racer from SoloPup's EV-LOONG series. Drive an SUV through slalom gates and airborne rings, collect coins, avoid traffic, and unlock ten progressive Christmas stages. Developed iteratively with AI assistance on the Dongchuan codebase; rendering adapts to device capability.",
+            "url": "https:\/\/evloong-christmas-downhill.crdc95k4nj.chatgpt.site\/?lang=en",
+            "category": "Racing",
+            "how_to_play": "Use the keyboard or the on-screen touch driving controls shown in the game. Steer through the gates, line up jump rings, collect coins, avoid traffic and finish the downhill run to unlock the next stage.",
+            "screenshot": null,
+            "thumbnail": "\/games\/ev-loong-alpine-rush-christmas-edition\/images\/thumb.jpg"
         },
         {
             "id": "farm-clash-3d",

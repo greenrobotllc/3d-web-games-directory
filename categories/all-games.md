@@ -308,6 +308,48 @@ A single-player space shooter across twenty-six connected sectors, with two enem
 
 ---
 
+## EV LOONG: Dongchuan Off-Road
+
+<img src="../games/ev-loong-dongchuan-off-road/images/thumb.jpg" alt="EV LOONG: Dongchuan Off-Road thumbnail" width="200">
+
+**Category:** Racing
+
+Drive an off-road SUV over a 6.89 km course inspired by Yunnan's red-earth hills. Negotiate steep terrain, real river crossings and changing weather in a free 3D browser racer. Developed iteratively with AI assistance and human-directed playtesting.
+
+**How to Play:** Choose an SUV, accelerate, steer and brake with the driving controls. Follow the marked course through the hills, descend carefully and cross rivers to reach the finish. Touch controls are included.
+
+[▶ Play Game](https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en)
+
+---
+
+## EV-LOONG Electric Racing
+
+<img src="../games/ev-loong-electric-racing/images/thumb.jpg" alt="EV-LOONG Electric Racing thumbnail" width="200">
+
+**Category:** Racing
+
+Race electric sports cars on seven circuits, including the Nordschleife. Drive a race yourself, watch the field from TV-style cameras, or pause to frame a still in Photo Mode.
+
+**How to Play:** On a desktop browser, choose a circuit and start a race. Use the in-game keyboard controls to steer, accelerate, and brake. The driving lesson is a good first stop.
+
+[▶ Play Game](https://evloong.crdc95k4nj.chatgpt.site/?lang=en)
+
+---
+
+## EV-LOONG: Alpine Rush Christmas Edition
+
+<img src="../games/ev-loong-alpine-rush-christmas-edition/images/thumb.jpg" alt="EV-LOONG: Alpine Rush Christmas Edition thumbnail" width="200">
+
+**Category:** Racing
+
+A standalone snowy downhill arcade racer from SoloPup's EV-LOONG series. Drive an SUV through slalom gates and airborne rings, collect coins, avoid traffic, and unlock ten progressive Christmas stages. Developed iteratively with AI assistance on the Dongchuan codebase; rendering adapts to device capability.
+
+**How to Play:** Use the keyboard or the on-screen touch driving controls shown in the game. Steer through the gates, line up jump rings, collect coins, avoid traffic and finish the downhill run to unlock the next stage.
+
+[▶ Play Game](https://evloong-christmas-downhill.crdc95k4nj.chatgpt.site/?lang=en)
+
+---
+
 ## Earth Recall
 
 <img src="../games/earth-recall/images/thumb.jpg" alt="Earth Recall thumbnail" width="200">

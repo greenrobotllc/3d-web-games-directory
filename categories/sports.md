@@ -56,6 +56,20 @@ A 3D racket duel set in a corridor arena with a wall of blocks between you and y
 
 ---
 
+## Sankaigo Downhill
+
+<img src="../games/sankaigo-downhill/images/thumb.jpg" alt="Sankaigo Downhill thumbnail" width="200">
+
+**Category:** Sports
+
+A free skiing and snowboarding game set on real mountains. Each run traces the mapped line and surveyed terrain of a well-known piste, from Val d'Isère and Wengen to resorts in North America and Japan. Scout a run at your own pace, race it through gates against computer rivals and leaderboard ghosts, or send a friend a link to race your time.
+
+**How to Play:** Arrow keys: left and right to steer, up to tuck for speed, down to brake. Space jumps; in the air, left and right spin and holding Space grabs. Shift or X boosts, R restarts. On a phone, hold either side of the screen to steer and use the on-screen buttons.
+
+[▶ Play Game](https://sankaigo.com/)
+
+---
+
 ## Smuk
 
 <img src="../games/smuk/images/thumb.jpg" alt="Smuk thumbnail" width="200">

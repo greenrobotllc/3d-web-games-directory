@@ -1358,6 +1358,20 @@ An arcade air-combat game where you fly a MiG-21 over real Himalayan terrain bui
 
 ---
 
+## Sankaigo Downhill
+
+<img src="../games/sankaigo-downhill/images/thumb.jpg" alt="Sankaigo Downhill thumbnail" width="200">
+
+**Category:** Sports
+
+A free skiing and snowboarding game set on real mountains. Each run traces the mapped line and surveyed terrain of a well-known piste, from Val d'Isère and Wengen to resorts in North America and Japan. Scout a run at your own pace, race it through gates against computer rivals and leaderboard ghosts, or send a friend a link to race your time.
+
+**How to Play:** Arrow keys: left and right to steer, up to tuck for speed, down to brake. Space jumps; in the air, left and right spin and holding Space grabs. Shift or X boosts, R restarts. On a phone, hold either side of the screen to steer and use the on-screen buttons.
+
+[▶ Play Game](https://sankaigo.com/)
+
+---
+
 ## Santa Game Online
 
 <img src="../games/santa-game-online/images/thumb.jpg" alt="Santa Game Online thumbnail" width="200">
@@ -1467,6 +1481,20 @@ Full-size 3D snooker with a custom ball physics simulation, including spin, cush
 **How to Play:** Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.
 
 [▶ Play Game](https://snookerrivals.com/)
+
+---
+
+## Snowball Sled Rush
+
+<img src="../games/snowball-sled-rush/images/thumb.jpg" alt="Snowball Sled Rush thumbnail" width="200">
+
+**Category:** Racing
+
+A Christmas endless runner from Indie Forge Studio. Ride a wooden sled down a snowy candy-cane mountain, switching between three lanes to miss snowmen and pine trees, collecting mugs of cocoa and flying over obstacles off snow ramps. The sled speeds up and the lanes get more crowded the farther down you go.
+
+**How to Play:** Choose Play as guest if the sign-in box appears, then Tap to play. Left and right arrow keys or A and D change lanes; on a phone, swipe or tap the arrow buttons. P or Esc pauses and M mutes. Hitting a snowman or tree ends the run.
+
+[▶ Play Game](https://indieforgestudio.com/games/snowball-sled-rush/)
 
 ---
 

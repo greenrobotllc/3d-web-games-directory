@@ -266,6 +266,20 @@ A chaotic multiplayer kart racing game with power-ups and battle elements. Race 
 
 ---
 
+## Snowball Sled Rush
+
+<img src="../games/snowball-sled-rush/images/thumb.jpg" alt="Snowball Sled Rush thumbnail" width="200">
+
+**Category:** Racing
+
+A Christmas endless runner from Indie Forge Studio. Ride a wooden sled down a snowy candy-cane mountain, switching between three lanes to miss snowmen and pine trees, collecting mugs of cocoa and flying over obstacles off snow ramps. The sled speeds up and the lanes get more crowded the farther down you go.
+
+**How to Play:** Choose Play as guest if the sign-in box appears, then Tap to play. Left and right arrow keys or A and D change lanes; on a phone, swipe or tap the arrow buttons. P or Esc pauses and M mutes. Hitting a snowman or tree ends the run.
+
+[▶ Play Game](https://indieforgestudio.com/games/snowball-sled-rush/)
+
+---
+
 ## SP13KTRA
 
 <img src="../games/sp13ktra/images/thumb.jpg" alt="SP13KTRA thumbnail" width="200">

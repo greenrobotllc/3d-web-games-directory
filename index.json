@@ -157,7 +157,7 @@
         },
         {
             "name": "Racing",
-            "game_count": 24,
+            "game_count": 25,
             "games": [
                 "weaver-run",
                 "apex-gp",
@@ -178,6 +178,7 @@
                 "polytrack",
                 "rideiculous",
                 "smash-karts",
+                "snowball-sled-rush",
                 "sp13ktra",
                 "suncrest-gt",
                 "threejs-punk-drive",
@@ -231,12 +232,13 @@
         },
         {
             "name": "Sports",
-            "game_count": 7,
+            "game_count": 8,
             "games": [
                 "cosmokick-io",
                 "one-fairway-golf",
                 "papifa",
                 "rixoball",
+                "sankaigo-downhill",
                 "smuk",
                 "snooker-rivals",
                 "tennis-town-open"
@@ -1216,6 +1218,16 @@
             "thumbnail": "\/games\/safed-sagar\/images\/thumb.jpg"
         },
         {
+            "id": "sankaigo-downhill",
+            "title": "Sankaigo Downhill",
+            "description": "A free skiing and snowboarding game set on real mountains. Each run traces the mapped line and surveyed terrain of a well-known piste, from Val d'Is\u00e8re and Wengen to resorts in North America and Japan. Scout a run at your own pace, race it through gates against computer rivals and leaderboard ghosts, or send a friend a link to race your time.",
+            "url": "https:\/\/sankaigo.com\/",
+            "category": "Sports",
+            "how_to_play": "Arrow keys: left and right to steer, up to tuck for speed, down to brake. Space jumps; in the air, left and right spin and holding Space grabs. Shift or X boosts, R restarts. On a phone, hold either side of the screen to steer and use the on-screen buttons.",
+            "screenshot": "\/games\/sankaigo-downhill\/screenshots\/sankaigo-downhill-2026-12-30T04-03-49-988Z.jpg",
+            "thumbnail": "\/games\/sankaigo-downhill\/images\/thumb.jpg"
+        },
+        {
             "id": "santa-game-online",
             "title": "Santa Game Online",
             "description": "A free 3D Santa delivery game set in the snowy village of Snowbell Hollow. Read each family's wish, pack the right toy in the warehouse, fly your reindeer sleigh over Snowbell Hollow, then land and walk inside to leave every gift under the tree before the clock runs out.",
@@ -1294,6 +1306,16 @@
             "how_to_play": "Start a game as a guest. Line up each shot, set the cue power and where the tip strikes the ball to add screw, follow or side spin, then take the shot. Aiming guides can be set to full, standard or off. A free account only saves your name and progress.",
             "screenshot": "\/games\/snooker-rivals\/screenshots\/snooker-rivals-2026-11-30T17-16-37-883Z.jpg",
             "thumbnail": "\/games\/snooker-rivals\/images\/thumb.jpg"
+        },
+        {
+            "id": "snowball-sled-rush",
+            "title": "Snowball Sled Rush",
+            "description": "A Christmas endless runner from Indie Forge Studio. Ride a wooden sled down a snowy candy-cane mountain, switching between three lanes to miss snowmen and pine trees, collecting mugs of cocoa and flying over obstacles off snow ramps. The sled speeds up and the lanes get more crowded the farther down you go.",
+            "url": "https:\/\/indieforgestudio.com\/games\/snowball-sled-rush\/",
+            "category": "Racing",
+            "how_to_play": "Choose Play as guest if the sign-in box appears, then Tap to play. Left and right arrow keys or A and D change lanes; on a phone, swipe or tap the arrow buttons. P or Esc pauses and M mutes. Hitting a snowman or tree ends the run.",
+            "screenshot": "\/games\/snowball-sled-rush\/screenshots\/snowball-sled-rush-2026-12-30T04-04-01-355Z.jpg",
+            "thumbnail": "\/games\/snowball-sled-rush\/images\/thumb.jpg"
         },
         {
             "id": "sp13ktra",
